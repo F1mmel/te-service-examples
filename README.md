@@ -6,6 +6,7 @@ Small example mods for the Twilit Essentials services.
 - `src/collection/` - own sword, shield and clothes in the Collection screen
 - `src/localization/` - own language
 - `src/quick_access/` - own Quick Access items
+- `src/midna_flow/` - Heal option in Midna's menu
 
 Headers are in `include/twilit_essentials/`, just copy the one you need.
 
