@@ -40,6 +40,11 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
     // pouch.icon = "textures/rupee_pouch.bti";
     // pouch.is_unlocked = nullptr; // always owned
     // pouch.icon_scale = 1.0f;
+
+    // for the Advanced UI
+    // pouch.model = "models/rupee_pouch.bmd";
+    // pouch.model_brk = "models/rupee_pouch.brk"; // optional
+    // pouch.model_scale = 1.0f;
     pouch.use = use_pouch;
     pouch.get_count = pouch_count;
     svc_te_items->add_item(mod_ctx, &pouch, &s_pouch);

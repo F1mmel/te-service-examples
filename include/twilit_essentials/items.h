@@ -4,12 +4,14 @@
 
 #define TWILIT_ESSENTIALS_ITEMS_SERVICE_ID "com.dusklight.twilit_essentials.items"
 #define TWILIT_ESSENTIALS_ITEMS_SERVICE_MAJOR 1u
-#define TWILIT_ESSENTIALS_ITEMS_SERVICE_MINOR 0u
+#define TWILIT_ESSENTIALS_ITEMS_SERVICE_MINOR 1u
 
 #define TWILIT_ESSENTIALS_ITEM_ID_MAX 63u
 
-// all mods together
-#define TWILIT_ESSENTIALS_MAX_ITEMS 20u
+#define TWILIT_ESSENTIALS_ITEMS_PER_PAGE 20u
+
+// old name
+#define TWILIT_ESSENTIALS_MAX_ITEMS TWILIT_ESSENTIALS_ITEMS_PER_PAGE
 
 #define TWILIT_ESSENTIALS_ITEM_BUTTON_NONE 0xFFu
 
@@ -42,11 +44,20 @@ struct TwilitEssentialsItemDesc {
 
     // 1 = like the game items
     float icon_scale;
+
+    // .bmd for the Advanced UI, nullptr = model of icon_item
+    const char* model;
+
+    // optional, both loop
+    const char* model_btk;
+    const char* model_brk;
+
+    float model_scale;
 };
 
 #define TWILIT_ESSENTIALS_ITEM_DESC_INIT                                                                  \
     {sizeof(TwilitEssentialsItemDesc), nullptr, nullptr, nullptr, nullptr, 0xFFu, nullptr, nullptr, nullptr, \
-        nullptr, 1.0f}
+        nullptr, 1.0f, nullptr, nullptr, nullptr, 1.0f}
 
 struct TwilitEssentialsItemsService {
     ServiceHeader header;
