@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (1456)
+## All keys (1481)
 
-Dumped keys for TE 3.1.4
+Dumped keys for TE 3.1.5
 
 <details><summary><code>settings</code> (170)</summary>
 
@@ -1331,7 +1331,7 @@ Dumped keys for TE 3.1.4
 
 </details>
 
-<details><summary><code>names</code> (200)</summary>
+<details><summary><code>names</code> (225)</summary>
 
 | Key | English |
 | --- | --- |
@@ -1535,6 +1535,31 @@ Dumped keys for TE 3.1.4
 | `names.speaker.squirrel` | Squirrel |
 | `names.speaker.monkey` | Monkey |
 | `names.speaker.epona` | Epona |
+| `names.speaker.gor_coron` | Gor Coron |
+| `names.speaker.gor_amoto` | Gor Amoto |
+| `names.speaker.gor_ebizo` | Gor Ebizo |
+| `names.speaker.gor_liggs` | Gor Liggs |
+| `names.speaker.soal` | Soal |
+| `names.speaker.hannah` | Hannah |
+| `names.speaker.kili` | Kili |
+| `names.speaker.misha` | Misha |
+| `names.speaker.fangirls` | Hannah, Kili & Misha |
+| `names.speaker.louise` | Louise |
+| `names.speaker.gengle` | Gengle |
+| `names.speaker.ordona` | Light Spirit Ordona |
+| `names.speaker.faron` | Light Spirit Faron |
+| `names.speaker.eldin` | Light Spirit Eldin |
+| `names.speaker.lanayru` | Light Spirit Lanayru |
+| `names.speaker.fairy_of_winds` | Fairy of Winds |
+| `names.speaker.sages` | Ancient Sages |
+| `names.speaker.trill` | Trill |
+| `names.speaker.plumm` | Plumm |
+| `names.speaker.purdy` | Purdy |
+| `names.speaker.oocca` | Oocca |
+| `names.speaker.soldier` | Soldier |
+| `names.speaker.frog` | Frog |
+| `names.speaker.golden_cucco` | Golden Cucco |
+| `names.speaker.cucco_leader` | Cucco Leader |
 
 </details>
 
