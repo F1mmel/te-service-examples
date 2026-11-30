@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (1481)
+## All keys (2313)
 
-Dumped keys for TE 3.1.5
+Dumped keys for TE 3.1.6
 
 <details><summary><code>settings</code> (170)</summary>
 
@@ -519,7 +519,323 @@ Dumped keys for TE 3.1.5
 
 </details>
 
-<details><summary><code>controls</code> (42)</summary>
+<details><summary><code>boss_rush</code> (309)</summary>
+
+| Key | English |
+| --- | --- |
+| `boss_rush.yes_clear` | Yes, clear |
+| `boss_rush.clear_best_times` | Clear Best Times |
+| `boss_rush.clear_best_times.help` | Are you sure you want to clear all Boss Rush best times? |
+| `boss_rush.game_code` | Game code  |
+| `boss_rush.copied_to_clipboard` |  copied to clipboard. |
+| `boss_rush.yes_reset` | Yes, reset |
+| `boss_rush.reset_item_layouts` | Reset Item Layouts |
+| `boss_rush.reset_item_layouts.help` | Reset the items and tunics of all boss statues to the suggested ones? |
+| `boss_rush.fight_any_boss_on_demand_warning` | Fight any boss. Contains spoilers for the whole game. |
+| `boss_rush.start_boss_rush` | Start Boss Rush |
+| `boss_rush.start_boss_rush.help` | Warps you to the Boss Rush chamber. |
+| `boss_rush.normal` | Normal |
+| `boss_rush.glitchless` | Glitchless |
+| `boss_rush.glitched` | Glitched |
+| `boss_rush.practice` | Practice |
+| `boss_rush.mode` | Mode |
+| `boss_rush.mode.help` | Locked during fights.<br/>**Normal**: everything allowed, times stay local.<br/>**Glitchless**: only the gear Link normally has at each boss.<br/>**Glitched**: all items.\n\nGlitchless and Glitched have their own leaderboards. They turn off all Twilit Essentials features and Dusklight cheats and need other mods disabled. |
+| `boss_rush.mode.help_practice` | Locked during fights.<br/>**Normal**: everything allowed, times stay local.<br/>**Glitchless**: only the gear Link normally has at each boss.<br/>**Glitched**: all items.<br/>**Practice**: Glitched rules with practice tools, nothing is saved.\n\nGlitchless and Glitched have their own leaderboards. They turn off all Twilit Essentials features and Dusklight cheats and need other mods disabled. |
+| `boss_rush.reset_item_layouts_2` | Reset item layouts |
+| `boss_rush.reset_item_layouts.help_2` | Each boss statue stores its own {btn:X} and {btn:Y} items and tunic, set with the item wheel in front of it. This resets them to the suggested items. |
+| `boss_rush.watch_replay` | Watch replay... |
+| `boss_rush.watch_replay.help` | Watch a recorded fight (.terp). Only in the Boss Rush chamber.\n\n{btn:A} pause, {btn:DPAD_LEFT_RIGHT} -1s/+1s, {btn:X} speed, {btn:B} exit. |
+| `boss_rush.all_fights` | All fights |
+| `boss_rush.personal_bests_only` | Personal bests only |
+| `boss_rush.save_replays` | Save replays |
+| `boss_rush.save_replays.help` | **All fights**: the 50 newest.<br/>**Personal bests only**: only new best times.<br/>**Off**: none. |
+| `dungeon_rush.ghost` | Ghost |
+| `dungeon_rush.ghost.help` | A see-through Link that runs the dungeon in sync with your timer.<br/>**Personal best**: your fastest run.<br/>**Leaderboard #1**: the best run online, or yours if there is none.<br/>**Chosen run**: press {btn:B} at a door and pick a run with {btn:A}. |
+| `dungeon_rush.ghost.personal_best` | Personal best |
+| `dungeon_rush.ghost.leaderboard` | Leaderboard #1 |
+| `dungeon_rush.ghost.run` | Chosen run |
+| `boss_rush.game_code_2` | Game code:  |
+| `boss_rush.enter_this_code_next_to_show` | Enter this code next to **Show in game** on the website to start replays here. |
+| `boss_rush.replay_tutorial` | Replay tutorial |
+| `boss_rush.replay_tutorial.help` | Midna explains the Boss Rush again in the chamber. |
+| `boss_rush.clear_best_timers` | Clear best timers |
+| `boss_rush.clear_best_timers.help` | Resets all Boss Rush best times. |
+| `boss_rush.separate_ganon_fights` | Separate Ganon fights |
+| `boss_rush.separate_ganon_fights.help` | Fights all 4 Ganon phases in sequence instead of separate statues. |
+| `boss_rush.enable_dark_link` | Enable Dark Link |
+| `boss_rush.enable_dark_link.help` | Adds a Dark Link statue (needs the Dark Link mod). |
+| `boss_rush.show_boss_rush_portal` | Show boss rush portal |
+| `boss_rush.show_boss_rush_portal.help` | Shows the portal on the map. |
+| `boss_rush.replays` | Replays |
+| `boss_rush.master_rush` | Master Rush |
+| `boss_rush.master_rush.at_beginning` | At beginning |
+| `boss_rush.master_rush.current_boss` | Current boss |
+| `boss_rush.master_rush.retry` | Retry |
+| `boss_rush.master_rush.retry.help` | **At beginning**: restarts the whole run.<br/>**Current boss**: restarts only this fight. Normal mode only. |
+| `boss_rush.master_rush.retry.help_practice` | **At beginning**: restarts the whole run.<br/>**Current boss**: restarts only this fight. Normal and Practice mode only. |
+| `boss_rush.master_rush.normal_20_hearts` | Normal (20 hearts) |
+| `boss_rush.master_rush.hard_3_hearts` | Hard (3 hearts) |
+| `boss_rush.master_rush.difficulty` | Difficulty |
+| `boss_rush.master_rush.difficulty.help` | Hearts you have for the whole Master Rush. |
+| `boss_rush.pvp` | PvP |
+| `boss_rush.pvp.arena` | Arena |
+| `boss_rush.pvp.arena.help` | When you challenge someone, the duel takes place in this arena. |
+| `boss_rush.pvp.random` | Random |
+| `boss_rush.pvp.temple_of_time` | Temple of Time |
+| `boss_rush.pvp.goron_mines` | Goron Mines |
+| `boss_rush.pvp.snowpeak_ruins` | Snowpeak Ruins |
+| `boss_rush.pvp.city_in_the_sky` | City in the Sky |
+| `boss_rush.pvp.hyrule_castle` | Hyrule Castle |
+| `boss_rush.practice.infinite_items` | Infinite items |
+| `boss_rush.practice.infinite_items.help` | Only in Practice mode: arrows, bombs, slingshot seeds and lantern oil are refilled during a fight, and so are rupees while you wear the Magic Armor.\n\nStanding in front of the Diababa, Morpheel, Stallord, Blizzeta, Argorok or Zant statue, {btn:DPAD_LEFT_RIGHT} picks the phase the fight starts in. At the Master Sword it picks the boss the Master Rush starts at. |
+| `boss_rush.practice.infinite_hearts` | Infinite hearts |
+| `boss_rush.practice.infinite_hearts.help` | Only in Practice mode: your hearts are refilled after every hit during a fight. |
+| `boss_rush.online_leaderboard` | Online Leaderboard |
+| `boss_rush.online_leaderboard.online_leaderboard` | Online leaderboard |
+| `boss_rush.online_leaderboard.online_leaderboard.help` | Uploads your times to te.fimmel.dev. Call Midna in the chamber to see the Top 10.\n\nOnly your name, times and an anonymous ID are sent. Needs Glitchless or Glitched mode. |
+| `boss_rush.online_leaderboard.player_name` | Player name |
+| `boss_rush.online_leaderboard.player_name.help` | 3-16 letters, digits, spaces or _ . - |
+| `boss_rush.leaderboard_status.no_networking` | Networking is unavailable in this Dusklight build. |
+| `boss_rush.leaderboard_status.off` | Online leaderboard is off. |
+| `boss_rush.leaderboard_status.need_name` | Enter a player name to join the leaderboard. |
+| `boss_rush.leaderboard_status.invalid_name` | This name is not allowed. Use 3-16 letters, digits, spaces or _ . - |
+| `boss_rush.leaderboard_status.connecting` | Connecting... |
+| `boss_rush.leaderboard_status.name_taken` | "%s" is already taken. Choose another name, or use Discord account to sign in as your player from another device. |
+| `boss_rush.leaderboard_status.banned` | This player was removed from the leaderboard. |
+| `boss_rush.leaderboard_status.outdated_version` | This mod version can no longer upload times. Update Twilit Essentials to %s to use the leaderboard. |
+| `boss_rush.leaderboard_status.outdated` | This mod version can no longer upload times. Update Twilit Essentials to use the leaderboard. |
+| `boss_rush.leaderboard_status.unofficial` | Online uploads are only available in official Twilit Essentials releases. |
+| `boss_rush.leaderboard_status.maintenance_paused` | Leaderboard maintenance - uploads are paused, the game checks again automatically. |
+| `boss_rush.leaderboard_status.busy` | Leaderboard server is busy, trying again in a few minutes. |
+| `boss_rush.leaderboard_status.unreachable` | Leaderboard server not reachable, retrying... |
+| `boss_rush.leaderboard_status.playing_as` | Playing as %s. |
+| `boss_rush.leaderboard_status.not_ranked_mode` | %s mode: times are not uploaded. Choose Glitchless or Glitched to rank online. |
+| `boss_rush.leaderboard_status.blocked` | %s blocked - %s. |
+| `boss_rush.leaderboard_status.uploading` | %s: your Boss Rush runs are uploaded to the %s leaderboard. |
+| `boss_rush.leaderboard_status.maintenance_running` | Leaderboard maintenance - finished runs are uploaded when it ends, runs started now are not. |
+| `boss_rush.leaderboard_status.maintenance_in_1` | Leaderboard maintenance in 1 minute |
+| `boss_rush.leaderboard_status.maintenance_in` | Leaderboard maintenance in %s minutes |
+| `boss_rush.leaderboard_status.maintenance_soon` | Runs you start after that are not ranked. |
+| `boss_rush.online` | Online |
+| `boss_rush.online.allow_online` | Allow online |
+| `boss_rush.online.allow_online.help` | Play with others in the chamber and the Dungeon Rush hub (needs Online leaderboard and a player name). Times set while you are in a party are not uploaded, except Dungeon Rush runs against each other. |
+| `boss_rush.online.chat_scale` | Chat text size |
+| `boss_rush.online.chat_scale.help` | Text size of the online chat. Open it with Enter, Tab switches between all and party. Move it with the bar on top and resize it with the corner bottom right. |
+| `boss_rush.online.chat_ping_sound` | Sound when tagged |
+| `boss_rush.online.chat_ping_sound.help` | Plays a short sound when somebody writes @ your name in the chat. |
+| `boss_rush.online.chat_translate` | Translate chat |
+| `boss_rush.online.chat_translate.help` | Translates other players' messages into your game language. Click **translated** behind a message to see the original. |
+| `boss_rush.online.chat_translated` | translated |
+| `boss_rush.online.chat_original` | original |
+| `boss_rush.voice` | Voice chat |
+| `boss_rush.voice.enabled` | Voice chat |
+| `boss_rush.voice.enabled.help` | Talk to other players with your microphone, always sent encrypted through the server. |
+| `boss_rush.voice.channel` | Voice channel |
+| `boss_rush.voice.channel.help` | Talk to and hear everyone in the lobby or only your party, Off lets you just listen to everyone. |
+| `boss_rush.voice.channel_off` | Off (listen only) |
+| `boss_rush.voice.mic` | Microphone |
+| `boss_rush.voice.mic.help` | Which microphone is used. |
+| `boss_rush.voice.default_mic` | Default |
+| `boss_rush.voice.mic_volume` | Microphone volume |
+| `boss_rush.voice.mic_volume.help` | How loud the others hear you. |
+| `boss_rush.voice.players_volume` | Players volume |
+| `boss_rush.voice.players_volume.help` | How loud you hear the other players. |
+| `boss_rush.voice.mic_level` | Microphone level |
+| `boss_rush.voice.player_volumes` | Volume per player |
+| `boss_rush.voice.player_volume.help` | How loud you hear this player. |
+| `boss_rush.voice.nobody_heard` | Nobody heard yet, players show up here once they talk. |
+| `boss_rush.voice.mute` | Mute microphone |
+| `boss_rush.voice.mute.help` | Nobody hears you while this is on. The mute key switches it in the game. |
+| `boss_rush.voice.mute_key` | Mute key |
+| `boss_rush.voice.mute_key.help` | Press this key in the game to mute or unmute your microphone. |
+| `boss_rush.voice.muted` | Microphone muted. |
+| `boss_rush.voice.unmuted` | Microphone on. |
+| `boss_rush.voice.muted_label` | Muted |
+| `boss_rush.chat.all` | All |
+| `boss_rush.chat.party` | Party |
+| `boss_rush.chat.no_party` | You are not in a party. |
+| `boss_rush.chat.copied` | Copied to the clipboard. |
+| `boss_rush.chat.copy_hint` | Ctrl+C copies the marked lines. |
+| `boss_rush.online.leave_party` | Leave party |
+| `boss_rush.online.leave_party.help` | Leaves your current party. |
+| `boss_rush.online.rejoin_fight` | Rejoin party fight |
+| `boss_rush.online.rejoin_fight.help` | Joins the fight your party is in and places you next to the host. |
+| `boss_rush.online.party` | Party |
+| `boss_rush.online.duel` | Duel |
+| `boss_rush.online.teleport_to_host` | Teleport to host |
+| `boss_rush.online.teleport_to_host.help` | Takes you to the host's floor and places you right next to the host. |
+| `dungeon_rush.description` | Play every dungeon from its entrance. Contains spoilers for the whole game. |
+| `dungeon_rush.map_label` | MAP |
+| `boss_rush.tutorial.1` | Welcome to the *Boss Rush*!\nLet me fill you in on how things\nwork around here. |
+| `boss_rush.tutorial.2` | Every *statue* in this hall is a boss\nyou have already beaten. Walk up to\none and press {A} to fight it again. |
+| `boss_rush.tutorial.3` | While you stand at a statue, set up\nyour items in the *item wheel*. I'll\nremember that loadout for the boss. |
+| `boss_rush.tutorial.4` | To clear a button, open the wheel and\npress {X} or {Y} on the item that is\nalready on it. |
+| `boss_rush.tutorial.5` | *Zant* fights through six phases. At\nhis statue, use {DPAD} *Left/Right* to\npick a phase and set its items. |
+| `boss_rush.tutorial.6` | The *Master Sword* starts the\n*Master Rush*: every boss back to\nback, timed as one run. |
+| `boss_rush.tutorial.7` | Call me any time to *change the mode*,\nopen the *leaderboard* or leave the\nBoss Rush. |
+| `boss_rush.tutorial.8` | *Normal* mode allows everything,\nbut your times are not uploaded. |
+| `boss_rush.tutorial.9` | *Glitchless* and *Glitched* turn off\ncheats, other mods and extra\nfeatures, so every run is fair. |
+| `boss_rush.tutorial.10` | *Glitchless* keeps you to vanilla\ngear. *Glitched* lets you use\nevery item you have. |
+| `boss_rush.tutorial.11` | To upload your times, turn on the\n*online leaderboard* in the Boss Rush\nsettings. |
+| `boss_rush.tutorial.12` | Turn it on *before* you fight. Runs\nyou did while it was off can't be\nuploaded, you'd have to redo them. |
+| `boss_rush.tutorial.13` | During a fight, call me to head back\nhere. Good luck, {P}! |
+| `dungeon_rush.tutorial.1` | Welcome to the *Dungeon Rush*!\nLet me show you how this place\nworks. |
+| `dungeon_rush.tutorial.2` | Each *door* leads to a dungeon.\nWalk through one to start a run\nat that dungeon's entrance. |
+| `dungeon_rush.tutorial.3` | A run is always the *whole dungeon*.\nThe timer stops when the boss\nfalls. |
+| `dungeon_rush.tutorial.4` | In front of a door, set up your\nitems in the *item wheel*. I'll\nremember them for that dungeon. |
+| `dungeon_rush.tutorial.5` | Press {Y} at a door to see its\n*splits*: personal best, best\nsegments and Sum of Best. |
+| `dungeon_rush.tutorial.6` | Press {X} at a door to change your\nstarting *loadout*, edit your *splits*\nand upload them to the website. |
+| `dungeon_rush.tutorial.7` | During a run, the *split list*\ncompares you to your best. You\ncan move or hide it in the settings. |
+| `dungeon_rush.tutorial.8` | Call me any time to *change the\nmode*, open the *leaderboard* or\nleave the Dungeon Rush. |
+| `dungeon_rush.tutorial.9` | *Normal* allows everything.\n*Glitchless* gives you only the gear\nLink has when entering a dungeon. |
+| `dungeon_rush.tutorial.10` | *Glitched* unlocks every item.\nBoth turn off cheats and other\nmods, so every run is fair. |
+| `dungeon_rush.tutorial.11` | Inside a dungeon, call me to head\nback here, or press the *retry\nbutton* to restart. Good luck, {P}! |
+| `dungeon_rush.replay_tutorial.help` | Midna explains the Dungeon Rush again in the hub. |
+| `dungeon_rush.clear_splits` | Clear All Splits |
+| `dungeon_rush.clear_splits.help` | Deletes all saved split times and best segments. |
+| `dungeon_rush.clear_splits.confirm` | Delete all saved split times and best segments of every dungeon? |
+| `dungeon_rush.yes_clear` | Yes, clear |
+| `boss_rush.clear_splits.help` | Deletes the saved split times and best segments of Boss Rush and the Cave of Ordeals. |
+| `boss_rush.clear_splits.confirm` | Delete all saved split times and best segments of Boss Rush and the Cave of Ordeals? |
+| `dungeon_rush.party_mode` | Party mode |
+| `dungeon_rush.party_mode.together` | Together |
+| `dungeon_rush.party_mode.versus` | Against each other |
+| `dungeon_rush.party_mode.help` | **Together**: items, keys and dungeon progress are shared.<br/>**Against each other**: nothing is shared, the others only appear as ghosts.\n\nWhoever opens a door takes the whole party in with this mode. |
+| `dungeon_rush.splits_section` | Splits |
+| `dungeon_rush.overlay_section` | Overlay |
+| `dungeon_rush.presets_section` | Split Presets |
+| `dungeon_rush.splits_scale` | Splits Size |
+| `dungeon_rush.splits_scale.help` | How big the split list is. |
+| `dungeon_rush.show_splits` | Show Splits |
+| `dungeon_rush.show_splits.help` | Shows a split list like LiveSplit in Boss Rush and Dungeon Rush, these settings apply to both. |
+| `dungeon_rush.splits_x` | Splits X Offset |
+| `dungeon_rush.splits_x.help` | Moves the split list left or right. |
+| `dungeon_rush.splits_y` | Splits Y Offset |
+| `dungeon_rush.splits_y.help` | Moves the split list up or down. |
+| `dungeon_rush.splits_opacity` | Splits Opacity |
+| `dungeon_rush.splits_opacity.help` | How visible the split list is. |
+| `dungeon_rush.mode.help` | Locked inside a dungeon.<br/>**Normal**: everything allowed, all items.<br/>**Glitchless**: only the gear and hearts Link normally has when entering each dungeon.<br/>**Glitched**: all items.\n\nGlitchless and Glitched turn off all Twilit Essentials features and Dusklight cheats except Quick transform. The mode is shared with Boss Rush. |
+| `dungeon_rush.reset_item_layouts.help` | Clears the items saved for each door and statue. |
+| `dungeon_rush.controls` | Controls |
+| `dungeon_rush.retry_button.help` | Button that restarts the current dungeon from its entrance. |
+| `dungeon_rush.presets.description` | Choose, edit and share the splits of a dungeon. |
+| `dungeon_rush.presets.default_name` | Default |
+| `dungeon_rush.presets.my_splits` | My Splits |
+| `dungeon_rush.presets.shared` | shared |
+| `dungeon_rush.presets.new` | New Preset |
+| `dungeon_rush.presets.new_mode` | New Preset For |
+| `dungeon_rush.presets.created_other_mode` | Preset created. It only shows up in the mode you picked for it. |
+| `dungeon_rush.presets.new.help` | Copies the selected preset so you can edit it. |
+| `dungeon_rush.presets.name` | Name |
+| `dungeon_rush.presets.name.help` | Renames the selected preset. |
+| `dungeon_rush.presets.delete` | Delete Preset |
+| `dungeon_rush.presets.delete.help` | Deletes the selected preset and its split times. |
+| `dungeon_rush.presets.delete.confirm` | Delete this preset and all of its split times? |
+| `dungeon_rush.presets.share` | Share Online |
+| `dungeon_rush.presets.share.help` | Uploads your preset to the website so others can download it. The default splits can't be shared. |
+| `dungeon_rush.presets.unshare` | Remove From Website |
+| `dungeon_rush.presets.unshare.help` | Takes your shared preset off the website. |
+| `dungeon_rush.presets.edit_section` | Edit Splits |
+| `dungeon_rush.presets.default_locked` | The default preset can't be changed. Press New Preset to edit a copy. |
+| `dungeon_rush.presets.run_locked` | Splits can't be changed during a run. |
+| `dungeon_rush.presets.dungeon` | Dungeon |
+| `dungeon_rush.presets.dungeon.help` | Choose the dungeon whose splits you edit. |
+| `dungeon_rush.presets.move_up` | Move Up |
+| `dungeon_rush.presets.move_up.help` | Moves the selected split one place earlier. |
+| `dungeon_rush.presets.move_down` | Move Down |
+| `dungeon_rush.presets.move_down.help` | Moves the selected split one place later. |
+| `dungeon_rush.presets.remove` | Remove Split |
+| `dungeon_rush.presets.remove.help` | Removes the selected split from this dungeon. |
+| `dungeon_rush.presets.split_name` | Split Name |
+| `dungeon_rush.presets.split_name.help` | Renames the selected split. Leave it empty to use the flag's name. |
+| `dungeon_rush.presets.add_section` | Add Split |
+| `dungeon_rush.presets.search` | Search |
+| `dungeon_rush.presets.search.help` | Filters the flags below; press one to add it after the selected split. |
+| `dungeon_rush.presets.story_flags` | Show Story Flags |
+| `dungeon_rush.presets.story_flags.help` | Also lists story flags from outside this dungeon. |
+| `dungeon_rush.presets.online_section` | Online Presets |
+| `dungeon_rush.presets.refresh` | Refresh |
+| `dungeon_rush.presets.refresh.help` | Loads the presets shared on the website; press one to download it. |
+| `dungeon_rush.presets.loading` | Loading… |
+| `dungeon_rush.presets.offline` | The website could not be reached. |
+| `dungeon_rush.presets.empty` | No presets have been shared yet. |
+| `dungeon_rush.presets.count` | Shared presets: |
+| `dungeon_rush.presets.downloaded` | Preset downloaded and selected. |
+| `dungeon_rush.presets.download_failed` | The preset could not be downloaded. |
+| `dungeon_rush.presets.uploaded` | Preset shared on the website. |
+| `dungeon_rush.presets.upload_failed` | Sharing failed. Try again later. |
+| `dungeon_rush.presets.default_not_shared` | These are the default splits. Change them before you share them. |
+| `dungeon_rush.presets.not_registered` | Set a leaderboard name in the Boss Rush settings first. |
+| `dungeon_rush.presets.rate_limited` | Too many uploads. Try again later. |
+| `dungeon_rush.presets.unshared` | Preset removed from the website. |
+| `dungeon_rush.presets.duplicate` | This split is already in the list. |
+| `dungeon_rush.presets.full` | This dungeon already has the most splits allowed. |
+| `dungeon_rush.presets.kind.chest` | [Chest] |
+| `dungeon_rush.presets.kind.switch` | [Flag] |
+| `dungeon_rush.presets.kind.item` | [Item] |
+| `dungeon_rush.presets.kind.story` | [Story] |
+| `dungeon_rush.presets.kind.room` | [Room] |
+| `dungeon_rush.presets.kind.default` | [Default] |
+| `dungeon_rush.customize.loadout_tab` | Loadout |
+| `dungeon_rush.customize.description` | These settings only apply to this dungeon. |
+| `dungeon_rush.customize.skills_section` | Hidden Skills |
+| `dungeon_rush.customize.skill.ending_blow` | Ending Blow |
+| `dungeon_rush.customize.skill.shield_attack` | Shield Attack |
+| `dungeon_rush.customize.skill.back_slice` | Back Slice |
+| `dungeon_rush.customize.skill.helm_splitter` | Helm Splitter |
+| `dungeon_rush.customize.skill.mortal_draw` | Mortal Draw |
+| `dungeon_rush.customize.skill.jump_strike` | Jump Strike |
+| `dungeon_rush.customize.skill.great_spin` | Great Spin |
+| `dungeon_rush.customize.skill.help` | Turn this hidden skill off for runs of this dungeon. |
+| `dungeon_rush.customize.skill.locked` | You dont have this hidden skill yet at this point in the story. |
+| `boss_rush.customize.description` | These settings only apply to this boss. |
+| `boss_rush.customize.skill.help` | Turn this hidden skill off for fights against this boss. |
+| `boss_rush.customize.custom_rupees.help` | Starts the fight with the rupee count below. |
+| `dungeon_rush.customize.rupees_section` | Rupees |
+| `dungeon_rush.customize.custom_rupees` | Set Rupees |
+| `dungeon_rush.customize.custom_rupees.help` | Starts the dungeon with the rupee count below instead of the save file's. |
+| `dungeon_rush.customize.rupees` | Rupee Count |
+| `dungeon_rush.customize.rupees.help` | Left and right change it by 10, press A to type an exact number. |
+| `dungeon_rush.customize.form_section` | Starting Form |
+| `dungeon_rush.customize.form` | Form |
+| `dungeon_rush.customize.form.help` | Choose whether you enter the dungeon as Link or as the wolf. |
+| `dungeon_rush.customize.form.locked` | In this mode the wolf form unlocks in a later dungeon. |
+| `dungeon_rush.customize.human` | Link |
+| `dungeon_rush.customize.wolf` | Wolf |
+| `dungeon_rush.customize.health_section` | Health |
+| `dungeon_rush.customize.custom_health` | Set Health |
+| `dungeon_rush.customize.custom_health.help` | Starts the dungeon with the health below instead of full hearts. |
+| `dungeon_rush.customize.health` | Health (Quarter Hearts) |
+| `dungeon_rush.customize.health.help` | 4 is one heart. It never goes above your heart containers. |
+| `dungeon_rush.customize.boss_flag_section` | Early Boss Fight |
+| `dungeon_rush.customize.boss_flag` | Boss Flag |
+| `dungeon_rush.customize.boss_flag.help` | Enters the dungeon with the boss flag (EBF) set, so boss cutscenes are skipped and tricks like Early Monkeys work. |
+| `dungeon_rush.customize.items_section` | Items |
+| `dungeon_rush.customize.item_set` | Item Set |
+| `dungeon_rush.customize.item_set.all` | All |
+| `dungeon_rush.customize.item_set.vanilla` | Vanilla |
+| `dungeon_rush.customize.item_set.help` | **All**: every item of the save file.<br/>**Vanilla**: only the items and gear Link has when entering this dungeon, like in Glitchless. |
+| `dungeon_rush.customize.dungeon_item` | Dungeon Item |
+| `dungeon_rush.customize.dungeon_item.help` | Turn it off to enter without the item this dungeon gives you. Vanilla items never have it. |
+| `dungeon_rush.customize.dungeon_item.none` | This dungeon has no dungeon item. |
+| `dungeon_rush.customize.hearts_section` | Hearts |
+| `dungeon_rush.customize.hearts` | Hearts |
+| `dungeon_rush.customize.hearts.full` | Full |
+| `dungeon_rush.customize.hearts.vanilla` | Vanilla |
+| `dungeon_rush.customize.hearts.custom` | Custom |
+| `dungeon_rush.customize.hearts.help` | **Full**: the hearts of the save file.<br/>**Vanilla**: the hearts Link has when entering this dungeon.<br/>**Custom**: the count below. |
+| `dungeon_rush.customize.heart_count` | Heart Containers |
+| `dungeon_rush.customize.heart_count.help` | Left and right change it by one heart. |
+| `dungeon_rush.presets.current_section` | Current Preset |
+| `dungeon_rush.presets.switch_hint` | Switch presets at the dungeon's door with {btn:DPAD_LEFT_RIGHT}. |
+| `dungeon_rush.presets.pick_hint` | Drag a split to move it. Press the selected split again to rename it. |
+| `dungeon_rush.presets.rename` | Rename |
+| `dungeon_rush.presets.rename.help` | Leave the name empty to use the flag's name. |
+| `dungeon_rush.presets.preset` | Preset |
+
+</details>
+
+<details><summary><code>controls</code> (46)</summary>
 
 | Key | English |
 | --- | --- |
@@ -532,6 +848,10 @@ Dumped keys for TE 3.1.5
 | `controls.face_buttons.custom_face_buttons.help` | Puts Action ({btn:A}), Sword ({btn:B}) and the {btn:X} and {btn:Y} items on any face button. Picking a taken button swaps the two.<br/>Applies to gameplay and the item wheel. Menus, conversations and cutscenes keep the normal buttons.<br/>The HD layout shows your buttons in the HUD and in button prompts. Not used with touch controls. |
 | `controls.face_buttons.swap_everywhere` | Swap Everywhere |
 | `controls.face_buttons.swap_everywhere.help` | Also uses your buttons in menus, conversations and cutscenes. |
+| `controls.face_buttons.oot_roll` | Rolls, sprints and does actions like talking or opening doors. |
+| `controls.face_buttons.oot_put_away` | Puts the sword away. |
+| `controls.face_buttons.oot_unused` | Not used in the OoT layout, the item is on {btn:R}. |
+| `controls.face_buttons.oot_jump` | Jumps. |
 | `controls.face_buttons.remap_the_controller_buttons_of_the` | Remap the buttons of the mod's features. Bindings of disabled features are grayed out. |
 | `controls.face_buttons.note_twilight_hds_d_pad` | Twilight HD uses the D-Pad for shortcuts. With Quick Access on: {btn:DPAD_RIGHT} toggles the minimap, {btn:DPAD_LEFT} opens Collection/Save, {btn:DPAD_DOWN} is Quick Access, {btn:DPAD_UP} stays Twilight HD's map. |
 | `controls.midna` | Midna |
@@ -599,7 +919,7 @@ Dumped keys for TE 3.1.5
 | `customization.button_hud.playstation` | PlayStation |
 | `customization.button_hud.nintendo_switch` | Nintendo Switch |
 | `customization.button_hud.steam_deck` | Steam Deck |
-| `customization.button_hud.layout.help` | **GameCube**: original button cluster.<br/>**HD**: {btn:A}, {btn:B}, {btn:X} and {btn:Y} in a diamond like on a controller. All button prompts show the chosen controller symbols.<br/>**OoT (Modern)**: one item slot. {btn:R} uses it, hold {btn:Z} for the item list, {btn:Y} jumps, Midna is on {btn:MIDNA}. These buttons are fixed. As wolf the HD layout is shown. |
+| `customization.button_hud.layout.help` | **GameCube**: original button cluster.<br/>**HD**: {btn:A}, {btn:B}, {btn:X} and {btn:Y} in a diamond like on a controller. All button prompts show the chosen controller symbols.<br/>**OoT (Modern)**: one item slot. {btn:R} uses it, hold {btn:Z} for the item list, {btn:Y} jumps, Midna is on {btn:MIDNA}. Face buttons and jump can be changed under Controls, Custom Face Buttons. As wolf the HD layout is shown. |
 | `customization.button_hud.scale` | Scale |
 | `customization.button_hud.scale.help` | Size of the HD buttons. |
 | `customization.button_hud.button_icons` | Button Icons |
@@ -1560,6 +1880,532 @@ Dumped keys for TE 3.1.5
 | `names.speaker.frog` | Frog |
 | `names.speaker.golden_cucco` | Golden Cucco |
 | `names.speaker.cucco_leader` | Cucco Leader |
+
+</details>
+
+<details><summary><code>rush</code> (519)</summary>
+
+| Key | English |
+| --- | --- |
+| `rush.3_hearts` | 3 Hearts |
+| `rush.leaderboard_is_back_online` | Leaderboard is back online |
+| `rush.times_are_uploaded_again` | Times are uploaded again. |
+| `rush.this_discord_account_is_not_linked_to` | This Discord account is not linked to a player yet. Set a player name first, then try again. |
+| `rush.this_player_is_already_linked_to_another` | This player is already linked to another Discord account. Unlink it first. |
+| `rush.cancelled_in_the_browser` | Cancelled in the browser. |
+| `rush.the_code_expired_try_again` | The code expired. Try again. |
+| `rush.discord_sign_in_is_not_available_right` | Discord sign-in is not available right now. |
+| `rush.too_many_attempts_try_again_in_a` | Too many attempts. Try again in a few minutes. |
+| `rush.the_leaderboard_is_under_maintenance_try_again` | The leaderboard is under maintenance. Try again later. |
+| `rush.the_leaderboard_server_is_not_reachable` | The leaderboard server is not reachable. |
+| `rush.this_mod_version_cannot_connect_discord_update` | This mod version cannot connect Discord. Update Twilit Essentials. |
+| `rush.this_player_is_not_registered_yet` | This player is not registered yet. |
+| `rush.something_went_wrong_try_again` | Something went wrong. Try again. |
+| `rush.discord_not_connected` | Discord not connected |
+| `rush.discord_connected` | Discord connected |
+| `rush.discord_is_now_linked_to_connect_the` | Discord @%s is now linked to %s. Connect the same Discord account on your other devices to play as %s there. |
+| `rush.this_device_now_plays_as` | This device now plays as %s. |
+| `rush.1_run_from_this_device_moved_to` | 1 run from this device moved to %s. |
+| `rush.runs_from_this_device_moved_to` | %s runs from this device moved to %s. |
+| `rush.this_device_already_plays_as` | This device already plays as %s. |
+| `rush.discord_account_unlinked_devices_that_are_already` | Discord account unlinked. Devices that are already signed in keep playing as %s. |
+| `rush.this_player_is_linked_to_the_discord` | This player is linked to the Discord account %s. |
+| `rush.to_play_as_on_another_device_choose` | To play as %s on another device, choose Discord account there and sign in with the same Discord account. |
+| `rush.unlinking` | Unlinking... |
+| `rush.sign_in_with_discord_in_your_browser` | Sign in with Discord in your browser and confirm there. This window updates by itself. |
+| `rush.code` | Code: %s |
+| `rush.the_browser_did_not_open_go_to` | The browser did not open? Go to %s and enter the code, or use Copy link. |
+| `rush.if_your_discord_account_already_belongs_to` | If your Discord account already belongs to a leaderboard player, this device plays as that player from now on. If not, it gets linked to the player of this device. |
+| `rush.signed_in_as_confirm_in_your_browser` | Signed in as %s - confirm in your browser. |
+| `rush.open_browser` | Open browser |
+| `rush.copy_link` | Copy link |
+| `rush.close` | Close |
+| `rush.unlink_discord` | Unlink Discord |
+| `rush.discord_account` | Discord Account |
+| `rush.discord_account_2` | Discord account |
+| `rush.sign_in_with_discord_to_play_as` | Sign in with Discord to play as the same leaderboard player on all your devices.\n\nThe first time, your Discord account gets linked to this player. On another device, sign in with the same Discord account: that device then plays as this player, and times it already uploaded under its own name move over.\n\nOnly your Discord user ID and username are stored. |
+| `rush.rules` | %s rules: %s |
+| `rush.not_uploaded` | Not uploaded: %s %s (%s) |
+| `rush.not_uploaded_2` | Not uploaded: %s %s |
+| `rush.time_is_not_plausible` | time is not plausible |
+| `rush.game_clock_did_not_match_real_time` | game clock did not match real time |
+| `rush.run_was_not_registered` | run was not registered |
+| `rush.outdated_dusklight_version_update_to_the_latest` | outdated Dusklight version, update to the latest release |
+| `rush.unknown_category` | unknown category |
+| `rush.rejected_by_the_server` | rejected by the server |
+| `rush.sent_for_review` | Sent for review: %s %s |
+| `rush.unknown_dusklight_build_only_official_releases_are` | Unknown Dusklight build - only official releases are ranked |
+| `rush.faster_than_the_minimum_time_shown_after` | Faster than the minimum time - shown after approval |
+| `rush.new_online_best` | New online best: %s %s (#%d) |
+| `rush.uploaded_your_best_stays` | Uploaded: %s %s (your best stays #%d) |
+| `rush.server_not_reachable` | server not reachable |
+| `rush.no_leaderboard_connection_when_the_fight_started` | no leaderboard connection when the fight started |
+| `rush.tampering_detected` | tampering detected |
+| `rush.tampering_detected_2` | tampering detected: %s |
+| `rush.a_ranked_rule_was_broken_during_the` | a ranked rule was broken during the fight |
+| `rush.boss_rush_settings_changed_during_the_run` | Boss Rush settings changed during the run |
+| `rush.online_leaderboard_unavailable` | Online leaderboard unavailable |
+| `rush.online_leaderboard_is_off` | Online leaderboard is off |
+| `rush.set_a_player_name_in_mod_settings` | Set a player name in Mod Settings |
+| `rush.name_taken_choose_another` | Name taken - choose another |
+| `rush.leaderboard_access_removed` | Leaderboard access removed |
+| `rush.leaderboard_maintenance_back_soon` | Leaderboard maintenance - back soon |
+| `rush.leaderboard_offline` | Leaderboard offline |
+| `rush.loading` | Loading... |
+| `rush.no_times_yet_be_the_first` | No times yet - be the first! |
+| `rush.online_top_10` | Online Top 10 |
+| `rush.turn_it_on_in_mod_settings` | Turn it on in Mod Settings |
+| `rush.you` | You |
+| `rush.replay_uploaded` | Replay uploaded: %s |
+| `rush.watch_it_on_the_website` | Watch it on the website |
+| `rush.replay_not_uploaded` | Replay not uploaded: %s |
+| `rush.replay_too_large` | replay too large |
+| `rush.run_not_found_on_the_server` | run not found on the server |
+| `rush.replay_from_the_website` | Replay from the website |
+| `rush.ghost_from_the_leaderboard` | Ghost from the leaderboard |
+| `rush.set_as_ghost` | Set as ghost |
+| `rush.ghost_set` | Ghost set |
+| `rush.no_replay_for_this_run` | No replay for this run |
+| `rush.leaderboard_is_still_loading` | Leaderboard is still loading |
+| `rush.every_boss_in_a_row` | Every boss in a row |
+| `rush.your_best` | Your Best |
+| `rush.online_rank` | Online Rank %d |
+| `rush.leaderboard_maintenance` | Leaderboard maintenance |
+| `rush.uploads_are_paused_new_runs_are_not` | Uploads are paused - new runs are not ranked. |
+| `rush.tampering_detected_glitchless_and_glitched_are_off` | Tampering detected: Glitchless and Glitched are off until you restart |
+| `rush.lazy_tweaks_is_not_allowed_in_times` | Lazy Tweaks is not allowed in %s - times will not be uploaded |
+| `rush.outdated_dusklight_version_times_will_not_be` | Outdated Dusklight version - %s times will not be uploaded |
+| `rush.practice_other_mods_and_cheats_are_not` | Practice: other mods and cheats are not allowed |
+| `rush.times_will_not_be_uploaded` | %s: times will not be uploaded |
+| `rush.leaderboard` | Leaderboard |
+| `rush.glitchless_and_glitched_are_disabled` | Glitchless and Glitched are disabled |
+| `rush.tampering_detected_restart_the_game_to_use` | Tampering detected: %s. Restart the game to use them again. |
+| `rush.lazy_tweaks_is_not_allowed_play_on` | Lazy Tweaks is not allowed, play on the official Dusklight build |
+| `rush.update_dusklight_to_the_latest_release` | update Dusklight to the latest release |
+| `rush.update_twilit_essentials_to_the_latest_release` | update Twilit Essentials to the latest release |
+| `rush.update_twilit_essentials_to` | update Twilit Essentials to %s |
+| `rush.leave_your_party` | leave your party |
+| `rush.disable_these_mods` | disable these mods: %s |
+| `rush.dusklight_cheats_forced_by_launch_options` | Dusklight cheats forced by launch options: %s |
+| `rush.mods_turned_off` | Mods turned off |
+| `rush.mods_turned_back_on` | Mods turned back on |
+| `rush.turned_off_for` | Turned off for %s: %s |
+| `rush.mod_not_allowed` | Mod not allowed |
+| `rush.stays_off_during` | %s stays off during %s. |
+| `rush.normal_mode` | Normal mode |
+| `rush.practice_mode` | Practice mode |
+| `rush.not_in_the_boss_rush` | not in the Boss Rush |
+| `rush.best` | Best  %s |
+| `rush.best_2` | Best  --:--.-- |
+| `rush.best_3` | Best |
+| `rush.sum_of_best` | Sum of Best  %s |
+| `rush.floor` | Floor %d / %d |
+| `rush.floor_single` | Floor %d |
+| `rush.start_phase` | <  Start: Phase %d/%d  > |
+| `rush.start` | <  Start: %s (%d/%d)  > |
+| `rush.start_phase_2` | Start Phase |
+| `rush.phase` | Phase |
+| `rush.fight` | Fight |
+| `rush.start_master_rush` | Start Master Rush |
+| `rush.leave_boss_rush` | Leave Boss Rush |
+| `rush.start_cave` | Start Cave |
+| `rush.new_record` | NEW RECORD! |
+| `rush.new_record_2` | New Record! |
+| `rush.retry` | RETRY |
+| `rush.fight_2` | Fight! |
+| `rush.draw` | Draw |
+| `rush.victory` | Victory |
+| `rush.defeat` | Defeat |
+| `rush.your_opponent_left_the_duel` | Your opponent left the duel |
+| `rush.opponent` | Opponent |
+| `rush.not_available_in_dungeon_rush` | Not available in Dungeon Rush. |
+| `rush.not_available_in_boss_rush` | Not available in Boss Rush. |
+| `rush.add_remove` | Add/Remove |
+| `rush.clear_slots` | Clear |
+| `rush.glitchless` | Glitchless: |
+| `rush.glitched` | Glitched: |
+| `rush.normal` | Normal: |
+| `rush.practice` | Practice: |
+| `rush.only_the_gear_and_hearts_link_has` |  only the gear and hearts Link\nhas when entering that dungeon.\nNo mods, no cheats. |
+| `rush.every_item_is_unlocked_no_mods_no` |  every item is unlocked except\nthe dungeon item and Double Clawshots\nuntil City in the Sky. No mods, no cheats. |
+| `rush.anything_goes_mods_cheats_and_every_twilit` |  anything goes. Mods, cheats and\nevery Twilit Essentials feature work.\nEvery item is unlocked. |
+| `rush.only_the_gear_and_hearts_link_has_2` |  only the gear and hearts Link\nhas at that boss. No mods, no cheats.\nTimes go to the Glitchless leaderboard. |
+| `rush.every_item_is_unlocked_no_mods_no_2` |  every item is unlocked.\nNo mods, no cheats. Times go to the\nGlitched leaderboard. |
+| `rush.glitched_rules_with_infinite_items_and_hearts` |  Glitched rules with infinite\nitems and hearts. D-Pad at a statue\nsets the start phase. Nothing is saved. |
+| `rush.anything_goes_mods_cheats_and_every_twilit_2` |  anything goes. Mods, cheats and\nevery Twilit Essentials feature work.\nTimes are not uploaded. |
+| `rush.back_to_boss_rush` | Back to Boss Rush |
+| `rush.leave_dungeon_rush` | Leave Dungeon Rush |
+| `rush.back_to_dungeon_rush` | Back to Dungeon Rush |
+| `rush.show_leaderboard` | Show Leaderboard |
+| `rush.transform_to_wolf` | Transform to wolf |
+| `rush.transform_to_human` | Transform to human |
+| `rush.change_mode` | Change Mode |
+| `rush.leave_duel` | Leave Duel |
+| `rush.mode` | Mode: %s |
+| `rush.vanilla_gear_and_hearts_for_each_dungeon` | Vanilla gear and hearts for each dungeon |
+| `rush.all_items_no_mods_or_cheats` | All items, no mods or cheats |
+| `rush.everything_allowed_all_items` | Everything allowed, all items |
+| `rush.times_are_not_uploaded` | Times are not uploaded |
+| `rush.vanilla_gear_uploads_to_the_glitchless_leaderboard` | Vanilla gear, uploads to the Glitchless leaderboard |
+| `rush.all_items_uploads_to_the_glitched_leaderboard` | All items, uploads to the Glitched leaderboard |
+| `rush.glitched_rules_infinite_items_no_best_times` | Glitched rules, infinite items, no best times or replays |
+| `rush.dungeon_rush_leaderboard` | Dungeon Rush Leaderboard |
+| `rush.not_available_yet` | Not available yet |
+| `rush.connection_lost` | Connection lost |
+| `rush.you_rejoin_your_party_when_it_is` | You rejoin your party when it is back. |
+| `rush.duel_cancelled` | Duel cancelled |
+| `rush.the_connection_to_the_server_was_lost` | The connection to the server was lost. |
+| `rush.rejoined_your_party` | Rejoined your party |
+| `rush.is_playing_press_a_in_the_hub` | %s is playing %s. Press A in the hub to join. |
+| `rush.is_fighting_press_a_in_the_chamber` | %s is fighting %s. Press A in the chamber to join. |
+| `rush.is_playing` | %s is playing %s |
+| `rush.is_fighting` | %s is fighting %s |
+| `rush.your_party_is_playing` | Your party is playing %s |
+| `rush.your_party_is_fighting` | Your party is fighting %s |
+| `rush.party_formed` | Party formed |
+| `rush.with_normal_mode_no_leaderboard` | With %s. Normal mode, no leaderboard. |
+| `rush.party_disbanded` | Party disbanded |
+| `rush.you_are_on_your_own_again` | You are on your own again. |
+| `rush.online_needs_an_update` | Online needs an update |
+| `rush.update_twilit_essentials_to_play_online` | Update Twilit Essentials to play online. |
+| `rush.online_is_not_available` | Online is not available |
+| `rush.this_player_is_banned` | This player is banned. |
+| `rush.invites_you_to_a_party` | %s invites you to a party |
+| `rush.walk_up_to_them_and_press_x` | Walk up to them and press X to join. |
+| `rush.cancelled_the_party_invite` | %s cancelled the party invite |
+| `rush.joined_the_party` | %s joined the party |
+| `rush.lost_connection` | %s lost connection |
+| `rush.they_can_rejoin_the_party_for_10` | They can rejoin the party for 10 minutes. |
+| `rush.rejoined_the_party` | %s rejoined the party |
+| `rush.left_the_party` | %s left the party |
+| `rush.challenges_you_to_a_duel` | %s challenges you to a duel |
+| `rush.walk_up_to_them_and_press_y` | Walk up to them and press Y to accept. |
+| `rush.cancelled_the_duel_challenge` | %s cancelled the duel challenge |
+| `rush.versus` | %s (Versus) |
+| `rush.together` | %s (Together) |
+| `rush.cave_of_ordeals` | Cave of Ordeals (%s) |
+| `rush.your_party` | your party |
+| `rush.your_partner` | your partner |
+| `rush.party_invite_cancelled` | Party invite cancelled |
+| `rush.party_invite_sent` | Party invite sent |
+| `rush.waiting_for_to_accept` | Waiting for %s to accept. |
+| `rush.waiting_for_to_confirm` | Waiting for %s to confirm. |
+| `rush.duel_challenge_cancelled` | Duel challenge cancelled |
+| `rush.duel_challenge_sent` | Duel challenge sent |
+| `rush.could_not_follow_your_party` | Could not follow your party |
+| `rush.go_back_to_the_dungeon_rush_hub` | Go back to the Dungeon Rush hub to join them. |
+| `rush.finish_what_you_are_doing_and_pick` | Finish what you are doing and pick the boss yourself. |
+| `rush.that_boss_is_not_available_here` | That boss is not available here. |
+| `rush.following` | Following %s |
+| `rush.went_back_to_the_hub` | %s went back to the hub |
+| `rush.your_party_goes_back_with_them` | Your party goes back with them. |
+| `rush.restarted_the_dungeon` | %s restarted the dungeon |
+| `rush.defeated_the_boss` | %s defeated the boss |
+| `rush.returned_to_the_chamber` | %s returned to the chamber |
+| `rush.died` | %s died |
+| `rush.the_fight_is_over_for_the_whole` | The fight is over for the whole party. |
+| `rush.restarted_the_fight` | %s restarted the fight |
+| `rush.cleared_the_cave` | %s cleared the cave |
+| `rush.shared_boss` | Shared boss |
+| `rush.you_are_fighting_s_boss_together` | You are fighting %s's boss together. |
+| `rush.joined_s_fight` | Joined %s's fight |
+| `rush.joined_your_party_s_fight` | Joined your party's fight |
+| `rush.leave` | Leave |
+| `rush.join_party` | Join party |
+| `rush.cancel_invite` | Cancel invite |
+| `rush.accept_duel` | Accept duel |
+| `rush.cancel_duel` | Cancel duel |
+| `rush.leave_the_party_with` | Leave the party with %s? |
+| `rush.join_run` | Join run |
+| `rush.join_fight` | Join fight |
+| `rush.dodge` | Dodge |
+| `rush.wants_to_restart` | %s wants to restart |
+| `rush.restart_requested` | Restart requested |
+| `rush.spectating` | Spectating %s |
+| `rush.waiting_for_your_party` | Waiting for your party |
+| `rush.next` | Next |
+| `rush.previous` | Previous |
+| `rush.online_is_paused` | Online is paused |
+| `rush.turn_off_to_see_other_players` | Turn off %s to see other players. |
+| `rush.online_needs_the_online_leaderboard_and_a` | Online needs the online leaderboard and a player name. |
+| `rush.online_is_off` | Online is off. |
+| `rush.online_is_not_available_in_this_dusklight` | Online is not available in this Dusklight build. |
+| `rush.online_needs_a_newer_twilit_essentials` | Online needs a newer Twilit Essentials. |
+| `rush.online_is_paused_turn_off` | Online is paused. Turn off %s. |
+| `rush.connects_when_you_enter_boss_rush_or` | Connects when you enter Boss Rush or Dungeon Rush. |
+| `rush.online_as_players` | Online as %s - %s players |
+| `rush.party` | Party: |
+| `rush.boss_models_shown_loading_missing` | Boss models: %s shown, %s loading, %s missing |
+| `rush.no_memory_for_boss_models` |  (no memory for boss models) |
+| `rush.host` |  (Host) |
+| `rush.you_2` |  (You) |
+| `rush.you_are_down` | You are down |
+| `rush.you_watch_your_party_until_the_fight` | You watch your party until the fight ends. |
+| `rush.party_run_started` | Party run started |
+| `rush.not_a_valid_boss_rush_replay` | Not a valid Boss Rush replay |
+| `rush.replay_file_is_truncated` | Replay file is truncated |
+| `rush.stand_in_the_chamber_as_hylian_link` | Stand in the chamber as Hylian Link |
+| `rush.link_s_models_do_not_match_this` | Link's models do not match this old replay |
+| `rush.old_replay_could_not_be_converted` | Old replay could not be converted |
+| `rush.replay_could_not_be_opened` | Replay could not be opened |
+| `rush.replay_could_not_be_read` | Replay could not be read |
+| `rush.replay_boss_is_not_available` | Replay boss is not available |
+| `rush.go_to_the_boss_rush_chamber_first` | Go to the Boss Rush chamber first |
+| `rush.then_pick_the_replay_again` | Then pick the replay again. |
+| `rush.old_replay_could_not_be_opened` | Old replay could not be opened |
+| `rush.a_pause_left_right_1s_1s_hold` | A Pause   Left/Right -1s/+1s (hold L: frames)   X Speed   Y Camera   B Exit |
+| `rush.play` | Play |
+| `rush.pause` | Pause |
+| `rush.game_cam` | Game cam |
+| `rush.free_cam` | Free cam |
+| `rush.replays_need_file_access` | Replays need file access |
+| `rush.not_available_in_this_dusklight_build` | Not available in this Dusklight build. |
+| `rush.another_file_dialog_is_open` | Another file dialog is open. |
+| `rush.replay_could_not_start` | Replay could not start |
+| `rush.stand_in_the_chamber_and_try_again` | Stand in the chamber and try again. |
+| `rush.loading_replay` | Loading replay... |
+| `rush.paused` | PAUSED |
+| `rush.free_cam_2` | FREE CAM |
+| `rush.splits` | %s  -  Splits |
+| `rush.segment` | Segment |
+| `rush.split_time` | Time |
+| `rush.pb` | PB |
+| `rush.best_seg` | Best Seg. |
+| `rush.pb_seg` | PB Seg. |
+| `rush.final_time` | Final Time |
+| `rush.personal_best` | Personal Best |
+| `rush.sum_of_best_2` | Sum of Best |
+| `rush.continue` | Continue |
+| `rush.leaderboard_view` | %s  -  Leaderboard |
+| `rush.leaderboard_locked_door` | Leaderboard locked - runs are not uploaded |
+| `rush.this_dungeon_is_locked_on_the_leaderboard` | this dungeon is locked on the leaderboard |
+| `rush.open_it_in_the_dungeon_rush_hub` | Open it in the Dungeon Rush hub |
+| `rush.dungeon_rush_replays_play_on_the_website` | Dungeon Rush replays play on the website |
+| `rush.the_game_ran_faster_than_real_time` | the game ran faster than real time |
+| `rush.te_online` | TE Online |
+| `rush.te_online.enabled` | TE Online |
+| `rush.te_online.enabled.help` | See other players in your own world. Only their look is shared, plus chat and voice chat. Pauses in Boss Rush and Dungeon Rush. Crests of Courage online is paused while TE Online is on, while its outfits stay active. |
+| `rush.te_online.name` | Player name |
+| `rush.te_online.name.help` | The name others see above you. It is the same as your leaderboard name. |
+| `rush.te_online.voice` | Voice chat |
+| `rush.te_online.voice.help` | **All**: everyone in TE Online.<br/>**Current area**: only players in your area.<br/>**Nearby**: only players close to you, the farther away the quieter.<br/>**Listen only**: you hear everyone in TE Online, your mic stays off.<br/>**Off**: no mic and you hear nobody.<br/>If you and the other player pick different modes, the smaller one counts. |
+| `rush.te_online.voice.all` | All |
+| `rush.te_online.voice.stage` | Current area |
+| `rush.te_online.voice.near` | Nearby |
+| `rush.te_online.voice.listen` | Listen only |
+| `rush.te_online.voice.off` | Off |
+| `rush.te_online.near_range` | Nearby range |
+| `rush.te_online.near_range.help` | How far away players in Nearby mode can still be heard. 3200 is the default, no limit. |
+| `rush.te_online.audio_3d` | 3D Audio |
+| `rush.te_online.audio_3d.help` | **On**: a player in your area sounds from where they stand, left or right. Works in every voice mode.<br/>**Off**: every voice sounds the same on both sides. |
+| `rush.te_online.players` | Players |
+| `rush.te_online.players_hint` | Select a player to change their volume or block them. |
+| `rush.te_online.blocked` | Blocked players |
+| `rush.te_online.blocked_hint` | Select a player to unblock them. |
+| `rush.te_online.player_volume` | Volume |
+| `rush.te_online.player_volume.help` | How loud this player is in the voice chat. |
+| `rush.te_online.block` | Block |
+| `rush.te_online.block.help` | You no longer see or hear each other and their messages are hidden. This blocks their IP address, so everyone playing from it is blocked too. |
+| `rush.te_online.unblock` | Unblock |
+| `rush.te_online.unblock.help` | This player and everyone on their IP address can see, hear and write to you again. |
+| `rush.te_online.elsewhere` | other area |
+| `rush.te_online.count` | %s online - %s here |
+| `rush.te_online.chat_voice` | Chat & voice |
+| `rush.te_online.chat.stage` | Area |
+| `rush.te_online.status_off` | TE Online is off. |
+| `rush.te_online.status_rush` | TE Online is paused in Boss Rush and Dungeon Rush. |
+| `rush.te_online.status_title` | Connects once you are in the game. |
+| `rush.te_online.status_connecting` | Connecting... |
+| `rush.te_online.status_online` | Online as %s. |
+| `rush.te_online.status_counts` | Online as %s - %s players online, %s in your area. |
+| `rush.te_online.pvp` | PvP |
+| `rush.te_online.pvp.help` | Players who both have PvP on can hit each other. Your name tag turns red for everyone. |
+| `rush.te_online.gear_sync` | Gear sync |
+| `rush.te_online.gear_sync.help` | Shows the custom outfits and gear of other players. Their models are cached on this PC and use up to 512 MB of disk space. |
+| `rush.te_online.away_afk` | AFK |
+| `rush.te_online.away_photo` | Photo Mode |
+| `rush.te_online.duel_agreed` | %s has agreed to duel with %s! |
+| `rush.te_online.duel_won` | %s won the duel against %s! |
+| `rush.te_online.cmd.duel_busy` | Too close to another duel. |
+| `rush.te_online.name_range` | Name tag range |
+| `rush.te_online.name_range.help` | How far away players' names still show above them. 9000 is the default, no limit. |
+| `rush.te_online.admin_badge` | Admin |
+| `rush.te_online.pvp_badge` | PvP |
+| `rush.te_online.you_admin` | You are a TE Online admin now. |
+| `rush.te_online.you_not_admin` | You are no longer a TE Online admin. |
+| `rush.te_online.forever` | permanently |
+| `rush.te_online.until` | until %s |
+| `rush.te_online.banned_title` | Banned from TE Online |
+| `rush.te_online.banned_you` | You are banned from TE Online %s. Reason: %s |
+| `rush.te_online.muted_you` | You are muted %s. Reason: %s |
+| `rush.te_online.unmuted_you` | You can write and talk again. |
+| `rush.te_online.unbanned_you` | You are no longer banned from TE Online. |
+| `rush.te_online.kicked_title` | Kicked from TE Online |
+| `rush.te_online.kicked_you` | You can join again in a minute. Reason: %s |
+| `rush.te_online.pvp_forced_off` | An admin switched your PvP off. |
+| `rush.te_online.tp_going` | Teleporting to %s... |
+| `rush.te_online.tp_moved_by` | %s is teleporting you to %s... |
+| `rush.te_online.tp_failed` | No spot known for that player yet, try again in a moment. |
+| `rush.te_online.status_kicked` | You were kicked, TE Online connects again in a minute. |
+| `rush.te_online.status_owner` | You are the owner. |
+| `rush.te_online.status_admin` | You are an admin. |
+| `rush.te_online.cmd.offline` | Commands only work while you are connected to TE Online. |
+| `rush.te_online.cmd.unknown` | Unknown command. Type / to see all commands. |
+| `rush.te_online.cmd.no_perm` | Only admins can do that. |
+| `rush.te_online.cmd.not_here` | That only works in TE Online. |
+| `rush.te_online.cmd.self` | You cannot do that to yourself. |
+| `rush.te_online.cmd.no_name` | Which player? Start typing the name after the command. |
+| `rush.te_online.cmd.usage_ban` | /ban name reason duration: keeps them out of TE Online (30m, 24h, 2d, 1w, empty = permanent) |
+| `rush.te_online.cmd.usage_mute` | /mute name reason duration: no chat and voice for them (30m, 24h, 2d, 1w, empty = permanent) |
+| `rush.te_online.cmd.usage_kick` | /kick name reason: throws them out, they can come back after a minute |
+| `rush.te_online.cmd.usage_unban` | /unban name: lifts their ban |
+| `rush.te_online.cmd.usage_unmute` | /unmute name: gives them chat and voice back |
+| `rush.te_online.cmd.usage_tp` | /tp name: takes you to them, also into another area. /tp name target: brings name to target |
+| `rush.te_online.cmd.usage_pvpoff` | /forcepvpoff name reason duration: keeps their PvP off (30m, 24h, 2d, 1w, empty or perm = permanent) |
+| `rush.te_online.cmd.usage_pvpon` | /forcepvpon name: lets them use PvP again |
+| `rush.te_online.cmd.pvp_locked` | PvP of %s is off %s. Reason: %s |
+| `rush.te_online.cmd.pvp_unlocked` | %s can use PvP again. |
+| `rush.te_online.cmd.tped` | teleported to %s. |
+| `rush.te_online.cmd.tp_brought` | %s was teleported to %s. |
+| `rush.te_online.cmd.tp_busy` | %s is in a duel right now. |
+| `rush.te_online.cmd.log` | %s: %s |
+| `rush.te_online.pvp_locked_you` | An admin switched your PvP off %s. Reason: %s |
+| `rush.te_online.pvp_unlocked_you` | You can use PvP again. |
+| `rush.te_online.cmd.usage_admin` | /admin name: makes them admin or takes it back |
+| `rush.te_online.cmd.banned` | %s is banned %s. Reason: %s |
+| `rush.te_online.cmd.muted` | %s is muted %s. Reason: %s |
+| `rush.te_online.cmd.unbanned` | %s is no longer banned. |
+| `rush.te_online.cmd.unmuted` | %s is no longer muted. |
+| `rush.te_online.cmd.kicked` | %s was kicked. |
+| `rush.te_online.cmd.pvp_off` | PvP of %s is switched off. |
+| `rush.te_online.cmd.admin_on` | %s is an admin now. |
+| `rush.te_online.cmd.admin_off` | %s is no longer an admin. |
+| `rush.te_online.cmd.not_found` | No player called %s. |
+| `rush.te_online.cmd.not_online` | %s is not in TE Online right now. |
+| `rush.te_online.cmd.protected` | You cannot do that to %s. |
+| `rush.te_online.cmd.usage_pvp` | /pvp name on\|off: duel someone close by. on = cheats allowed, off = cheats off (default), mods stay on |
+| `rush.te_online.duel.already` | You are already in a duel. |
+| `rush.te_online.duel.busy` | No duel right now. Get off your horse and finish what you are doing first. |
+| `rush.te_online.duel.not_here` | No player called %s here. |
+| `rush.te_online.duel.too_far` | %s is too far away, get closer first. |
+| `rush.te_online.duel.sent` | Duel challenge sent to %s (%s). They accept with /pvp and your name. |
+| `rush.te_online.duel.accepting` | Duel with %s accepted. |
+| `rush.te_online.duel.challenged` | %s challenges you to a duel (%s). Type /pvp %s to accept. |
+| `rush.te_online.duel.cheats_on` | cheats allowed |
+| `rush.te_online.duel.cheats_off` | cheats off |
+| `rush.te_online.duel.accept_hint` | Type /pvp %s in the chat to accept. |
+| `rush.te_online.cmd.usage_sumo` | /sumo name: sumo match with someone close by. /sumo alone leaves the match |
+| `rush.te_online.cmd.usage_y` | /y: accepts the last duel or sumo challenge |
+| `rush.te_online.duel.none` | You have no open duel or sumo challenge. |
+| `rush.te_online.sumo.challenged` | %s challenges you to a sumo match. Type /sumo %s to accept. |
+| `rush.te_online.sumo.notify` | %s challenges you to a sumo match |
+| `rush.te_online.sumo.accept_hint` | Type /sumo %s in the chat to accept. |
+| `rush.te_online.sumo.sent` | Sumo challenge sent to %s. They accept with /sumo and your name. |
+| `rush.te_online.sumo.accepting` | Sumo match with %s accepted. |
+| `rush.te_online.sumo.leaving` | You leave the sumo match. |
+| `rush.te_online.sumo.wolf` | Sumo only works in human form. |
+| `rush.te_online.sumo_agreed` | %s and %s start a sumo match! |
+| `rush.te_online.sumo_won` | %s won the sumo match against %s! |
+| `rush.te_online.duel.you_out` | You left the duel area |
+| `rush.te_online.duel.foe_out` | Your opponent left the duel area |
+| `rush.te_online.map` | Map |
+| `rush.te_online.map_players` | Map player icons |
+| `rush.te_online.map_players.help` | Show other players on the field and dungeon map. |
+| `rush.te_online.minimap_players` | Minimap player icons |
+| `rush.te_online.minimap_players.help` | Show other players in your area on the minimap. |
+| `rush.te_online.map_icon_size` | Map icon size |
+| `rush.te_online.map_icon_size.help` | Scale of player icons on the map and minimap. 100% is the default. |
+| `rush.te_online.map_hover_names` | Map hover names |
+| `rush.te_online.map_hover_names.help` | Show player names when hovering over their icon on the map. |
+| `rush.te_online.minimap_count` | Player count |
+| `rush.te_online.minimap_count.help` | Show how many players are online and in your area. |
+| `rush.te_online.display` | Display |
+| `rush.te_online.name_tags` | Player name tags |
+| `rush.te_online.show_duels` | Show other duels |
+| `rush.te_online.show_duels.help` | Off: other players' /pvp duels and their barrier are gone for you and you walk right through. The two fighting don't see you either. |
+| `rush.te_online.name_tags.help` | Show player names above other players in the world. |
+| `rush.te_online.chat` | Chat |
+| `rush.te_online.chat_timestamps` | Chat time stamps |
+| `rush.te_online.chat_timestamps.help` | Shows your computer's time in front of every new chat line. |
+| `rush.te_online.cmd.usage_tp_req` | /tp name: asks to teleport to them (they accept with /tpaccept or decline with /tpdeny) |
+| `rush.te_online.cmd.usage_tpaccept` | /tpaccept [name]: accepts a teleport request and brings them to you |
+| `rush.te_online.cmd.usage_tpdeny` | /tpdeny [name]: declines a teleport request |
+| `rush.te_online.cmd.tp_sent` | Teleport request sent to %s. |
+| `rush.te_online.cmd.tp_already` | You already sent a teleport request to %s. |
+| `rush.te_online.cmd.tp_accepted` | Accepted teleport request from %s. |
+| `rush.te_online.cmd.tp_denied` | Declined teleport request from %s. |
+| `rush.te_online.cmd.tp_was_denied` | %s declined your teleport request. |
+| `rush.te_online.cmd.tp_none` | You have no pending teleport requests. |
+| `rush.te_online.cmd.tp_none_from` | No pending teleport request from %s. |
+| `rush.te_online.tp.requested` | %s wants to teleport to you. Type /tpaccept to accept or /tpdeny to decline. |
+| `rush.te_online.cmd.usage_tpcancel` | /tpcancel [name]: takes back your teleport request |
+| `rush.te_online.cmd.tp_cancelled` | Took back your teleport request to %s. |
+| `rush.te_online.cmd.tp_none_out` | You have no open teleport request. |
+| `rush.te_online.cmd.tp_none_to` | You have no open teleport request to %s. |
+| `rush.te_online.tp.cancelled_by` | %s took back their teleport request. |
+| `rush.te_online.cmd.usage_ignore` | /ignore name: hides their chat, voice and teleport requests for you, type it again to undo |
+| `rush.te_online.ignore.on` | You are ignoring %s now. Type /ignore %s again to undo. |
+| `rush.te_online.ignore.off` | You no longer ignore %s. |
+| `rush.te_online.voice_icon` | Voice chat icon |
+| `rush.te_online.voice_icon.help` | **Next to name**: a speaker shows next to the name tag of whoever talks. Players without a name tag on screen still show on the left.<br/>**Left**: everyone who talks is listed on the left, above the chat. |
+| `rush.te_online.voice_icon.name` | Next to name |
+| `rush.te_online.voice_icon.left` | Left |
+| `rush.te_online.cmd.usage_tptoggle` | /tptoggle: turns teleport requests to you off or back on |
+| `rush.te_online.cmd.usage_msg` | /msg name message: private message |
+| `rush.te_online.cmd.usage_r` | /r message: answers the last private message |
+| `rush.te_online.cmd.usage_w` | /w name message: private message |
+| `rush.te_online.cmd.usage_afk` | /afk: shows you as AFK until you move again |
+| `rush.te_online.cmd.afk_on` | You are now shown as AFK. |
+| `rush.te_online.cmd.afk_off` | You are no longer AFK. |
+| `rush.te_online.cmd.usage_ping` | /ping: shows your ping to the server |
+| `rush.te_online.cmd.ping` | Ping: %s ms |
+| `rush.te_online.cmd.usage_list` | /list: everyone in TE Online and where they are |
+| `rush.te_online.cmd.usage_report` | /report name message: reports a player to the team |
+| `rush.te_online.cmd.usage_broadcast` | /broadcast message: announcement to everyone in TE Online |
+| `rush.te_online.cmd.usage_clearchat` | /clearchat: clears the chat for everyone |
+| `rush.te_online.cmd.usage_vanish` | /vanish: only admins see you, type it again to be visible |
+| `rush.te_online.cmd.reply_none` | Nobody sent you a private message yet. |
+| `rush.te_online.cmd.tp_off` | %s does not take teleport requests. |
+| `rush.te_online.cmd.tp_toggled_off` | Teleport requests to you are off now. |
+| `rush.te_online.cmd.tp_toggled_on` | Teleport requests to you are allowed again. |
+| `rush.te_online.cmd.reported` | Your report about %s was sent to the team. |
+| `rush.te_online.cmd.report_failed` | The report about %s could not be sent, try again later. |
+| `rush.te_online.cmd.report_wait` | You sent a lot of reports, wait a few minutes. |
+| `rush.te_online.cmd.report_off` | Reports are not set up on this server. |
+| `rush.te_online.cmd.report_no_text` | Write what happened after the name. |
+| `rush.te_online.cmd.pm_empty` | The message is empty. |
+| `rush.te_online.cmd.no_text` | Write the message after the command. |
+| `rush.te_online.cmd.chat_cleared` | Chat cleared for everyone. |
+| `rush.te_online.cmd.vanished` | %s is invisible now. |
+| `rush.te_online.cmd.unvanished` | %s is visible again. |
+| `rush.te_online.chat.pm` | PM |
+| `rush.te_online.chat.pm_to` | to |
+| `rush.te_online.chat.broadcast` | Broadcast |
+| `rush.te_online.chat_cleared` | The chat was cleared. |
+| `rush.te_online.chat.image_failed` | The picture could not be sent. |
+| `rush.te_online.chat.image_none` | No picture in the clipboard. |
+| `rush.te_online.cmd.usage_image` | /image: attaches the picture from the clipboard to your next message (admins, Ctrl+V works too) |
+| `rush.te_online.vanish_on` | Vanish on: only admins see you. |
+| `rush.te_online.vanish_off` | Vanish off: everyone sees you again. |
+| `rush.te_online.vanish_badge` | Vanish |
+| `rush.te_online.status_vanished` | Vanish is on. |
+| `rush.te_online.list.header` | In TE Online (%s): |
+| `rush.te_online.privacy.visibility` | Visibility |
+| `rush.te_online.privacy.interactions` | Interactions |
+| `rush.te_online.priv_map` | Show me on the map |
+| `rush.te_online.priv_map.help` | Allow other players to see your icon on the world map, dungeon map, and minimap. |
+| `rush.te_online.priv_location` | Show my area in player list |
+| `rush.te_online.priv_location.help` | Allow other players to see which area you are in on the online player list and /list. |
+| `rush.te_online.priv_custom_models` | Share custom models |
+| `rush.te_online.priv_custom_models.help` | Share your custom outfits and equipment models with other players. When off, others see vanilla models instead. |
+| `rush.te_online.priv_tp` | Allow teleport requests |
+| `rush.te_online.priv_tp.help` | Allow other players to send you /tp teleport requests. |
+| `rush.te_online.priv_pm` | Allow private messages |
+| `rush.te_online.priv_pm.help` | Allow other players to send you private messages with /msg. |
+| `rush.te_online.priv_duel` | Allow duel requests |
+| `rush.te_online.priv_duel.help` | Allow other players to challenge you to a duel with /pvp. |
+| `rush.te_online.cmd.pm_off` | %s does not accept private messages. |
+| `rush.te_online.cmd.duel_off` | %s does not accept duel requests. |
 
 </details>
 
