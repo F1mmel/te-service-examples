@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2313)
+## All keys (2311)
 
-Dumped keys for TE 3.1.6
+Dumped keys for TE 3.1.7
 
 <details><summary><code>settings</code> (170)</summary>
 
@@ -1883,7 +1883,7 @@ Dumped keys for TE 3.1.6
 
 </details>
 
-<details><summary><code>rush</code> (519)</summary>
+<details><summary><code>rush</code> (517)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2383,8 +2383,6 @@ Dumped keys for TE 3.1.6
 | `rush.te_online.chat.broadcast` | Broadcast |
 | `rush.te_online.chat_cleared` | The chat was cleared. |
 | `rush.te_online.chat.image_failed` | The picture could not be sent. |
-| `rush.te_online.chat.image_none` | No picture in the clipboard. |
-| `rush.te_online.cmd.usage_image` | /image: attaches the picture from the clipboard to your next message (admins, Ctrl+V works too) |
 | `rush.te_online.vanish_on` | Vanish on: only admins see you. |
 | `rush.te_online.vanish_off` | Vanish off: everyone sees you again. |
 | `rush.te_online.vanish_badge` | Vanish |
