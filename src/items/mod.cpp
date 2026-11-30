@@ -36,7 +36,11 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
     pouch.id = "example.rupee_pouch";
     pouch.name = "Rupee Pouch";
     // shown in the Info window (A on the item in the wheel)
-    pouch.description = "A small pouch with a few rupees left in it. Gives 5 rupees, works three times.";
+    // lines wrap on their own, only put \n before a new {bullet}
+    // {btn:X} etc. draw the button icon
+    pouch.description = "A small pouch with a few rupees left in it.\n"
+                        "{bullet}Press {btn:X} or {btn:Y} to shake out 5 rupees. Works three times.\n"
+                        "{bullet}Does nothing once it is empty.";
     pouch.icon_item = dItemNo_WALLET_LV1_e; // no own icon, so the game icon of this item
     // pouch.icon = "textures/rupee_pouch.bti";
     // pouch.is_unlocked = nullptr; // nullptr = always owned
