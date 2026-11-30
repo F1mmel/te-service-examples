@@ -4,7 +4,7 @@
 
 #define TWILIT_ESSENTIALS_ITEMS_SERVICE_ID "com.dusklight.twilit_essentials.items"
 #define TWILIT_ESSENTIALS_ITEMS_SERVICE_MAJOR 1u
-#define TWILIT_ESSENTIALS_ITEMS_SERVICE_MINOR 1u
+#define TWILIT_ESSENTIALS_ITEMS_SERVICE_MINOR 2u
 
 #define TWILIT_ESSENTIALS_ITEM_ID_MAX 63u
 
@@ -17,6 +17,8 @@
 
 typedef uint64_t TwilitEssentialsItemHandle;
 
+// files come from res/, or from the disc with "dvd:/res/Object/Boom.arc/bmdr/boom.bmd"
+
 struct TwilitEssentialsItemDesc {
     uint32_t struct_size;
 
@@ -25,6 +27,7 @@ struct TwilitEssentialsItemDesc {
 
     const char* name;
 
+    // {bullet} and {btn:A} work in here
     const char* description;
 
     // .bti or the icon of a game item
@@ -34,7 +37,7 @@ struct TwilitEssentialsItemDesc {
     // nullptr = always owned
     uint32_t (*is_unlocked)(void* user_data);
 
-    // return 0 for the error sound
+    // return 0 for the error sound, not needed with use_item
     uint32_t (*use)(void* user_data);
 
     // number under the icon, return 0 for none
@@ -53,11 +56,20 @@ struct TwilitEssentialsItemDesc {
     const char* model_brk;
 
     float model_scale;
+
+    // game item or item id for each part
+    uint32_t combine_a_item;
+    const char* combine_a_id;
+    uint32_t combine_b_item;
+    const char* combine_b_id;
+
+    // Link uses this game item instead
+    uint32_t use_item;
 };
 
 #define TWILIT_ESSENTIALS_ITEM_DESC_INIT                                                                  \
     {sizeof(TwilitEssentialsItemDesc), nullptr, nullptr, nullptr, nullptr, 0xFFu, nullptr, nullptr, nullptr, \
-        nullptr, 1.0f, nullptr, nullptr, nullptr, 1.0f}
+        nullptr, 1.0f, nullptr, nullptr, nullptr, 1.0f, 0xFFu, nullptr, 0xFFu, nullptr, 0xFFu}
 
 struct TwilitEssentialsItemsService {
     ServiceHeader header;
