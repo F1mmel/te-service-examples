@@ -8,6 +8,7 @@ DEFINE_MOD();
 IMPORT_OPTIONAL_SERVICE(TwilitEssentialsItemsService, svc_te_items);
 
 static TwilitEssentialsItemHandle s_pouch = 0;
+static TwilitEssentialsItemHandle s_bombBoomerangs[3] = {};
 static int s_charges = 3;
 
 static uint32_t use_pouch(void*) {
@@ -35,9 +36,7 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
     TwilitEssentialsItemDesc pouch = TWILIT_ESSENTIALS_ITEM_DESC_INIT;
     pouch.id = "example.rupee_pouch";
     pouch.name = "Rupee Pouch";
-    // shown in the Info window (A on the item in the wheel)
-    // lines wrap on their own, only put \n before a new {bullet}
-    // {btn:X} etc. draw the button icon
+    // Info window text, \n only before a {bullet}, {btn:X} draws the button
     pouch.description = "A small pouch with a few rupees left in it.\n"
                         "{bullet}Press {btn:X} or {btn:Y} to shake out 5 rupees. Works three times.\n"
                         "{bullet}Does nothing once it is empty.";
@@ -53,6 +52,27 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
     pouch.use = use_pouch;
     pouch.get_count = pouch_count;
     svc_te_items->add_item(mod_ctx, &pouch, &s_pouch);
+
+    // combined items, one per bomb type
+    const char* const ids[3] = {"example.bomb_boomerang", "example.water_bomb_boomerang", "example.bombling_boomerang"};
+    const char* const names[3] = {"Bomb Boomerang", "Water Bomb Boomerang", "Bombling Boomerang"};
+    const uint32_t bombs[3] = {dItemNo_NORMAL_BOMB_e, dItemNo_WATER_BOMB_e, dItemNo_POKE_BOMB_e};
+    for (int i = 0; i < 3; i++) {
+        TwilitEssentialsItemDesc bombBoomerang = TWILIT_ESSENTIALS_ITEM_DESC_INIT;
+        bombBoomerang.id = ids[i];
+        bombBoomerang.name = names[i];
+        bombBoomerang.description = "The Gale Boomerang with a bomb tied to it.\n"
+                                    "{bullet}Throw it like the boomerang.";
+        bombBoomerang.combine_a_item = dItemNo_BOOMERANG_e;
+        bombBoomerang.combine_b_item = bombs[i];
+        // Link throws the real boomerang, get_item_button tells you when it is the combined one
+        bombBoomerang.use_item = dItemNo_BOOMERANG_e;
+        // no own icon, the bombs show behind the game's boomerang icon like bomb arrows
+        bombBoomerang.icon_item = dItemNo_BOOMERANG_e;
+        // model straight out of the game's archive
+        bombBoomerang.model = "dvd:/res/Object/O_gD_boom.arc/bmdr/o_gd_boom.bmd";
+        svc_te_items->add_item(mod_ctx, &bombBoomerang, &s_bombBoomerangs[i]);
+    }
     return MOD_OK;
 }
 
@@ -62,6 +82,12 @@ MOD_EXPORT ModResult mod_update(ModError*) {
 
 MOD_EXPORT ModResult mod_shutdown(ModError*) {
     if (svc_te_items && s_pouch != 0) svc_te_items->remove_item(mod_ctx, s_pouch);
+
+    for (TwilitEssentialsItemHandle& handle : s_bombBoomerangs) {
+        if (svc_te_items && handle != 0) svc_te_items->remove_item(mod_ctx, handle);
+
+        handle = 0;
+    }
 
     s_pouch = 0;
     return MOD_OK;

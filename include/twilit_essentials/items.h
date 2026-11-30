@@ -4,7 +4,7 @@
 
 #define TWILIT_ESSENTIALS_ITEMS_SERVICE_ID "com.dusklight.twilit_essentials.items"
 #define TWILIT_ESSENTIALS_ITEMS_SERVICE_MAJOR 1u
-#define TWILIT_ESSENTIALS_ITEMS_SERVICE_MINOR 1u
+#define TWILIT_ESSENTIALS_ITEMS_SERVICE_MINOR 2u
 
 // Maximum length of an item id
 #define TWILIT_ESSENTIALS_ITEM_ID_MAX 63u
@@ -20,8 +20,9 @@
 
 typedef uint64_t TwilitEssentialsItemHandle;
 
-// An item on the Modded page(s) of the item wheel (and on Items > Modded in the Advanced UI).
-// The player puts it on X, Y or the Twilit Essentials Z button like a normal item
+// File paths: "x.bti" in the mod's res, "x.arc/bmdr/x.bmd" inside an uncompressed .arc there, "dvd:/res/Object/Boom.arc/bmdr/boom.bmd" from the game disc
+
+// An item on the Modded page of the item wheel and the Advanced UI, the player puts it on X, Y or Z
 struct TwilitEssentialsItemDesc {
     // Size of the struct, used for version compatibility
     uint32_t struct_size;
@@ -32,17 +33,17 @@ struct TwilitEssentialsItemDesc {
     // Display name shown in the wheel
     const char* name;
 
-    // Text of the Info window, it opens with A on the item in the wheel
+    // Info window text, lines wrap on their own, \n only before a {bullet}, {btn:A} etc. draw the button
     const char* description;
 
-    // Icon path in the mod's res folder, or a game item whose icon is used instead
+    // Icon .bti (see file paths above), or a game item whose icon is used instead, a combined item then shows its other part behind it like bomb arrows
     const char* icon;
     uint32_t icon_item;
 
     // Checks whether the player owns the item, nullptr = always owned
     uint32_t (*is_unlocked)(void* user_data);
 
-    // Called when the button is pressed in game, return 0 to play the error sound
+    // Called when the button is pressed, return 0 for the error sound, can be nullptr with use_item
     uint32_t (*use)(void* user_data);
 
     // Optional number shown under the icon, return 0 for none
@@ -54,7 +55,7 @@ struct TwilitEssentialsItemDesc {
     // Size in the item wheel, 1 = as big as the game's own items there
     float icon_scale;
 
-    // .bmd for the 3D preview in the Advanced UI, nullptr = icon_item's model
+    // .bmd for the 3D preview in the Advanced UI (see file paths above), nullptr = icon_item's model
     const char* model;
 
     // Optional .btk and .brk animations for the model, both loop
@@ -63,11 +64,20 @@ struct TwilitEssentialsItemDesc {
 
     // Size of the model in the preview, 1 = fills the box like the game's items
     float model_scale;
+
+    // Combined item of two parts (game item number or item id)
+    uint32_t combine_a_item;
+    const char* combine_a_id;
+    uint32_t combine_b_item;
+    const char* combine_b_id;
+
+    // Game item Link uses instead of calling use (the other item part becomes its mix item)
+    uint32_t use_item;
 };
 
 #define TWILIT_ESSENTIALS_ITEM_DESC_INIT                                                                  \
     {sizeof(TwilitEssentialsItemDesc), nullptr, nullptr, nullptr, nullptr, 0xFFu, nullptr, nullptr, nullptr, \
-        nullptr, 1.0f, nullptr, nullptr, nullptr, 1.0f}
+        nullptr, 1.0f, nullptr, nullptr, nullptr, 1.0f, 0xFFu, nullptr, 0xFFu, nullptr, 0xFFu}
 
 struct TwilitEssentialsItemsService {
     ServiceHeader header;
