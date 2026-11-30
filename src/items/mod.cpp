@@ -35,7 +35,10 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
     TwilitEssentialsItemDesc pouch = TWILIT_ESSENTIALS_ITEM_DESC_INIT;
     pouch.id = "example.rupee_pouch";
     pouch.name = "Rupee Pouch";
-    pouch.description = "A small pouch with a few rupees left in it. Gives 5 rupees, works three times.";
+    // lines wrap on their own
+    pouch.description = "A small pouch with a few rupees left in it.\n"
+                        "{bullet}Press {btn:X} or {btn:Y} to shake out 5 rupees. Works three times.\n"
+                        "{bullet}Does nothing once it is empty.";
     pouch.icon_item = dItemNo_WALLET_LV1_e;
     // pouch.icon = "textures/rupee_pouch.bti";
     // pouch.is_unlocked = nullptr; // always owned
