@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2333)
+## All keys (2342)
 
-Dumped keys for TE 3.1.8
+Dumped keys for TE 3.1.9
 
 <details><summary><code>settings</code> (170)</summary>
 
@@ -1883,7 +1883,7 @@ Dumped keys for TE 3.1.8
 
 </details>
 
-<details><summary><code>rush</code> (539)</summary>
+<details><summary><code>rush</code> (548)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2304,6 +2304,7 @@ Dumped keys for TE 3.1.8
 | `rush.te_online.sumo.accepting` | Sumo match with %s accepted. |
 | `rush.te_online.sumo.leaving` | You leave the sumo match. |
 | `rush.te_online.sumo.wolf` | Sumo only works in human form. |
+| `rush.te_online.sumo.time_draw` | Time's up! The sumo match ended in a draw. |
 | `rush.te_online.sumo_agreed` | %s and %s start a sumo match! |
 | `rush.te_online.sumo_won` | %s won the sumo match against %s! |
 | `rush.te_online.name_prompt.title` | Choose your name |
@@ -2319,6 +2320,7 @@ Dumped keys for TE 3.1.8
 | `rush.te_online.race.already` | You are already in a race. |
 | `rush.te_online.race.busy` | No race right now. Get off your horse and finish what you are doing first. |
 | `rush.te_online.race.wolf` | The race only works in human form. |
+| `rush.te_online.dense_model` | Your model "%s" is too high poly and causes flickering. Others see the vanilla model instead. |
 | `rush.te_online.race.won` | You won the race against %s! Time: %s |
 | `rush.te_online.race.lost` | %s won the race. Their time: %s |
 | `rush.te_online.race.foe_left` | %s left the race. You win! |
@@ -2330,6 +2332,9 @@ Dumped keys for TE 3.1.8
 | `rush.te_online.cmd.race_busy` | %s is busy right now (duel or race). |
 | `rush.te_online.duel.you_out` | You left the duel area |
 | `rush.te_online.duel.foe_out` | Your opponent left the duel area |
+| `rush.te_online.duel.time_draw` | Time's up! |
+| `rush.te_online.duel.time_win` | Time's up - more hearts |
+| `rush.te_online.duel.time_lose` | Time's up - fewer hearts |
 | `rush.te_online.map` | Map |
 | `rush.te_online.map_players` | Map player icons |
 | `rush.te_online.map_players.help` | Show other players on the field and dungeon map. |
@@ -2381,6 +2386,10 @@ Dumped keys for TE 3.1.8
 | `rush.te_online.cmd.afk_off` | You are no longer AFK. |
 | `rush.te_online.cmd.usage_ping` | /ping: shows your ping to the server |
 | `rush.te_online.cmd.ping` | Ping: %s ms |
+| `rush.te_online.cmd.usage_tps` | /tps: shows how the server is doing |
+| `rush.te_online.cmd.tps` | Server: %s TPS of 20, lag %s ms (worst %s ms), CPU %s, RAM %s MB |
+| `rush.te_online.cmd.tps_net` | Players: %s, messages %s/s in and %s/s out, traffic %s KB/s in and %s KB/s out |
+| `rush.te_online.cmd.tps_top` | Most data: %s with %s KB/s in and %s KB/s out |
 | `rush.te_online.cmd.usage_list` | /list: everyone in TE Online and where they are |
 | `rush.te_online.cmd.usage_report` | /report name message: reports a player to the team |
 | `rush.te_online.cmd.usage_broadcast` | /broadcast message: announcement to everyone in TE Online |
