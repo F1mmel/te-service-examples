@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2311)
+## All keys (2333)
 
-Dumped keys for TE 3.1.7
+Dumped keys for TE 3.1.8
 
 <details><summary><code>settings</code> (170)</summary>
 
@@ -1883,7 +1883,7 @@ Dumped keys for TE 3.1.7
 
 </details>
 
-<details><summary><code>rush</code> (517)</summary>
+<details><summary><code>rush</code> (539)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2221,7 +2221,7 @@ Dumped keys for TE 3.1.7
 | `rush.te_online.pvp` | PvP |
 | `rush.te_online.pvp.help` | Players who both have PvP on can hit each other. Your name tag turns red for everyone. |
 | `rush.te_online.gear_sync` | Gear sync |
-| `rush.te_online.gear_sync.help` | Shows the custom outfits and gear of other players. Their models are cached on this PC and use up to 512 MB of disk space. |
+| `rush.te_online.gear_sync.help` | Shows the custom outfits and gear of other players. Their models are only saved encrypted and can only be opened while online. |
 | `rush.te_online.away_afk` | AFK |
 | `rush.te_online.away_photo` | Photo Mode |
 | `rush.te_online.duel_agreed` | %s has agreed to duel with %s! |
@@ -2255,13 +2255,13 @@ Dumped keys for TE 3.1.7
 | `rush.te_online.cmd.not_here` | That only works in TE Online. |
 | `rush.te_online.cmd.self` | You cannot do that to yourself. |
 | `rush.te_online.cmd.no_name` | Which player? Start typing the name after the command. |
-| `rush.te_online.cmd.usage_ban` | /ban name reason duration: keeps them out of TE Online (30m, 24h, 2d, 1w, empty = permanent) |
-| `rush.te_online.cmd.usage_mute` | /mute name reason duration: no chat and voice for them (30m, 24h, 2d, 1w, empty = permanent) |
+| `rush.te_online.cmd.usage_ban` | /ban name duration reason: keeps them out of TE Online (30m, 24h, 2d, 1w, empty = permanent) |
+| `rush.te_online.cmd.usage_mute` | /mute name duration reason: no chat and voice for them (30m, 24h, 2d, 1w, empty = permanent) |
 | `rush.te_online.cmd.usage_kick` | /kick name reason: throws them out, they can come back after a minute |
 | `rush.te_online.cmd.usage_unban` | /unban name: lifts their ban |
 | `rush.te_online.cmd.usage_unmute` | /unmute name: gives them chat and voice back |
 | `rush.te_online.cmd.usage_tp` | /tp name: takes you to them, also into another area. /tp name target: brings name to target |
-| `rush.te_online.cmd.usage_pvpoff` | /forcepvpoff name reason duration: keeps their PvP off (30m, 24h, 2d, 1w, empty or perm = permanent) |
+| `rush.te_online.cmd.usage_pvpoff` | /forcepvpoff name duration reason: keeps their PvP off (30m, 24h, 2d, 1w, empty or perm = permanent) |
 | `rush.te_online.cmd.usage_pvpon` | /forcepvpon name: lets them use PvP again |
 | `rush.te_online.cmd.pvp_locked` | PvP of %s is off %s. Reason: %s |
 | `rush.te_online.cmd.pvp_unlocked` | %s can use PvP again. |
@@ -2295,8 +2295,8 @@ Dumped keys for TE 3.1.7
 | `rush.te_online.duel.cheats_off` | cheats off |
 | `rush.te_online.duel.accept_hint` | Type /pvp %s in the chat to accept. |
 | `rush.te_online.cmd.usage_sumo` | /sumo name: sumo match with someone close by. /sumo alone leaves the match |
-| `rush.te_online.cmd.usage_y` | /y: accepts the last duel or sumo challenge |
-| `rush.te_online.duel.none` | You have no open duel or sumo challenge. |
+| `rush.te_online.cmd.usage_y` | /y: accepts the last duel, sumo or race challenge |
+| `rush.te_online.duel.none` | You have no open duel, sumo or race challenge. |
 | `rush.te_online.sumo.challenged` | %s challenges you to a sumo match. Type /sumo %s to accept. |
 | `rush.te_online.sumo.notify` | %s challenges you to a sumo match |
 | `rush.te_online.sumo.accept_hint` | Type /sumo %s in the chat to accept. |
@@ -2306,6 +2306,28 @@ Dumped keys for TE 3.1.7
 | `rush.te_online.sumo.wolf` | Sumo only works in human form. |
 | `rush.te_online.sumo_agreed` | %s and %s start a sumo match! |
 | `rush.te_online.sumo_won` | %s won the sumo match against %s! |
+| `rush.te_online.name_prompt.title` | Choose your name |
+| `rush.te_online.name_prompt.body` | TE Online shows your name to every player. Pick your own name (3 to 16 characters) to play online. Names like Link, Zelda or Ganon are not allowed. You can change it later in the TE Online settings. |
+| `rush.te_online.name_prompt.ok` | Play online |
+| `rush.te_online.cmd.usage_race` | /race name: ice leaf race down Snowpeak against someone. /race alone leaves the race |
+| `rush.te_online.race.challenged` | %s challenges you to an ice leaf race down Snowpeak. Type /race %s to accept. |
+| `rush.te_online.race.notify` | %s challenges you to a race |
+| `rush.te_online.race.accept_hint` | Type /race %s in the chat to accept. |
+| `rush.te_online.race.accepting` | Race with %s accepted. |
+| `rush.te_online.race.starting` | Race against %s! Off to Snowpeak. |
+| `rush.te_online.race.leaving` | You leave the race. |
+| `rush.te_online.race.already` | You are already in a race. |
+| `rush.te_online.race.busy` | No race right now. Get off your horse and finish what you are doing first. |
+| `rush.te_online.race.wolf` | The race only works in human form. |
+| `rush.te_online.race.won` | You won the race against %s! Time: %s |
+| `rush.te_online.race.lost` | %s won the race. Their time: %s |
+| `rush.te_online.race.foe_left` | %s left the race. You win! |
+| `rush.te_online.race.left` | You left the race. |
+| `rush.te_online.race.cancelled` | The race was cancelled. |
+| `rush.te_online.race_agreed` | %s and %s start an ice leaf race! |
+| `rush.te_online.race_won` | %s won the ice leaf race against %s! |
+| `rush.te_online.cmd.race_sent` | Race challenge sent to %s. They accept with /race and your name. |
+| `rush.te_online.cmd.race_busy` | %s is busy right now (duel or race). |
 | `rush.te_online.duel.you_out` | You left the duel area |
 | `rush.te_online.duel.foe_out` | Your opponent left the duel area |
 | `rush.te_online.map` | Map |
