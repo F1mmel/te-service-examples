@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2342)
+## All keys (2481)
 
-Dumped keys for TE 3.1.9
+Dumped keys for TE 3.2.0
 
 <details><summary><code>settings</code> (170)</summary>
 
@@ -253,7 +253,7 @@ Dumped keys for TE 3.1.9
 
 </details>
 
-<details><summary><code>qol</code> (40)</summary>
+<details><summary><code>qol</code> (48)</summary>
 
 | Key | English |
 | --- | --- |
@@ -280,7 +280,7 @@ Dumped keys for TE 3.1.9
 | `qol.switch_target_with_right_stick` | Switch target with right stick |
 | `qol.switch_target_with_right_stick.help` | While locked on, flick the **right stick** towards another enemy to target it. |
 | `qol.manual_jump` | Manual jump |
-| `qol.manual_jump.help` | Jump from the ground with {btn:JUMP} (Controls tab) as human or wolf; on walls and ladders it climbs faster. The button loses its normal action. |
+| `qol.manual_jump.help` | Jump from the ground with {btn:JUMP} (Controls tab) as human or wolf; on climbing walls it (or {btn:B}) leaps in the stick direction. The button loses its normal action. |
 | `qol.disable_sword_flourish` | Disable sword flourish |
 | `qol.disable_sword_flourish.help` | Link sheathes his sword without twirling it after a kill. |
 | `qol.remove_enemy_combat_music` | Remove enemy combat music |
@@ -297,6 +297,14 @@ Dumped keys for TE 3.1.9
 | `qol.epona.hold_sprint_button` | Hold sprint button |
 | `qol.epona.auto_gallop` | Auto-gallop |
 | `qol.epona.auto_gallop.help` | Epona gallops at full speed without spurs while you push the stick forward.<br/>**Always**: always full speed.<br/>**Hold sprint button**: only while you hold {btn:SPRINT}. |
+| `qol.sit_mod` | Sit |
+| `qol.sit_mod.help` | Adds a Sit item to Quick Access and the Online item wheel page so Link can sit down anywhere. Only while TE Online is on. |
+| `qol.sit_item` | Sit |
+| `qol.sit_item.desc` | Take a seat and rest anywhere on solid ground. |
+| `qol.canoe_item` | Canoe |
+| `qol.canoe_item.desc` | Spawns a canoe on the water in front of you. Swim to it or jump in to ride it. Only while TE Online is on. |
+| `qol.canoe_e3_item` | Two-Seat Canoe |
+| `qol.canoe_e3_item.desc` | Spawns a two-seat canoe on the water in front of you. Another TE Online player can ride along in the back seat. Only while TE Online is on. |
 
 </details>
 
@@ -343,7 +351,7 @@ Dumped keys for TE 3.1.9
 
 </details>
 
-<details><summary><code>stamina</code> (93)</summary>
+<details><summary><code>stamina</code> (96)</summary>
 
 | Key | English |
 | --- | --- |
@@ -353,6 +361,7 @@ Dumped keys for TE 3.1.9
 | `stamina_activities.rolls_side_hops_backflips` | Rolls, side hops & backflips |
 | `stamina_activities.blocking_with_the_shield` | Blocking with the shield |
 | `stamina_activities.climbing_walls` | Climbing walls |
+| `stamina_activities.climb_jumps` | Climb jumps |
 | `stamina_activities.hanging_on_ledges` | Hanging on ledges |
 | `stamina_dialog.combat` | Combat |
 | `stamina_dialog.movement` | Movement |
@@ -376,6 +385,8 @@ Dumped keys for TE 3.1.9
 | `stamina_costs.continuous_drain_per.bullet_time.help` | Drain during Bullet Time. At 100% a full meter lasts about 10 seconds. |
 | `stamina_costs.continuous_drain_per.climbing` | Climbing |
 | `stamina_costs.continuous_drain_per.climbing.help` | Drain while climbing. |
+| `stamina_costs.actions_cost_per.climb_jump` | Climb jump |
+| `stamina_costs.actions_cost_per.climb_jump.help` | Stamina per jump on a climbing wall. |
 | `stamina_costs.continuous_drain_per.ledge_hang_shimmy` | Ledge hang & shimmy |
 | `stamina_costs.continuous_drain_per.ledge_hang_shimmy.help` | Drain while hanging on ledges. |
 | `stamina_costs.continuous_drain_per.crawling` | Crawling |
@@ -1427,7 +1438,7 @@ Dumped keys for TE 3.1.9
 
 </details>
 
-<details><summary><code>map_markers</code> (45)</summary>
+<details><summary><code>map_markers</code> (46)</summary>
 
 | Key | English |
 | --- | --- |
@@ -1464,6 +1475,7 @@ Dumped keys for TE 3.1.9
 | `map_markers.symbols.poe` | Poe |
 | `map_markers.symbols.alert` | Alert |
 | `map_markers.symbols.insect` | Insect |
+| `map_markers.symbols.leaf` | Leaf |
 | `map_markers.colors.red` | Red |
 | `map_markers.colors.orange` | Orange |
 | `map_markers.colors.yellow` | Yellow |
@@ -1479,7 +1491,7 @@ Dumped keys for TE 3.1.9
 
 </details>
 
-<details><summary><code>collection</code> (101)</summary>
+<details><summary><code>collection</code> (102)</summary>
 
 | Key | English |
 | --- | --- |
@@ -1508,7 +1520,7 @@ Dumped keys for TE 3.1.9
 | `menus.collection_screen.unlock.always` | Always |
 | `menus.collection_screen.unlock_randomizer` | Always off in the Randomizer. |
 | `menus.collection_screen.yeti_textures` | Yeti Textures |
-| `menus.collection_screen.yeti_textures.help` | Only Clothes changes just the outfit, but switches the sword, shield, bow, face and hair to the Yeti look on Snowpeak and in Snowpeak Ruins. |
+| `menus.collection_screen.yeti_textures.help` | Only Clothes changes just the outfit, Everything also gives the sword, shield, bow, face and hair the Yeti look. |
 | `menus.collection_screen.yeti_textures.tunic` | Only Clothes |
 | `menus.collection_screen.yeti_textures.all` | Everything |
 | `menus.collection_screen.chain_mail` | See-through Chain Mail |
@@ -1562,6 +1574,7 @@ Dumped keys for TE 3.1.9
 | `advanced_collection.tab.collection` | Collection |
 | `advanced_collection.tab.expansions` | Expansions |
 | `advanced_collection.tab.modded` | Modded |
+| `advanced_collection.tab.online` | Online |
 | `advanced_collection.tab.settings` | Settings |
 | `advanced_collection.expansions.wallets` | Wallets |
 | `advanced_collection.expansions.bomb_bags` | Bomb Bags |
@@ -1883,7 +1896,7 @@ Dumped keys for TE 3.1.9
 
 </details>
 
-<details><summary><code>rush</code> (548)</summary>
+<details><summary><code>rush</code> (674)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2294,17 +2307,19 @@ Dumped keys for TE 3.1.9
 | `rush.te_online.duel.cheats_on` | cheats allowed |
 | `rush.te_online.duel.cheats_off` | cheats off |
 | `rush.te_online.duel.accept_hint` | Type /pvp %s in the chat to accept. |
-| `rush.te_online.cmd.usage_sumo` | /sumo name: sumo match with someone close by. /sumo alone leaves the match |
+| `rush.te_online.cmd.usage_sumo` | /sumo name on\|off: sumo match with someone close by. on = with stamina, off = without stamina (default). /sumo alone leaves the match |
 | `rush.te_online.cmd.usage_y` | /y: accepts the last duel, sumo or race challenge |
 | `rush.te_online.duel.none` | You have no open duel, sumo or race challenge. |
-| `rush.te_online.sumo.challenged` | %s challenges you to a sumo match. Type /sumo %s to accept. |
+| `rush.te_online.sumo.challenged` | %s challenges you to a sumo match (%s). Type /sumo %s to accept. |
 | `rush.te_online.sumo.notify` | %s challenges you to a sumo match |
 | `rush.te_online.sumo.accept_hint` | Type /sumo %s in the chat to accept. |
-| `rush.te_online.sumo.sent` | Sumo challenge sent to %s. They accept with /sumo and your name. |
+| `rush.te_online.sumo.sent` | Sumo challenge sent to %s (%s). They accept with /sumo and your name. |
 | `rush.te_online.sumo.accepting` | Sumo match with %s accepted. |
 | `rush.te_online.sumo.leaving` | You leave the sumo match. |
 | `rush.te_online.sumo.wolf` | Sumo only works in human form. |
 | `rush.te_online.sumo.time_draw` | Time's up! The sumo match ended in a draw. |
+| `rush.te_online.sumo.stamina_on` | stamina on |
+| `rush.te_online.sumo.stamina_off` | stamina off |
 | `rush.te_online.sumo_agreed` | %s and %s start a sumo match! |
 | `rush.te_online.sumo_won` | %s won the sumo match against %s! |
 | `rush.te_online.name_prompt.title` | Choose your name |
@@ -2342,14 +2357,18 @@ Dumped keys for TE 3.1.9
 | `rush.te_online.minimap_players.help` | Show other players in your area on the minimap. |
 | `rush.te_online.map_icon_size` | Map icon size |
 | `rush.te_online.map_icon_size.help` | Scale of player icons on the map and minimap. 100% is the default. |
+| `rush.te_online.map_head_icons` | Custom player icons |
+| `rush.te_online.map_head_icons.help` | Show each player's own head on the maps instead of Link and the wolf. |
 | `rush.te_online.map_hover_names` | Map hover names |
 | `rush.te_online.map_hover_names.help` | Show player names when hovering over their icon on the map. |
 | `rush.te_online.minimap_count` | Player count |
 | `rush.te_online.minimap_count.help` | Show how many players are online and in your area. |
+| `rush.te_online.minimap_kakariko` | Kakariko on minimap |
+| `rush.te_online.minimap_kakariko.help` | Show Kakariko Village on the Hyrule Field minimap. |
 | `rush.te_online.display` | Display |
 | `rush.te_online.name_tags` | Player name tags |
 | `rush.te_online.show_duels` | Show other duels |
-| `rush.te_online.show_duels.help` | Off: other players' /pvp duels and their barrier are gone for you and you walk right through. The two fighting don't see you either. |
+| `rush.te_online.show_duels.help` | Off: other players' /pvp barriers are hidden and have no collision, while you still see the fighters. Players in a duel never see outsiders. |
 | `rush.te_online.name_tags.help` | Show player names above other players in the world. |
 | `rush.te_online.chat` | Chat |
 | `rush.te_online.chat_timestamps` | Chat time stamps |
@@ -2427,6 +2446,8 @@ Dumped keys for TE 3.1.9
 | `rush.te_online.priv_location.help` | Allow other players to see which area you are in on the online player list and /list. |
 | `rush.te_online.priv_custom_models` | Share custom models |
 | `rush.te_online.priv_custom_models.help` | Share your custom outfits and equipment models with other players. When off, others see vanilla models instead. |
+| `rush.te_online.priv_friend_online` | Tell friends when I come online |
+| `rush.te_online.priv_friend_online.help` | Your friends get a chat message when you join TE Online. |
 | `rush.te_online.priv_tp` | Allow teleport requests |
 | `rush.te_online.priv_tp.help` | Allow other players to send you /tp teleport requests. |
 | `rush.te_online.priv_pm` | Allow private messages |
@@ -2435,6 +2456,118 @@ Dumped keys for TE 3.1.9
 | `rush.te_online.priv_duel.help` | Allow other players to challenge you to a duel with /pvp. |
 | `rush.te_online.cmd.pm_off` | %s does not accept private messages. |
 | `rush.te_online.cmd.duel_off` | %s does not accept duel requests. |
+| `rush.te_online.cmd.usage_party` | /party invite\|accept\|decline\|leave\|kick\|disband\|create\|sync\|private\|warp\|list: manage your TE Online party |
+| `rush.te_online.party.status_offline` | Connect to TE Online to create or join a party. |
+| `rush.te_online.party.status_none` | Not in a party. Use /party <name> in chat to invite someone or create one below. |
+| `rush.te_online.party.status_in` | Party (%s) - Leader: %s \| Sync: %s \| Visibility: %s |
+| `rush.te_online.party.state_on` | On |
+| `rush.te_online.party.state_off` | Off |
+| `rush.te_online.party.vis_private` | Private |
+| `rush.te_online.party.vis_public` | Public |
+| `rush.te_online.party.settings` | Party Settings |
+| `rush.te_online.party.sync` | World Sync |
+| `rush.te_online.party.sync.help` | Transfers all party members into the leader's world and syncs world progress, switches, items and enemies. Each member's own world is backed up and restored when Sync turns off or they leave. Leader only. |
+| `rush.te_online.party.private` | Private Party |
+| `rush.te_online.party.private.help` | Hides the party from everyone outside, including the server map, player list, chat, voice and teleport requests. Leader only. |
+| `rush.te_online.party.open_invite` | Members can invite |
+| `rush.te_online.party.open_invite.help` | Lets non-leader party members invite other players with /party invite. Leader only. |
+| `rush.te_online.party.actions` | Party Actions |
+| `rush.te_online.party.create_btn` | Create Party |
+| `rush.te_online.party.create_btn.help` | Creates a new TE Online party with you as leader. |
+| `rush.te_online.party.warp_btn` | Warp to Leader |
+| `rush.te_online.party.warp_btn.help` | Teleports you to the party leader while World Sync is on. |
+| `rush.te_online.party.leave_btn` | Leave Party |
+| `rush.te_online.party.leave_btn.help` | Leaves your current party and restores your own world if synced. |
+| `rush.te_online.party.disband_btn` | Disband Party |
+| `rush.te_online.party.disband_btn.help` | Disbands the party for everyone. Leader only. |
+| `rush.te_online.party.members` | Party Members |
+| `rush.te_online.party.members_hint` | The leader has a purple name tag for party members. Leader: click a member to kick them. |
+| `rush.te_online.party.invites` | Party Invites |
+| `rush.te_online.party.invites_hint` | Click an invite to join, or type /party accept in chat. |
+| `rush.te_online.party.leader_tag` | Leader |
+| `rush.te_online.party.you_tag` | You |
+| `rush.te_online.party.invite_row` | Invite from %s (click to join) |
+| `rush.te_online.party.invite_got` | %s invited you to a party. Type /party accept or /y to join. |
+| `rush.te_online.party.created` | Party created. Invite players with /party <name>. |
+| `rush.te_online.party.invited` | Invited %s to your party. |
+| `rush.te_online.party.joined` | %s joined the party. |
+| `rush.te_online.party.joined_self` | Joined %s's party. |
+| `rush.te_online.party.left` | %s left the party. |
+| `rush.te_online.party.left_self` | You left the party. |
+| `rush.te_online.party.new_leader` | %s is now the party leader. |
+| `rush.te_online.party.disbanded` | The party was disbanded. |
+| `rush.te_online.party.kicked` | You were kicked from the party. |
+| `rush.te_online.party.kick_done` | Kicked %s from the party. |
+| `rush.te_online.party.declined` | Declined %s's party invite. |
+| `rush.te_online.party.was_declined` | %s declined your party invite. |
+| `rush.te_online.party.sync_on` | World Sync enabled. |
+| `rush.te_online.party.sync_off` | World Sync disabled. |
+| `rush.te_online.party.priv_on` | Private Party enabled: hidden from outside. |
+| `rush.te_online.party.priv_off` | Private Party disabled: visible to everyone again. |
+| `rush.te_online.party.open_inv_on` | Members can now invite players. |
+| `rush.te_online.party.open_inv_off` | Only the leader can invite players. |
+| `rush.te_online.party.already` | You are already in a party. |
+| `rush.te_online.party.not_in_party` | You are not in a party. |
+| `rush.te_online.party.leader_only` | Only the party leader can do that. |
+| `rush.te_online.party.full` | That party is full. |
+| `rush.te_online.party.already_member` | %s is already in your party. |
+| `rush.te_online.party.already_invited` | You already invited %s. |
+| `rush.te_online.party.no_invite` | No open party invite. |
+| `rush.te_online.party.no_invite_from` | No open party invite from %s. |
+| `rush.te_online.party.not_member` | %s is not in your party. |
+| `rush.te_online.party.sync_required` | World Sync must be on to warp to the leader. |
+| `rush.te_online.party.warp_unavailable` | Cannot warp to the leader right now. |
+| `rush.te_online.party.transferring` | Transferring to %s's world... Your own world is backed up. |
+| `rush.te_online.party.restored` | Your own world has been restored. |
+| `rush.te_online.party.info_chat` | Party: %s \| Sync: %s \| Visibility: %s |
+| `rush.te_online.party.save_blocked` | Saving is disabled while in another player's synced world. Your own save is protected; only the party leader can save. |
+| `rush.te_online.party.save_protected_status` | Your own save is protected (only the party leader can save). |
+| `rush.te_online.party.save_protected_chat` | Save protection active: your own save file will not be overwritten and will be restored when you leave. |
+| `rush.te_online.party.auto_follow` | Auto-Follow Leader |
+| `rush.te_online.party.auto_follow.help` | Automatically warp to the party leader whenever they enter a new area while World Sync is enabled. |
+| `rush.te_online.party.leader_moved` | %s entered a new area. Use /party warp to follow. |
+| `rush.te_online.party.hud` | Party HUD |
+| `rush.te_online.party.hud.help` | Shows other party members' hearts, form and current area on screen. |
+| `rush.te_online.party.wolf_tag` | Wolf |
+| `rush.te_online.party.hud_scale` | Party HUD size |
+| `rush.te_online.party.hud_scale.help` | Scale of the party HUD cards. 100% is the default. |
+| `rush.te_online.party.hud_bg` | Party HUD background |
+| `rush.te_online.party.hud_bg.help` | Opacity of the party HUD background and border. 0% hides the box completely. |
+| `rush.te_online.party.hud_icons` | Party HUD icons |
+| `rush.te_online.party.hud_icons.help` | Show each party member's head icon on the party HUD. |
+| `rush.te_online.party.hud_area` | Party HUD area |
+| `rush.te_online.party.hud_area.help` | Show each party member's current area and distance on the party HUD. |
+| `rush.te_online.voice.party` | Party |
+| `rush.te_online.cmd.usage_friend` | /friend add\|remove\|list <name>: manage your TE Online friends |
+| `rush.te_online.friends` | Friends |
+| `rush.te_online.friends_hint` | Friends are highlighted in mint green on the map, minimap and name tags. |
+| `rush.te_online.friends.add` | Add friend |
+| `rush.te_online.friends.remove` | Remove friend |
+| `rush.te_online.friends.badge` | Friend |
+| `rush.te_online.friends.online` | %s is now online. |
+| `rush.te_online.friends.offline` | Offline |
+| `rush.te_online.friends.empty` | Your friends list is empty. |
+| `rush.te_online.friends.list` | Friends (%s): %s |
+| `rush.te_online.friends.added` | Added %s to your friends. |
+| `rush.te_online.friends.removed` | Removed %s from your friends. |
+| `rush.te_online.friends.already` | %s is already on your friends list. |
+| `rush.te_online.friends.not_found` | %s is not on your friends list. |
+| `rush.te_online.cmd.friend_sent` | Friend request sent to %s. They accept with /friend add and your name. |
+| `rush.te_online.friends.request` | %s wants to be your friend. Type /friend add %s to accept. |
+| `rush.te_online.friends.request_notify` | %s sent you a friend request |
+| `rush.te_online.friends.accept_hint` | Type /friend add %s in the chat to accept. |
+| `rush.te_online.party.voice` | Party voice chat |
+| `rush.te_online.party.voice.help` | Only talk to and hear your party members across all areas. |
+| `rush.te_online.party.seed_downloading` | Downloading Randomizer seed '%s'... |
+| `rush.te_online.party.seed_synced` | Synced Randomizer seed: %s |
+| `rush.te_online.party.seed_need_rando` | Downloaded Randomizer seed '%s'. Switch to Randomizer mode to sync with %s. |
+| `rush.te_online.party.seed_need_rando_have` | Randomizer seed '%s' is ready. Switch to Randomizer mode to sync with %s. |
+| `rush.te_online.party.seed_host_vanilla` | %s is playing Vanilla. Switch to Vanilla mode to sync. |
+| `rush.te_online.party.seed_missing_host` | Could not read the host's Randomizer seed. |
+| `rush.te_online.party.seed_corrupt` | Downloaded Randomizer seed was invalid. |
+| `rush.te_online.party.seed_write_failed` | Could not save the downloaded Randomizer seed. |
+| `rush.te_online.party.seed_activate_failed` | Could not activate the host's Randomizer seed. |
+| `rush.te_online.party.seed_timeout` | Timed out while downloading the Randomizer seed. |
 
 </details>
 
