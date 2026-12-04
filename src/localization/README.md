@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2481)
+## All keys (2483)
 
-Dumped keys for TE 3.2.2
+Dumped keys for TE 3.2.3
 
 <details><summary><code>settings</code> (170)</summary>
 
@@ -1169,7 +1169,7 @@ Dumped keys for TE 3.2.2
 
 </details>
 
-<details><summary><code>photo_mode</code> (222)</summary>
+<details><summary><code>photo_mode</code> (224)</summary>
 
 | Key | English |
 | --- | --- |
@@ -1395,6 +1395,8 @@ Dumped keys for TE 3.2.2
 | `photo_mode.photo_saved` | Photo saved |
 | `photo_mode.photo_failed` | Photo failed |
 | `photo_mode.the_photo_could_not_be_2` | The photo could not be saved. |
+| `photo_mode.graphics_preset` | Graphics preset |
+| `photo_mode.help.graphics_preset` | Same as the preset in the Graphics tab, so you can switch to Ultra for a photo. |
 
 </details>
 
@@ -2456,7 +2458,7 @@ Dumped keys for TE 3.2.2
 | `rush.te_online.priv_duel.help` | Allow other players to challenge you to a duel with /pvp. |
 | `rush.te_online.cmd.pm_off` | %s does not accept private messages. |
 | `rush.te_online.cmd.duel_off` | %s does not accept duel requests. |
-| `rush.te_online.cmd.usage_party` | /party invite\|accept\|decline\|leave\|kick\|disband\|create\|sync\|private\|warp\|list: manage your TE Online party |
+| `rush.te_online.cmd.usage_party` | /party invite\|accept\|decline\|leave\|kick\|disband\|create\|sync\|private\|warp\|resync\|list: manage your TE Online party |
 | `rush.te_online.party.status_offline` | Connect to TE Online to create or join a party. |
 | `rush.te_online.party.status_none` | Not in a party. Use /party <name> in chat to invite someone or create one below. |
 | `rush.te_online.party.status_in` | Party (%s) - Leader: %s \| Sync: %s \| Visibility: %s |
@@ -2517,6 +2519,10 @@ Dumped keys for TE 3.2.2
 | `rush.te_online.party.not_member` | %s is not in your party. |
 | `rush.te_online.party.sync_required` | World Sync must be on to warp to the leader. |
 | `rush.te_online.party.warp_unavailable` | Cannot warp to the leader right now. |
+| `rush.te_online.party.resync` | Full resync requested. The leader sends the world again. |
+| `rush.te_online.party.resync_off` | World Sync must be on to resync. |
+| `rush.te_online.party.resync_wait` | Please wait a few seconds before the next resync. |
+| `rush.te_online.party.resync_unavailable` | The leader cannot send the world right now. |
 | `rush.te_online.party.transferring` | Transferring to %s's world... Your own world is backed up. |
 | `rush.te_online.party.restored` | Your own world has been restored. |
 | `rush.te_online.party.info_chat` | Party: %s \| Sync: %s \| Visibility: %s |
@@ -2544,11 +2550,13 @@ Dumped keys for TE 3.2.2
 | `rush.te_online.friends.add` | Add friend |
 | `rush.te_online.friends.remove` | Remove friend |
 | `rush.te_online.friends.badge` | Friend |
-| `rush.te_online.friends.online` | %s is now online. |
+| `rush.te_online.friends.online` | Online |
 | `rush.te_online.friends.offline` | Offline |
 | `rush.te_online.friends.empty` | Your friends list is empty. |
 | `rush.te_online.friends.list` | Friends (%s): %s |
 | `rush.te_online.friends.added` | Added %s to your friends. |
+| `rush.te_online.friends.came_online` | %s is now online. |
+| `rush.te_online.friends.is_online` | %s is online. |
 | `rush.te_online.friends.removed` | Removed %s from your friends. |
 | `rush.te_online.friends.already` | %s is already on your friends list. |
 | `rush.te_online.friends.not_found` | %s is not on your friends list. |
