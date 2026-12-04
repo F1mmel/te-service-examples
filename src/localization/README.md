@@ -5,7 +5,7 @@ Adds a `demo` language. Texts that are missing in
 
 ## All keys (2481)
 
-Dumped keys for TE 3.2.1
+Dumped keys for TE 3.2.2
 
 <details><summary><code>settings</code> (170)</summary>
 
