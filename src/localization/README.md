@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2483)
+## All keys (2553)
 
-Dumped keys for TE 3.2.3
+Dumped keys for TE 3.2.4
 
 <details><summary><code>settings</code> (170)</summary>
 
@@ -253,7 +253,7 @@ Dumped keys for TE 3.2.3
 
 </details>
 
-<details><summary><code>qol</code> (48)</summary>
+<details><summary><code>qol</code> (50)</summary>
 
 | Key | English |
 | --- | --- |
@@ -280,7 +280,7 @@ Dumped keys for TE 3.2.3
 | `qol.switch_target_with_right_stick` | Switch target with right stick |
 | `qol.switch_target_with_right_stick.help` | While locked on, flick the **right stick** towards another enemy to target it. |
 | `qol.manual_jump` | Manual jump |
-| `qol.manual_jump.help` | Jump from the ground with {btn:JUMP} (Controls tab) as human or wolf; on climbing walls it (or {btn:B}) leaps in the stick direction. The button loses its normal action. |
+| `qol.manual_jump.help` | Jump from the ground with {btn:JUMP} (Controls tab) as human or wolf. The button loses its normal action. |
 | `qol.disable_sword_flourish` | Disable sword flourish |
 | `qol.disable_sword_flourish.help` | Link sheathes his sword without twirling it after a kill. |
 | `qol.remove_enemy_combat_music` | Remove enemy combat music |
@@ -305,6 +305,8 @@ Dumped keys for TE 3.2.3
 | `qol.canoe_item.desc` | Spawns a canoe on the water in front of you. Swim to it or jump in to ride it. Only while TE Online is on. |
 | `qol.canoe_e3_item` | Two-Seat Canoe |
 | `qol.canoe_e3_item.desc` | Spawns a two-seat canoe on the water in front of you. Another TE Online player can ride along in the back seat. Only while TE Online is on. |
+| `qol.firework_item` | Firework Bazooka |
+| `qol.firework_item.desc` | Auru's cannon, loaded with fireworks that burst into colorful sparks and hurt no one. Aim like with the bow, no bow or arrows needed. Works on X and Y. The other TE Online players see them too. Only while TE Online is on. |
 
 </details>
 
@@ -878,9 +880,9 @@ Dumped keys for TE 3.2.3
 | `controls.stamina.sprint_button.help` | Button for sprinting on foot, as a wolf, while swimming and for Epona's auto-gallop. {btn:LS\|L3}/{btn:C\|R3} are the stick clicks, {btn:L\|L2}/{btn:R\|R2} the triggers. |
 | `controls.stamina.sprint_mode` | Sprint mode |
 | `controls.stamina.sprint_mode.help` | **Hold**: sprint while held.<br/>**Toggle**: tap to sprint. Stops when you release the stick, tap again or run out of stamina. |
-| `controls.jump` | Jump |
-| `controls.jump.jump_button` | Jump button |
-| `controls.jump.jump_button.help` | Button for **Manual jump**. {btn:LS\|L3}/{btn:C\|R3} are the stick clicks, {btn:L\|L2}/{btn:R\|R2} the triggers, {btn:LB}/{btn:Z\|RB} the bumpers; on {btn:LB}, Midna moves to {btn:DPAD_LEFT}. |
+| `controls.jump` | Jump & climbing |
+| `controls.jump.jump_button` | Jump / climb button |
+| `controls.jump.jump_button.help` | Button for **Manual jump** and for leaps in the stick direction while climbing (walls, ledges, ladders; {btn:B} works there too), even with Manual jump off. {btn:LS\|L3}/{btn:C\|R3} are the stick clicks, {btn:L\|L2}/{btn:R\|R2} the triggers, {btn:LB}/{btn:Z\|RB} the bumpers; with Manual jump on {btn:LB}, Midna moves to {btn:DPAD_LEFT}. |
 | `controls.jump.mode` | Jump direction |
 | `controls.jump.mode.help` | **Forward**: Link always hops forward. **Upward**: standing still, Link jumps straight up; while moving, he jumps forward. |
 | `controls.jump.mode_forward` | Forward |
@@ -1898,7 +1900,7 @@ Dumped keys for TE 3.2.3
 
 </details>
 
-<details><summary><code>rush</code> (674)</summary>
+<details><summary><code>rush</code> (742)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2303,6 +2305,8 @@ Dumped keys for TE 3.2.3
 | `rush.te_online.duel.busy` | No duel right now. Get off your horse and finish what you are doing first. |
 | `rush.te_online.duel.not_here` | No player called %s here. |
 | `rush.te_online.duel.too_far` | %s is too far away, get closer first. |
+| `rush.te_online.duel.lazy_tweaks` | %s plays with Lazy Tweaks, PvP and Sumo are not possible with it. |
+| `rush.te_online.duel.lazy_tweaks_self` | You play with Lazy Tweaks, PvP and Sumo are not possible with it. |
 | `rush.te_online.duel.sent` | Duel challenge sent to %s (%s). They accept with /pvp and your name. |
 | `rush.te_online.duel.accepting` | Duel with %s accepted. |
 | `rush.te_online.duel.challenged` | %s challenges you to a duel (%s). Type /pvp %s to accept. |
@@ -2347,6 +2351,72 @@ Dumped keys for TE 3.2.3
 | `rush.te_online.race_won` | %s won the ice leaf race against %s! |
 | `rush.te_online.cmd.race_sent` | Race challenge sent to %s. They accept with /race and your name. |
 | `rush.te_online.cmd.race_busy` | %s is busy right now (duel or race). |
+| `rush.te_online.cmd.usage_hide` | /hide: start hide and seek or prop hunt. /hide join plays along, /hide leave quits |
+| `rush.te_online.cmd.usage_hide_start` | /hide start: starts the game in 5 seconds. /hide leave quits |
+| `rush.te_online.cmd.hide_open` | %s already opened a game. Type /hide join to play. |
+| `rush.te_online.cmd.hide_none` | No game is open right now. Start one with /hide. |
+| `rush.te_online.cmd.hide_in` | You are already in a game. |
+| `rush.te_online.cmd.hide_busy` | Finish your duel or race first. |
+| `rush.te_online.cmd.hide_private` | Not possible in a Private Party. |
+| `rush.te_online.cmd.hide_full` | The game is full. |
+| `rush.te_online.cmd.hide_few` | At least 2 players are needed. |
+| `rush.te_online.hide.mode.hide` | Hide and Seek |
+| `rush.te_online.hide.mode.prop` | Prop Hunt |
+| `rush.te_online.hide.map.ordon` | Ordon Village |
+| `rush.te_online.hide.map.kakariko` | Kakariko Village |
+| `rush.te_online.hide.map.hidden` | Hidden Village |
+| `rush.te_online.hide.map.graveyard` | Kakariko Graveyard |
+| `rush.te_online.hide.map.ranch` | Ordon Ranch |
+| `rush.te_online.hide.map.spring` | Ordon Spring |
+| `rush.te_online.hide.map.castle` | Castle Town |
+| `rush.te_online.hide.map.camp` | Bulblin Camp |
+| `rush.te_online.hide.map.zora` | Upper Zora's River |
+| `rush.te_online.hide.map.fishing` | Fishing Hole |
+| `rush.te_online.hide.open` | %s opened %s in %s! Type /hide join to play. |
+| `rush.te_online.hide.notify` | %s starts a hide and seek game |
+| `rush.te_online.hide.join_hint` | Type /hide join in the chat to play. |
+| `rush.te_online.hide.joined` | You joined %s in %s. Off to the lobby! |
+| `rush.te_online.hide.player_joined` | %s joined (%s players). |
+| `rush.te_online.hide.player_left` | %s left the game. |
+| `rush.te_online.hide.round_hide` | Round %s: hide! The seekers start in %s seconds. |
+| `rush.te_online.hide.round_prop` | Round %s: you are a prop! The seekers start in %s seconds. |
+| `rush.te_online.hide.round_seek` | Round %s: you seek! Eyes closed for %s seconds. |
+| `rush.te_online.hide.seek_go` | Go! Touch the hiders to catch them. |
+| `rush.te_online.hide.seek_go_prop` | Go! Hit the props to catch them. |
+| `rush.te_online.hide.seekers_coming` | The seekers are coming! |
+| `rush.te_online.hide.caught` | %s caught %s! |
+| `rush.te_online.hide.you_caught` | %s caught you! Now you seek too. |
+| `rush.te_online.hide.result_all` | Everyone was found! |
+| `rush.te_online.hide.result_time` | Time's up! Everyone still hidden gets 2 points. |
+| `rush.te_online.hide.result_left` | Round over, a player left. |
+| `rush.te_online.hide.scores` | Points: %s |
+| `rush.te_online.hide.winner` | %s wins with %s points! |
+| `rush.te_online.hide.too_few` | Not enough players, the game is over. |
+| `rush.te_online.hide.left` | You left the game. |
+| `rush.te_online.hide.not_in` | You are not in a game. |
+| `rush.te_online.hide.already` | You are in a hide and seek game. /hide leave quits it. |
+| `rush.te_online.hide.busy` | Not right now. Get off your horse and finish your duel or race first. |
+| `rush.te_online.hide.out` | You left the play area and got brought back. |
+| `rush.te_online.hide.hud_lobby` | %s players |
+| `rush.te_online.hide.hud_result` | Round over |
+| `rush.te_online.hide.hud_next` | Next round soon |
+| `rush.te_online.hide.hud_final` | Game over |
+| `rush.te_online.hide.hud_seeker` | Seeker - round %s |
+| `rush.te_online.hide.hud_hider` | Hider - round %s |
+| `rush.te_online.hide.hud_prop` | Prop - round %s |
+| `rush.te_online.hide.hud_eyes` | Eyes closed: %s |
+| `rush.te_online.hide.hud_hide` | Hide! |
+| `rush.te_online.hide.hud_seek` | %s hidden |
+| `rush.te_online.hide.key_prop` | Change prop |
+| `rush.te_online.hide.key_copy` | Copy (%s) |
+| `rush.te_online.hide.key_whistle` | Whistle +1 |
+| `rush.te_online.hide.whistled` | You whistled: +1 point. |
+| `rush.te_online.hide.pick_title` | Hide and Seek |
+| `rush.te_online.hide.pick_body` | Pick a mode, a map and the rounds. Everyone in TE Online can join for 60 seconds. |
+| `rush.te_online.hide.pick_mode` | Mode |
+| `rush.te_online.hide.pick_map` | Map |
+| `rush.te_online.hide.pick_rounds` | Rounds |
+| `rush.te_online.hide.pick_start` | Start |
 | `rush.te_online.duel.you_out` | You left the duel area |
 | `rush.te_online.duel.foe_out` | Your opponent left the duel area |
 | `rush.te_online.duel.time_draw` | Time's up! |
