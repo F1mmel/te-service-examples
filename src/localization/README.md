@@ -3,11 +3,11 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2553)
+## All keys (2599)
 
-Dumped keys for TE 3.2.4
+Dumped keys for TE 3.2.5
 
-<details><summary><code>settings</code> (170)</summary>
+<details><summary><code>settings</code> (171)</summary>
 
 | Key | English |
 | --- | --- |
@@ -36,6 +36,7 @@ Dumped keys for TE 3.2.4
 | `tabs.menus` | Menus |
 | `tabs.controls` | Controls |
 | `tabs.party` | Party |
+| `tabs.friends` | Friends |
 | `tabs.duel` | Duel |
 | `tabs.hud` | HUD |
 | `tabs.boss_rush` | Boss Rush |
@@ -184,7 +185,7 @@ Dumped keys for TE 3.2.4
 
 </details>
 
-<details><summary><code>general</code> (62)</summary>
+<details><summary><code>general</code> (64)</summary>
 
 | Key | English |
 | --- | --- |
@@ -240,6 +241,8 @@ Dumped keys for TE 3.2.4
 | `general.camera.third_person_aim` | Third-person camera |
 | `general.camera.third_person_aim.help` | Aim over Link's shoulder. |
 | `general.camera.third_person_aim.prompt` | Switch view |
+| `general.camera.third_person_aim_prompt` | Show view switch prompt |
+| `general.camera.third_person_aim_prompt.help` | Shows the Switch view hint while aiming. |
 | `general.camera.photo_mode` | Photo mode |
 | `general.camera.photo_mode.help` | Opens and closes with {btn:PHOTO}. Change the buttons under Controls. |
 | `general.camera.horse_no_auto_recenter` | Riding camera: no auto-recenter |
@@ -1900,7 +1903,7 @@ Dumped keys for TE 3.2.4
 
 </details>
 
-<details><summary><code>rush</code> (742)</summary>
+<details><summary><code>rush</code> (785)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2351,10 +2354,10 @@ Dumped keys for TE 3.2.4
 | `rush.te_online.race_won` | %s won the ice leaf race against %s! |
 | `rush.te_online.cmd.race_sent` | Race challenge sent to %s. They accept with /race and your name. |
 | `rush.te_online.cmd.race_busy` | %s is busy right now (duel or race). |
-| `rush.te_online.cmd.usage_hide` | /hide: start hide and seek or prop hunt. /hide join plays along, /hide leave quits |
-| `rush.te_online.cmd.usage_hide_start` | /hide start: starts the game in 5 seconds. /hide leave quits |
-| `rush.te_online.cmd.hide_open` | %s already opened a game. Type /hide join to play. |
-| `rush.te_online.cmd.hide_none` | No game is open right now. Start one with /hide. |
+| `rush.te_online.cmd.usage_play` | /play: start hide and seek, prop hunt or murder mystery. /play join plays along, /play leave quits |
+| `rush.te_online.cmd.usage_play_start` | /play start: starts the game in 5 seconds. /play leave quits |
+| `rush.te_online.cmd.hide_open` | %s already opened a game. Type /play join to play. |
+| `rush.te_online.cmd.hide_none` | No game is open right now. Start one with /play. |
 | `rush.te_online.cmd.hide_in` | You are already in a game. |
 | `rush.te_online.cmd.hide_busy` | Finish your duel or race first. |
 | `rush.te_online.cmd.hide_private` | Not possible in a Private Party. |
@@ -2362,6 +2365,7 @@ Dumped keys for TE 3.2.4
 | `rush.te_online.cmd.hide_few` | At least 2 players are needed. |
 | `rush.te_online.hide.mode.hide` | Hide and Seek |
 | `rush.te_online.hide.mode.prop` | Prop Hunt |
+| `rush.te_online.hide.mode.murder` | Murder Mystery |
 | `rush.te_online.hide.map.ordon` | Ordon Village |
 | `rush.te_online.hide.map.kakariko` | Kakariko Village |
 | `rush.te_online.hide.map.hidden` | Hidden Village |
@@ -2372,9 +2376,11 @@ Dumped keys for TE 3.2.4
 | `rush.te_online.hide.map.camp` | Bulblin Camp |
 | `rush.te_online.hide.map.zora` | Upper Zora's River |
 | `rush.te_online.hide.map.fishing` | Fishing Hole |
-| `rush.te_online.hide.open` | %s opened %s in %s! Type /hide join to play. |
-| `rush.te_online.hide.notify` | %s starts a hide and seek game |
-| `rush.te_online.hide.join_hint` | Type /hide join in the chat to play. |
+| `rush.te_online.hide.map.faron` | Faron Woods |
+| `rush.te_online.hide.map.lost` | Lost Woods |
+| `rush.te_online.hide.open` | %s opened %s in %s! Type /play join to play. |
+| `rush.te_online.hide.notify` | %s starts %s |
+| `rush.te_online.hide.join_hint` | Type /play join in the chat to play. |
 | `rush.te_online.hide.joined` | You joined %s in %s. Off to the lobby! |
 | `rush.te_online.hide.player_joined` | %s joined (%s players). |
 | `rush.te_online.hide.player_left` | %s left the game. |
@@ -2394,7 +2400,7 @@ Dumped keys for TE 3.2.4
 | `rush.te_online.hide.too_few` | Not enough players, the game is over. |
 | `rush.te_online.hide.left` | You left the game. |
 | `rush.te_online.hide.not_in` | You are not in a game. |
-| `rush.te_online.hide.already` | You are in a hide and seek game. /hide leave quits it. |
+| `rush.te_online.hide.already` | You are in a minigame. /play leave quits it. |
 | `rush.te_online.hide.busy` | Not right now. Get off your horse and finish your duel or race first. |
 | `rush.te_online.hide.out` | You left the play area and got brought back. |
 | `rush.te_online.hide.hud_lobby` | %s players |
@@ -2411,12 +2417,50 @@ Dumped keys for TE 3.2.4
 | `rush.te_online.hide.key_copy` | Copy (%s) |
 | `rush.te_online.hide.key_whistle` | Whistle +1 |
 | `rush.te_online.hide.whistled` | You whistled: +1 point. |
-| `rush.te_online.hide.pick_title` | Hide and Seek |
+| `rush.te_online.hide.hunter_lives` | Your hearts are your %s sword swings. Each swing costs one, catching a prop refills them. |
+| `rush.te_online.hide.hunter_empty` | No swings left. You can't hit anything until the next round. |
+| `rush.te_online.hide.map_new` | Next map: %s |
+| `rush.te_online.hide.no_dive` | No diving in minigames. |
+| `rush.te_online.hide.pick_title` | Minigames |
 | `rush.te_online.hide.pick_body` | Pick a mode, a map and the rounds. Everyone in TE Online can join for 60 seconds. |
 | `rush.te_online.hide.pick_mode` | Mode |
 | `rush.te_online.hide.pick_map` | Map |
 | `rush.te_online.hide.pick_rounds` | Rounds |
 | `rush.te_online.hide.pick_start` | Start |
+| `rush.te_online.mm.round_murderer` | Round %s: you are the Murderer! Your Master Sword unlocks in %s seconds. |
+| `rush.te_online.mm.round_sheriff` | Round %s: you are the Sheriff! Your bow unlocks in %s seconds. |
+| `rush.te_online.mm.round_innocent` | Round %s: you are Innocent! Survive and collect 10 gold for a bow. Round starts in %s seconds. |
+| `rush.te_online.mm.go_murderer` | Weapons live! Eliminate everyone with the Master Sword without getting caught. |
+| `rush.te_online.mm.go_sheriff` | Weapons live! Find and shoot the Murderer. Shooting an Innocent eliminates you too. |
+| `rush.te_online.mm.go_innocent` | The round is live! Watch out for the Murderer and collect 10 gold for a bow. |
+| `rush.te_online.mm.result_murderer` | The Murderer (%s) eliminated everyone! |
+| `rush.te_online.mm.result_innocent` | Innocents win! The Murderer was %s. |
+| `rush.te_online.mm.result_time` | Time's up! Innocents win! The Murderer was %s. |
+| `rush.te_online.mm.result_left` | Round over, the Murderer left. |
+| `rush.te_online.mm.you_died` | You were eliminated! You are now spectating. |
+| `rush.te_online.mm.eliminated` | %s was eliminated! |
+| `rush.te_online.mm.hero` | %s stopped the Murderer (%s)! |
+| `rush.te_online.mm.you_shot` | %s shot you! Round over. |
+| `rush.te_online.mm.you_mistake` | You shot an Innocent (%s) and were eliminated too! |
+| `rush.te_online.mm.mistake_victim` | %s mistook you for the Murderer! You are now spectating. |
+| `rush.te_online.mm.mistake` | %s shot an Innocent (%s) and was eliminated too! |
+| `rush.te_online.mm.bow_dropped` | The Sheriff's bow dropped! An Innocent can pick it up. |
+| `rush.te_online.mm.you_took_bow` | You picked up the Sheriff's bow! Stop the Murderer. |
+| `rush.te_online.mm.you_gold_bow` | 10 gold collected! You unlocked a bow to stop the Murderer. |
+| `rush.te_online.mm.bow_taken` | %s picked up the Sheriff's bow! |
+| `rush.te_online.mm.hud_murderer` | Murderer - round %s |
+| `rush.te_online.mm.hud_sheriff` | Sheriff - round %s |
+| `rush.te_online.mm.hud_innocent` | Innocent - round %s |
+| `rush.te_online.mm.hud_armed` | Innocent (Bow) - round %s |
+| `rush.te_online.mm.hud_dead` | Eliminated - round %s |
+| `rush.te_online.mm.hud_wait` | Weapons unlock soon... |
+| `rush.te_online.mm.hud_targets` | %s targets left |
+| `rush.te_online.mm.hud_bow_ready` | %s alive - Bow ready |
+| `rush.te_online.mm.hud_gold` | %s alive - Gold: %s/%s |
+| `rush.te_online.mm.hud_spectate` | Spectating - %s alive |
+| `rush.te_online.mm.hud_bow_dropped` | Sheriff's bow dropped! Follow the arrow |
+| `rush.te_online.mm.key_sword` | Master Sword |
+| `rush.te_online.mm.key_bow` | Bow |
 | `rush.te_online.duel.you_out` | You left the duel area |
 | `rush.te_online.duel.foe_out` | Your opponent left the duel area |
 | `rush.te_online.duel.time_draw` | Time's up! |
@@ -2445,6 +2489,8 @@ Dumped keys for TE 3.2.4
 | `rush.te_online.chat` | Chat |
 | `rush.te_online.chat_timestamps` | Chat time stamps |
 | `rush.te_online.chat_timestamps.help` | Shows your computer's time in front of every new chat line. |
+| `rush.te_online.chat_ping_volume` | Ping notification volume |
+| `rush.te_online.chat_ping_volume.help` | Volume of the notification sound when tagged or messaged in chat. |
 | `rush.te_online.cmd.usage_tp_req` | /tp name: asks to teleport to them (they accept with /tpaccept or decline with /tpdeny) |
 | `rush.te_online.cmd.usage_tpaccept` | /tpaccept [name]: accepts a teleport request and brings them to you |
 | `rush.te_online.cmd.usage_tpdeny` | /tpdeny [name]: declines a teleport request |
