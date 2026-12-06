@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2599)
+## All keys (2605)
 
-Dumped keys for TE 3.2.5
+Dumped keys for TE 3.2.6
 
 <details><summary><code>settings</code> (171)</summary>
 
@@ -1903,7 +1903,7 @@ Dumped keys for TE 3.2.5
 
 </details>
 
-<details><summary><code>rush</code> (785)</summary>
+<details><summary><code>rush</code> (791)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2692,6 +2692,12 @@ Dumped keys for TE 3.2.5
 | `rush.te_online.party.seed_write_failed` | Could not save the downloaded Randomizer seed. |
 | `rush.te_online.party.seed_activate_failed` | Could not activate the host's Randomizer seed. |
 | `rush.te_online.party.seed_timeout` | Timed out while downloading the Randomizer seed. |
+| `rush.te_online.epona_ride` | Epona co-riding |
+| `rush.te_online.epona_ride.help` | Allow riding together on Epona with another player. |
+| `rush.te_online.outdated_prompt.title` | Update required |
+| `rush.te_online.outdated_prompt.body` | You need the latest version of Twilit Essentials to join TE Online. Please update Twilit Essentials first. |
+| `rush.te_online.outdated_prompt.body_ver` | You need the latest version of Twilit Essentials (%s) to join TE Online. Please update Twilit Essentials first. |
+| `rush.te_online.outdated_prompt.ok` | OK |
 
 </details>
 
