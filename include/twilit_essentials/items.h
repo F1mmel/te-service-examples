@@ -4,7 +4,7 @@
 
 #define TWILIT_ESSENTIALS_ITEMS_SERVICE_ID "com.dusklight.twilit_essentials.items"
 #define TWILIT_ESSENTIALS_ITEMS_SERVICE_MAJOR 1u
-#define TWILIT_ESSENTIALS_ITEMS_SERVICE_MINOR 2u
+#define TWILIT_ESSENTIALS_ITEMS_SERVICE_MINOR 3u
 
 // Maximum length of an item id
 #define TWILIT_ESSENTIALS_ITEM_ID_MAX 63u
@@ -21,6 +21,10 @@
 typedef uint64_t TwilitEssentialsItemHandle;
 
 // File paths: "x.bti" in the mod's res, "x.arc/bmdr/x.bmd" inside an uncompressed .arc there, "dvd:/res/Object/Boom.arc/bmdr/boom.bmd" from the game disc
+
+// Texts: name, description and combine_text can be keys from the mod's res/localization/<lang>/items/items.json
+// (lang = en, de, fr, es, it, flat {"key": "text"} like Twilit Essentials' own). They follow the language picked in
+// Twilit Essentials, and languages from the localization service translate them too. Plain text works as well.
 
 // An item on the Modded page of the item wheel and the Advanced UI, the player puts it on X, Y or Z
 struct TwilitEssentialsItemDesc {
@@ -73,11 +77,14 @@ struct TwilitEssentialsItemDesc {
 
     // Game item Link uses instead of calling use (the other item part becomes its mix item)
     uint32_t use_item;
+
+    // Text on R in the item wheel while this combined item can be made, nullptr = "Combine"
+    const char* combine_text;
 };
 
 #define TWILIT_ESSENTIALS_ITEM_DESC_INIT                                                                  \
     {sizeof(TwilitEssentialsItemDesc), nullptr, nullptr, nullptr, nullptr, 0xFFu, nullptr, nullptr, nullptr, \
-        nullptr, 1.0f, nullptr, nullptr, nullptr, 1.0f, 0xFFu, nullptr, 0xFFu, nullptr, 0xFFu}
+        nullptr, 1.0f, nullptr, nullptr, nullptr, 1.0f, 0xFFu, nullptr, 0xFFu, nullptr, 0xFFu, nullptr}
 
 struct TwilitEssentialsItemsService {
     ServiceHeader header;
