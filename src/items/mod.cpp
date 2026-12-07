@@ -68,7 +68,8 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
         // Link throws the real boomerang, get_item_button tells you when it is the combined one
         bombBoomerang.use_item = dItemNo_BOOMERANG_e;
         // text on R in the item wheel, nullptr = "Combine"
-        // bombBoomerang.combine_text = "Tie on Bombs";
+        // bombBoomerang.combine_text = "Combine with xyz";
+        // bombBoomerang.combine_text = "example.tie_on_bombs"; // key in res/localization/<lang>/items/items.json
         // no own icon, the bombs show behind the game's boomerang icon like bomb arrows
         bombBoomerang.icon_item = dItemNo_BOOMERANG_e;
         // model straight out of the game's archive
