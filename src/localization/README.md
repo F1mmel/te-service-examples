@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2605)
+## All keys (2702)
 
-Dumped keys for TE 3.2.7
+Dumped keys for TE 3.2.8
 
 <details><summary><code>settings</code> (171)</summary>
 
@@ -496,7 +496,7 @@ Dumped keys for TE 3.2.7
 
 </details>
 
-<details><summary><code>quick_access</code> (32)</summary>
+<details><summary><code>quick_access</code> (34)</summary>
 
 | Key | English |
 | --- | --- |
@@ -532,6 +532,8 @@ Dumped keys for TE 3.2.7
 | `quick_access.sun_song` | Sun Song |
 | `quick_access.items.horse_call` | Horse Call |
 | `quick_access.items.lantern` | Lantern |
+| `quick_access.quick_access.show_modded_items` | Show modded items |
+| `quick_access.quick_access.show_modded_items.help` | Shows items added by other mods via the Item Service. TE Online items stay visible while TE Online is enabled. |
 
 </details>
 
@@ -904,7 +906,7 @@ Dumped keys for TE 3.2.7
 
 </details>
 
-<details><summary><code>customization</code> (74)</summary>
+<details><summary><code>customization</code> (79)</summary>
 
 | Key | English |
 | --- | --- |
@@ -931,6 +933,11 @@ Dumped keys for TE 3.2.7
 | `customization.button_hud.oot_separate` | Separate |
 | `customization.button_hud.oot_controls` | OoT Controls |
 | `customization.button_hud.oot_controls.help` | {btn:X} swings the sword, {btn:B} puts it away, {btn:A} rolls and sprints. |
+| `customization.button_hud.oot_sort` | Item List Order |
+| `customization.button_hud.oot_sort.help` | Order of the items in the {btn:Z} item list. |
+| `customization.button_hud.oot_sort_default` | Default |
+| `customization.button_hud.oot_sort_frequency` | Most Used |
+| `customization.button_hud.oot_sort_recency` | Recently Used |
 | `customization.button_hud.xbox` | Xbox |
 | `customization.button_hud.playstation` | PlayStation |
 | `customization.button_hud.nintendo_switch` | Nintendo Switch |
@@ -1903,7 +1910,7 @@ Dumped keys for TE 3.2.7
 
 </details>
 
-<details><summary><code>rush</code> (791)</summary>
+<details><summary><code>rush</code> (871)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2378,6 +2385,10 @@ Dumped keys for TE 3.2.7
 | `rush.te_online.hide.map.fishing` | Fishing Hole |
 | `rush.te_online.hide.map.faron` | Faron Woods |
 | `rush.te_online.hide.map.lost` | Lost Woods |
+| `rush.te_online.hide.map.forest` | Forest Temple |
+| `rush.te_online.hide.map.arbiter` | Arbiter's Grounds |
+| `rush.te_online.hide.map.snowpeak` | Snowpeak Ruins |
+| `rush.te_online.hide.map.hyrule_castle` | Hyrule Castle |
 | `rush.te_online.hide.open` | %s opened %s in %s! Type /play join to play. |
 | `rush.te_online.hide.notify` | %s starts %s |
 | `rush.te_online.hide.join_hint` | Type /play join in the chat to play. |
@@ -2421,6 +2432,7 @@ Dumped keys for TE 3.2.7
 | `rush.te_online.hide.hunter_empty` | No swings left. You can't hit anything until the next round. |
 | `rush.te_online.hide.map_new` | Next map: %s |
 | `rush.te_online.hide.no_dive` | No diving in minigames. |
+| `rush.te_online.hide.no_water` | Props can't hide in water. |
 | `rush.te_online.hide.pick_title` | Minigames |
 | `rush.te_online.hide.pick_body` | Pick a mode, a map and the rounds. Everyone in TE Online can join for 60 seconds. |
 | `rush.te_online.hide.pick_mode` | Mode |
@@ -2698,49 +2710,134 @@ Dumped keys for TE 3.2.7
 | `rush.te_online.outdated_prompt.body` | You need the latest version of Twilit Essentials to join TE Online. Please update Twilit Essentials first. |
 | `rush.te_online.outdated_prompt.body_ver` | You need the latest version of Twilit Essentials (%s) to join TE Online. Please update Twilit Essentials first. |
 | `rush.te_online.outdated_prompt.ok` | OK |
+| `rush.te_online.pause_time` | Pause time |
+| `rush.te_online.pause_time.help` | Pauses your game when you open the item wheel. Stays off in duels, minigames and party sync. |
+| `rush.te_online.friends.invites` | Pending Invites |
+| `rush.te_online.friends.invites_hint` | Click an invite to accept or decline it. |
+| `rush.te_online.friends.invite_row` | Invite from %s |
+| `rush.te_online.friends.invite_body` | %s sent you a friend request. |
+| `rush.te_online.friends.accept` | Accept |
+| `rush.te_online.friends.decline` | Decline |
+| `rush.te_online.friends.declined` | Declined %s's friend request. |
+| `rush.te_online.friends.invites_empty` | You have no pending friend invites. |
+| `rush.te_online.friends.invites_list` | Pending friend invites (%s): %s |
+| `rush.te_online.friends.invite_not_found` | No pending friend invite from %s. |
+| `rush.te_online.cmd.usage_spectate` | /spectate [play\|race\|name\|leave]: watch a running /play game or /race with a free 3D camera |
+| `rush.te_online.cmd.spec_none` | No active /play game or /race to spectate right now. |
+| `rush.te_online.cmd.spec_busy` | You cannot spectate right now. |
+| `rush.te_online.cmd.spec_not_in` | %s is not in a /play game or /race. |
+| `rush.te_online.spec.joined_play` | Spectating %s in %s. Type /spectate to leave. |
+| `rush.te_online.spec.joined_race` | Spectating race: %s vs %s. Type /spectate to leave. |
+| `rush.te_online.spec.left` | Stopped spectating. |
+| `rush.te_online.spec.already` | You are already spectating. Type /spectate to leave. |
+| `rush.te_online.spec.not_in` | You are not spectating right now. |
+| `rush.te_online.spec.round` | Round %s started. |
+| `rush.te_online.spec.go` | Round is now live! |
+| `rush.te_online.spec.hud_play` | Spectating: %s - %s |
+| `rush.te_online.spec.hud_round` | Spectating: %s %s |
+| `rush.te_online.spec.hud_race` | Spectating Race: %s vs %s |
+| `rush.te_online.spec.hud_waiting` | Waiting for start... |
+| `rush.te_online.spec.hud_racing` | Race in progress |
+| `rush.te_online.spec.controls` | L/R Up/Down  \|  A Boost  \|  D-Pad Next Player  \|  /spectate Leave |
+| `rush.te_online.spec.race_go` | The race has started! |
+| `rush.te_online.spec.race_won_time` | %s won the race in %s! |
+| `rush.te_online.spec.race_won` | %s won the race! |
+| `rush.te_online.spec.race_ended` | The race has ended. |
+| `rush.te_online.ragdoll` | Ragdoll |
+| `rush.te_online.ragdoll.help` | Enables physics ragdolling in TE Online on knockdowns, falls, wall crashes, explosions, and death. |
+| `rush.te_online.ragdoll.settings` | Ragdoll Settings |
+| `rush.te_online.ragdoll.preset` | Preset |
+| `rush.te_online.ragdoll.preset.help` | Quickly loads a ragdoll physics profile. |
+| `rush.te_online.ragdoll.preset.realistic` | Realistic |
+| `rush.te_online.ragdoll.preset.far_launch` | Far Launch |
+| `rush.te_online.ragdoll.preset.moon` | Moon Gravity |
+| `rush.te_online.ragdoll.preset.bouncy` | Bouncy Chaos |
+| `rush.te_online.ragdoll.preset.heavy` | Heavy |
+| `rush.te_online.ragdoll.preset.custom` | Custom |
+| `rush.te_online.ragdoll.key` | Ragdoll Keybind |
+| `rush.te_online.ragdoll.key.help` | Press this key or button to toggle ragdoll on demand. |
+| `rush.te_online.ragdoll.key.dpad_up` | D-Pad Up |
+| `rush.te_online.ragdoll.key.dpad_down` | D-Pad Down |
+| `rush.te_online.ragdoll.key.dpad_left` | D-Pad Left |
+| `rush.te_online.ragdoll.key.dpad_right` | D-Pad Right |
+| `rush.te_online.ragdoll.key.lr` | L + R |
+| `rush.te_online.ragdoll.gravity` | Gravity |
+| `rush.te_online.ragdoll.gravity.help` | Gravity strength while ragdolling. |
+| `rush.te_online.ragdoll.impulse` | Launch Impulse |
+| `rush.te_online.ragdoll.impulse.help` | Scales initial knockback and tumble speed. |
+| `rush.te_online.ragdoll.bounce` | Bounciness |
+| `rush.te_online.ragdoll.bounce.help` | How much the body rebounds off ground and walls. |
+| `rush.te_online.ragdoll.friction` | Ground Friction |
+| `rush.te_online.ragdoll.friction.help` | How quickly the body slows down while sliding. |
+| `rush.te_online.ragdoll.stiffness` | Joint Stiffness |
+| `rush.te_online.ragdoll.stiffness.help` | Resistance keeping limbs closer to their natural pose. |
+| `rush.te_online.ragdoll.joint_limit` | Joint Angle Limit |
+| `rush.te_online.ragdoll.joint_limit.help` | Maximum bend angle per joint to prevent unnatural twisting. |
+| `rush.te_online.ragdoll.drag` | Air Drag |
+| `rush.te_online.ragdoll.drag.help` | Air resistance damping velocity in mid-air. |
+| `rush.te_online.ragdoll.angular_damping` | Angular Damping |
+| `rush.te_online.ragdoll.angular_damping.help` | Damps whole-body spinning. |
+| `rush.te_online.ragdoll.buoyancy` | Water Buoyancy |
+| `rush.te_online.ragdoll.buoyancy.help` | Upward buoyancy force when submerged in water. |
+| `rush.te_online.ragdoll.water_drag` | Water Drag |
+| `rush.te_online.ragdoll.water_drag.help` | Resistance slowing movement and spin in water. |
+| `rush.te_online.ragdoll.self_collision` | Body Self-Collision |
+| `rush.te_online.ragdoll.self_collision.help` | Prevents legs and arms from clipping into the torso or each other. |
+| `rush.te_online.ragdoll.reset` | Reset Defaults |
+| `rush.te_online.ragdoll.reset.help` | Resets all ragdoll physics settings to their default values. |
 
 </details>
 
-<details><summary><code>guide</code> (37)</summary>
+<details><summary><code>guide</code> (47)</summary>
 
 | Key | English |
 | --- | --- |
 | `panel.guide` | Introduction |
 | `guide.tab_intro` | Introduction |
 | `guide.tab_features` | Features |
-| `guide.intro_welcome` | Welcome to Twilit Essentials!\n\n**Quick Start:** tick what you want to use. Ticked features get turned on, the rest gets turned off. Already have your own settings? Then tick **I have my own already** and nothing changes. You can change everything later in the mod settings.\n\n**New Content** shows the gear that is new in this version. The **Features** tab explains the most important parts of the mod.\n\nWhen you're done, press **Continue** at the bottom. Until then this introduction opens every time you start the game. You can always open it again in the mod's panel with **Introduction**. |
+| `guide.intro_welcome` | Welcome to Twilit Essentials!\n\n**Quick Start:** tick what you want to use. Ticked features get turned on, the rest gets turned off. Already have your own settings? Then tick **I have my own already** and nothing changes. You can change everything later in the mod settings.\n\n**New Content** shows the extra outfits and gear quests. The **Features** tab explains the most important parts of the mod, including **TE Online**, **Minigames**, **Advanced UI**, **Graphics**, **Boss Rush** and **Dungeon Rush**.\n\nWhen you're done, press **Continue** at the bottom. Until then this introduction opens every time you start the game. You can always open it again in the mod's panel with **Introduction**. |
 | `guide.new_content` | New Content |
 | `guide.continue` | Continue |
 | `guide.intro_features` | Explanations for the most important features of Twilit Essentials. Pick a topic on the left. |
 | `guide.yeti.title` | Yeti Clothes |
-| `guide.yeti.text` | Warm fur clothes for the snow. They work for Link and for Linkle, who gets her own version.\n\n**How to get them:** on **Snowpeak**, talk to **Ashei**. The first time you talk to her she gives you her sketch. Right after that she tells you it's pretty cold up there and hands you the **Yeti Clothes**.\n\nAlready met Ashei on Snowpeak before? Then you simply have them once you load your save.\n\n**Wearing them:** pick them in the Collection screen next to your other clothes, or on the **Tunics** page of Quick Access.\n\n**Options** (**Appearance** tab, Clothes):<br/>**Show Yeti Clothes**: on by default. Turned off, they are hidden, but you still get them.<br/>**Yeti Textures**: with **Only Clothes**, the frosty look for sword, shield, bow, face and hair only shows on Snowpeak and in Snowpeak Ruins. **Everything** shows it everywhere. |
+| `guide.yeti.text` | Warm fur clothes for the snow that grant **immunity to freezing**. They work for Link and for Linkle, who gets her own version.\n\n**How to get them:** on **Snowpeak**, talk to **Ashei**. The first time you talk to her she gives you her sketch. Right after that she tells you it's pretty cold up there and hands you the **Yeti Clothes**.\n\nAlready met Ashei on Snowpeak before? Then you simply have them once you load your save.\n\n**Wearing them:** pick them in the Collection screen next to your other clothes, or on the **Tunics** page of Quick Access.\n\n**Options** (**Appearance** tab, Clothes):<br/>**Show Yeti Clothes**: shows or hides them in the Collection.<br/>**Yeti Clothes unlock**: **Off** (no quest), **Quest** (from Ashei on Snowpeak), or **Always** (yours from the start; always off in the Randomizer).<br/>**Yeti Textures**: with **Only Clothes**, the frosty look for sword, shield, bow, face and hair only shows on Snowpeak and in Snowpeak Ruins. **Everything** shows it everywhere. |
 | `guide.ordon_hero.title` | Ordonian Hero |
-| `guide.ordon_hero.text` | A thank-you from the people of Ordon for keeping the children safe. While you wear the clothes, **Epona runs 15% faster**. Linkle gets her own version, the **Ordonian Heroine** clothes.\n\n**First:** turn on **Show Ordonian Hero** (**Appearance** tab, Clothes). It is off by default, and without it there is no quest.\n\n**1. Wagon escort:** the quest starts once Telma's wagon has made it to Kakariko. From then on the children are safe there.\n\n**2. The letter:** the postman brings you "Come Home to Ordon!". He only shows up in **Hyrule Field**: walk into one of the open areas there and he comes running. You don't have to wait for him, you can go to Ordon right away.\n\n**3. Bo:** talk to Bo in Ordon during the day. Link tells him the children are safe, and Bo asks you to tell the others.\n\n**4. The villagers:** talk to each of them once, in any order:\n- **Hanch** and **Jaggle**: outside in the village\n- **Uli**: in her house\n- **Pergie**: in Jaggle's house\n- **Sera**: in her shop\n- **Fado**: at the ranch\nBo always tells you who still doesn't know.\n\n**5. Back to Bo:** once everyone knows, he gives you the clothes.\n\nThe clothes are in the Collection screen next to your other clothes. **Ordonian Hero cap** gives them Link's cap or Linkle's hood. |
+| `guide.ordon_hero.text` | A thank-you from the people of Ordon for keeping the children safe. While you wear the clothes, **Epona runs 15% faster**. Linkle gets her own version, the **Ordonian Heroine** clothes.\n\n**First:** in **Appearance** (Clothes), turn on **Show Ordonian Hero** and set **Ordonian Hero unlock** to **Quest** (or **Always** to start with them right away; always off in the Randomizer).\n\n**1. Wagon escort:** the quest starts once Telma's wagon has made it to Kakariko. From then on the children are safe there.\n\n**2. The letter:** the postman brings you "Come Home to Ordon!". He only shows up in **Hyrule Field**: walk into one of the open areas there and he comes running. You don't have to wait for him, you can go to Ordon right away.\n\n**3. Bo:** talk to Bo in Ordon during the day. Link tells him the children are safe, and Bo asks you to tell the others.\n\n**4. The villagers:** talk to each of them once, in any order:\n- **Hanch** and **Jaggle**: outside in the village\n- **Uli**: in her house\n- **Pergie**: in Jaggle's house\n- **Sera**: in her shop\n- **Fado**: at the ranch\nBo always tells you who still doesn't know.\n\n**5. Back to Bo:** once everyone knows, he gives you the clothes.\n\nThe clothes are in the Collection screen next to your other clothes. **Ordonian Hero cap** gives them Link's cap or Linkle's hood, **Ordonian Hero SD textures** switches to low-res textures, and **Reset Ordonian Hero quest** lets you replay the quest. |
 | `guide.reinforced_shield.title` | Ordon Hero's Shield |
-| `guide.reinforced_shield.text` | Jaggle puts metal on your Ordon Shield. It **never burns**, and with the hidden skill **Shield Attack** most enemies **fall over**. In return you take **25% more damage**, and heavy hits break your guard.\n\nNeeds **Show Ordonian Hero** as well.\n\n**1. Goron Mines:** once you have cleared them, Jaggle sends you the letter "Bring Me Your Shield!". You can also just go and talk to him.\n\n**2. Jaggle:** talk to him outside in Ordon during the day and give him your **Ordon Shield**. If you don't have it anymore (for example because it burned), he makes a new one for **100 Rupees**.\n\n**3. Wait one in-game day:** that's 24 in-game hours, about 16 to 17 real minutes. The clock only runs outside, like in Hyrule Field, Faron Woods, Lake Hylia or Castle Town. It stands still in Ordon, Kakariko, indoors, in dungeons and during cutscenes.\n\n**4. Pick it up:** Jaggle sends you "Your Shield's Ready!", but you don't need the letter. Talk to him and you get the shield, already equipped.\n\n**Shield Attack:** Bokoblins, Bulblins, Lizalfos, Dynalfos and many others fall over. Bosses and enemies that can't fall (like Darknuts or Stalfos) get the normal shield attack, so the Helm Splitter still works on them. |
+| `guide.reinforced_shield.text` | Jaggle puts metal on your Ordon Shield. It **never burns**, and with the hidden skill **Shield Attack** most enemies **fall over**. In return you take **25% more damage**, and heavy hits break your guard.\n\nUses **Show Ordonian Hero** and **Ordonian Hero unlock** (**Quest** to forge it with Jaggle, or **Always** to have it from the start).\n\n**1. Goron Mines:** once you have cleared them, Jaggle sends you the letter "Bring Me Your Shield!". You can also just go and talk to him.\n\n**2. Jaggle:** talk to him outside in Ordon during the day and give him your **Ordon Shield**. If you don't have it anymore (for example because it burned), he makes a new one for **100 Rupees**.\n\n**3. Wait one in-game day:** that's 24 in-game hours, about 16 to 17 real minutes. The clock only runs outside, like in Hyrule Field, Faron Woods, Lake Hylia or Castle Town. It stands still in Ordon, Kakariko, indoors, in dungeons and during cutscenes.\n\n**4. Pick it up:** Jaggle sends you "Your Shield's Ready!", but you don't need the letter. Talk to him and you get the shield, already equipped.\n\n**Shield Attack:** Bokoblins, Bulblins, Lizalfos, Dynalfos and many others fall over. Bosses and enemies that can't fall (like Darknuts or Stalfos) get the normal shield attack, so the Helm Splitter still works on them. |
+| `guide.te_online.title` | TE Online |
+| `guide.te_online.text` | Play the normal game online with other players. **TE Online** pauses automatically while you are in Boss Rush or Dungeon Rush.\n\n**Turning it on:** open the **TE Online** tab in the mod settings, turn on **TE Online** and pick a **Player name**. Once active, TE Online also gets its own menu bar tab with **TE Online**, **Party**, **Friends**, **Customization** and **Privacy**.\n\n**World and items:** see other players, their outfits and custom gear (**Gear sync**), head icons on the map and minimap, name tags, **Epona co-riding** and **wolf petting**. Online items appear in Quick Access and the Online item wheel page: **Sit**, **Canoe**, **Two-Seat Canoe** and **Firework Bazooka**.\n\n**Chat and voice:** press Enter to chat (supports images, timestamps, translation and ping volume). **Voice chat** can be set to **All**, **Current area**, **Nearby** (with 3D audio), **Party**, **Listen only** or **Off**.\n\n**Useful commands:**\n- **/msg name text** or **/w name text**, **/r text**: private messages\n- **/tp name**, **/tpaccept**, **/tpdeny**, **/tptoggle**: teleport requests\n- **/party**, **/friend**, **/y**: manage party or friends, accept the last invite or challenge\n- **/ignore name**, **/afk**, **/list**, **/ping**, **/spectate**, **/report**\n\n**Party and World Sync:** create a party with **/party** or in the **Party** tab. With **World Sync**, everyone joins the leader's world with shared progress, switches, items, enemies and Randomizer seed (your own save is backed up and restored when you leave). **Private Party** hides you from outsiders; **Party HUD** shows members' hearts, form and area.\n\n**PvP and Ragdoll:** turn on **PvP** in settings for open-world fights (red name tag), or challenge someone nearby with **/pvp name** (cheats off by default). **Ragdoll** enables physics ragdolling on knockdowns, falls, explosions and death, with presets and a **Ragdoll Keybind** to trigger it anytime. |
+| `guide.minigames.title` | TE Online Minigames |
+| `guide.minigames.text` | Play multiplayer minigames with other **TE Online** players right inside the normal game.\n\n**Starting with /play:** type **/play** in chat to pick a mode, map and round count. Everyone in TE Online can join with **/play join** (**/play leave** quits, **/spectate** watches a running game or race with a free 3D camera):\n- **Hide and Seek:** hiders hide before seekers open their eyes; seekers catch hiders by touching them.\n- **Prop Hunt:** hiders disguise as world objects ({btn:X} changes prop, {btn:Y} places decoys, {btn:B} whistles for extra points); seekers have limited sword swings that refill on a catch.\n- **Murder Mystery:** the **Murderer** eliminates players with the Master Sword, the **Sheriff** stops them with the bow, and **Innocents** survive and collect 10 gold for a bow (or pick up the Sheriff's dropped bow). Eliminated players spectate.\n\n**Sumo:** type **/sumo name** near another player for a sumo match (add **on** or **off** for stamina; **/sumo** alone leaves).\n\n**Ice Leaf Race:** type **/race name** to race another player down Snowpeak (**/race** alone leaves). |
 | `guide.flurry_rush.title` | Flurry Rush |
-| `guide.flurry_rush.text` | Dodge an attack at the very last moment and time slows down, so you can strike again and again.\n\n**How it works:** lock on to an enemy with {btn:L}. Just before its attack hits you, push the stick sideways or back and press {btn:A} to side hop or backflip. If your timing was right, everything slows down. Now hit {btn:B} as fast as you can.\n\n**Unlocking** (**Combat** tab, Flurry Rush, **Unlock**):<br/>**Learn as hidden skill** (default): first learn all seven hidden skills from the Hero's Shade. Midna then feels something stirring in the **Sacred Grove**: a golden wolf waits where the Temple of Time once stood, and the Hero's Shade teaches you Flurry Rush as the eighth hidden skill.<br/>**Always available**: you can use it right away.\n\n**Perfect dodge window**: how many frames after the dodge still count as perfect. Lower is harder.<br/>**Forget Flurry Rush**: resets the skill on this save, so you can learn it again. |
+| `guide.flurry_rush.text` | Dodge an attack at the very last moment and time slows down, so you can strike again and again.\n\n**How it works:** lock on to an enemy with {btn:L}. Just before its attack hits you, push the stick sideways or back and press {btn:A} to side hop or backflip. If your timing was right, everything slows down. Now hit {btn:B} as fast as you can.\n\n**Unlocking** (**Combat** tab, Flurry Rush, **Unlock**):<br/>**Learn as hidden skill** (default): first learn all seven hidden skills from the Hero's Shade, then howl at the howling stone in the **Gerudo Desert**. A golden wolf then awaits you in the **Sacred Grove** where the Temple of Time once stood, and the Hero's Shade teaches you Flurry Rush as the eighth hidden skill.<br/>**Always available**: you can use it right away.\n\n**Perfect dodge window**: how many frames after the dodge still count as perfect. Lower is harder.<br/>**Forget Flurry Rush**: resets the skill on this save, so you can learn it again. |
 | `guide.bullet_time.title` | Bullet Time |
 | `guide.bullet_time.text` | Aim the bow in mid-air and time slows down. **Combat** tab, **Bullet Time**.\n\n**How:** jump or fall from a high place, like a cliff or a tall ledge. A small hop is not enough. While you are in the air, draw the bow (bomb arrows and the Hawkeye work too). The world slows down, but Link and his arrows keep their full speed, so you have time to line up your shot.\n\n**It ends** when you land, stop aiming, press {btn:A} or run out of stamina.\n\nWith **Stamina** turned on, Bullet Time drains the meter: a full meter lasts about 10 seconds. Without it, it lasts until you land. |
 | `guide.stamina.title` | Stamina and Sprint |
-| `guide.stamina.text` | A stamina meter for fights, climbing and swimming. **Stamina &amp; Sprint** tab.\n\n**What uses stamina:** sword attacks, hidden skills, jump and spin attacks, rolls, side hops and backflips, blocking, climbing, hanging on ledges, swimming and aiming with items like the bow. Pick what counts in **Choose Stamina Activities** and how much each one costs in **Set Stamina Costs**.\n\n**Sprint:** hold {btn:SPRINT} while running. This also works as a wolf and while swimming (not with the Zora Armor). In the **Controls** tab, **Sprint mode** lets you tap instead of hold.\n\n**Out of stamina:** Link is exhausted and can't attack, roll or sprint until the meter has refilled a bit. Blocking with an empty meter breaks your guard. With **Drown when out of stamina**, running out while swimming costs you a heart.\n\n**More stamina:** with **Scale max stamina with max hearts**, every new heart container gives you more stamina.\n\nThe meter can be a bar in the HUD or a wheel next to Link (**HUD** tab, Stamina Bar, Style). |
+| `guide.stamina.text` | A stamina meter for fights, climbing and swimming. **Stamina &amp; Sprint** tab.\n\n**What uses stamina:** sword attacks, hidden skills, jump and spin attacks, rolls, side hops and backflips, blocking, climbing, climb leaps, hanging on ledges, swimming and aiming with items like the bow. Pick what counts in **Choose Stamina Activities** and how much each one costs in **Set Stamina Costs**.\n\n**Sprint:** hold {btn:SPRINT} while running. This also works as a wolf, while swimming (not with the Zora Armor) and for Epona's auto-gallop. In the **Controls** tab, **Sprint mode** lets you tap instead of hold.\n\n**Out of stamina:** Link is exhausted and can't attack, roll or sprint until the meter has refilled a bit. Blocking with an empty meter breaks your guard. With **Drown when out of stamina**, running out while swimming costs you a heart.\n\n**More stamina:** with **Scale max stamina with max hearts**, every new heart container gives you more stamina.\n\nThe meter can be a bar in the HUD or a wheel next to Link (**HUD** tab, Stamina Bar, Style). |
+| `guide.movement.title` | Jump, Climbing and Epona |
+| `guide.movement.text` | Extra movement, riding and controller options across **Gameplay**, **Controls** and **HUD**.\n\n**Manual jump** (**Gameplay** tab): jump on the ground as human or wolf with {btn:JUMP}. Under **Controls** (Jump &amp; climbing), pick **Forward** or **Upward** jump direction and adjust **Jump height**.\n\n**Climb, ledge and ladder leaps:** while climbing vines, hanging on ledges or on ladders, press {btn:JUMP} (or {btn:B}) to leap in the stick direction. This works even when Manual jump is off.\n\n**Epona** (**Gameplay** tab): adjust **Turn speed** and **Top speed**, turn on **Unlimited spurs** and **Auto-gallop** (**Always** or **Hold sprint button**). Under **Camera**, **Riding camera: no auto-recenter** keeps the camera where you point it.\n\n**Custom Face Buttons and OoT layout** (**Controls** and **HUD** tabs): remap Action ({btn:A}), Sword ({btn:B}), {btn:X} and {btn:Y} freely with **Custom Face Buttons**, or switch the HUD, text boxes and windows to the **OoT (Modern)** layout. |
 | `guide.zora.title` | Zora Swimming |
 | `guide.zora.text` | Two helpers for the **Zora Armor**, both in the **Gameplay** tab.\n\n**Auto Zora Armor:** Link puts on the Zora Armor as soon as he swims and switches back to his old clothes on land. You need to own the Zora Armor.<br/>**On**: only while swimming.<br/>**On + shallow water**: also when you wade through shallow water.<br/>**On + shallow water, both feet**: the raised foot gets it too.\n\n**Improved Zora Swimming:** with the Zora Armor under water, just steer with the stick, no button needed. Tap {btn:A} for a speed burst with a barrel roll, hold {btn:A} to swim fast. Link leans into turns and leaves a trail of bubbles. |
 | `guide.quick_access.title` | Quick Access |
-| `guide.quick_access.text` | Use items and bottles without opening the item wheel. **Menus** tab, Quick Access.\n\n**Tap** {btn:QA} to use your quick item.<br/>**Hold** {btn:QA} to open the menu. Point the stick at a slot and let go: that item becomes your new quick item.\n\n**Pages:** besides your items there is a page for your **Bottles** ({btn:LB}) and one for your **Tunics**. Other mods can add their own pages.\n\n**Choosing items:** press {btn:X} in the menu to pick which items go on the slots.\n\n**As a wolf**, holding {btn:QA} opens a wheel with **Warp** and the **Sun's Song**.\n\n**Settings:** the button is in the **Controls** tab (Quick Access button), the look in the **HUD** tab: **Radial** like the item wheel, or **Item Bar (BotW-style)** at the top of the screen. **Hide items from item wheel** takes your quick items out of the normal item wheel. |
+| `guide.quick_access.text` | Use items and bottles without opening the item wheel. **Menus** tab, Quick Access.\n\n**Tap** {btn:QA} to use your quick item.<br/>**Hold** {btn:QA} to open the menu. Point the stick at a slot and let go: that item becomes your new quick item.\n\n**Pages:** besides your items there are pages for your **Bottles** ({btn:LB}), **Tunics** and online/modded items like **Sit**, **Canoe**, **Two-Seat Canoe** and **Firework Bazooka** (while TE Online is on). Other mods can add their own pages.\n\n**Choosing items:** press {btn:X} in the menu to pick which items go on the slots.\n\n**As a wolf**, holding {btn:QA} opens a wheel with **Warp**, the **Sun's Song** and **Sit** (in TE Online).\n\n**Settings:** the button is in the **Controls** tab (Quick Access button), the look in the **HUD** tab: **Radial** like the item wheel, or **Item Bar (BotW-style)** at the top of the screen. **Hide items from item wheel** takes your quick items out of the normal item wheel. |
 | `guide.z_button.title` | Z Button |
 | `guide.z_button.text` | A third item slot on {btn:Z}, next to {btn:X} and {btn:Y}. **Gameplay** tab, **Enable third item slot**.\n\n**Putting an item on Z:** open the item wheel, point at an item and press {btn:Z}, just like you do with {btn:X} and {btn:Y}.\n\n**Midna** gets her own button, the **Midna button** in the **Controls** tab:<br/>{btn:LB}: Midna's icon sits at the top left, {btn:DPAD_LEFT} toggles the minimap.<br/>{btn:DPAD_LEFT}: call Midna with the D-Pad.<br/>{btn:R} + {btn:DPAD_RIGHT} toggles the minimap in both cases.\n\nTwilight HD and Lazy Tweaks have their own third slot. The settings tell you what to do when one of them is installed. |
+| `guide.advanced_ui.title` | Advanced UI and Menus |
+| `guide.advanced_ui.text` | Redesigned menus, tracking and presentation in the **Menus** tab.\n\n**Advanced UI:** replaces the Collection screen, maps, menus and text boxes with a new interface featuring tabs for **Equipment**, **Items**, **Map**, **Collection**, **Expansions**, **Modded**, **Online** and **Settings**.\n\n**Item options:** **Advanced Item Wheel** gives the item wheel the new look, **D-pad Up/Down opens Items** opens the Items tab directly, and **Item Button Glyphs** shows X/Y/Z glyphs on assigned items.\n\n**Collection Tracker:** shows found **chests**, **Pieces of Heart**, **golden bugs** and **Poe Souls** per region right on the map.\n\n**Save Preview and styles:** **Save Preview** shows a screenshot next to each save on file select, **Speaker Names** displays who is talking, and **Dialogue Style** / **Window Style** switch between **Classic** and **OoT (Modern)**. |
 | `guide.map_markers.title` | Map Markers |
-| `guide.map_markers.text` | Place your own markers on the map. **Menus** tab, **Map Markers**.\n\n**On the map:** press {btn:Y} to place a marker or to remove the one under the cursor. Press {btn:X} to choose its symbol and color.\n\n**Beacon:** markers with the Beacon symbol show up as **light beams** in the world and on a **compass** at the top of the screen, so you always know where to go.\n\n**More options:**<br/>**Show on minimap**: your markers also show on the minimap.<br/>**Remove when reached**: a marker disappears once Link gets there.<br/>**Remove all markers**: clears every marker of this save.\n\nMarkers are stored with your save file. |
+| `guide.map_markers.text` | Place your own markers on the map. **Menus** tab, **Map Markers**.\n\n**On the map:** press {btn:Y} to place a marker or to remove the one under the cursor. Press {btn:X} to choose its symbol and color.\n\n**Beacon:** markers with the Beacon symbol show up as **light beams** in the world and on a **compass** at the top of the screen, so you always know where to go.\n\n**More options:**<br/>**Show on minimap** and **Show markers from other areas**: see markers on the minimap, including neighbouring regions.<br/>**Hide icons in light beams** and **Marker size**: customize how markers look.<br/>**Remove when reached**: a marker disappears once Link gets there.<br/>**Remove all markers**: clears every marker of this save.\n\nMarkers are stored with your save file. |
+| `guide.graphics.title` | Graphics |
+| `guide.graphics.text` | Visual upgrades in the **Graphics** tab. Pick a **Preset** from **Performance** to **Ultra**, or share setups with **Export / Import Graphics Settings**.\n\n**Dynamic Shadows:** real-time shadows for the world and characters, plus optional **Light Source Shadows**.\n\n**Realistic Water:** reflections (sky, screen space or mirror), refraction, waves, shore foam, caustics, waterfalls, underwater light rays, **Water Line** and **Water Drops on Camera**.\n\n**Volumetric Clouds &amp; Lighting:** 3D clouds, weather effects, cloud shadows, light shafts, moonlight and lens flare.\n\n**3D Grass and Wind:** swaying foliage and cloth, plus 3D grass and 3D ivy that bend around characters and can be cut with the sword or burned with fire.\n\n**Color &amp; Lens:** tune saturation, contrast, temperature, vignette, film grain, chromatic aberration and sharpening. |
 | `guide.photo_mode.title` | Photo Mode |
-| `guide.photo_mode.text` | Freeze the game and take pictures. **Camera** tab, **Photo mode**.\n\nPress {btn:PHOTO} to open and close it. The world stops and you can fly the camera around freely.\n\nIn its menu you can change the **time of day** and the **weather**, add **depth of field**, **filters** like Black and White or Golden Hour, **particles** like leaves, petals and fireflies, and **frames**. You can also hide Link for scenery shots.\n\n**Track** records smooth camera flights along waypoints. **Presets** saves your favorite setups.\n\nThe hints at the bottom show which button takes the photo, hides the menu or closes photo mode. The photo mode button can be changed in the **Controls** tab. |
+| `guide.photo_mode.text` | Freeze the game and take pictures. **Camera** tab, **Photo mode**.\n\nPress {btn:PHOTO} to open and close it. The world stops and you can fly the camera around freely.\n\nIn its menu you can change the **time of day**, **weather** and **graphics preset**, add **depth of field**, **filters** like Black &amp; White or Golden Hour, **particles** like leaves, petals and fireflies, and **frames**. You can also hide Link for scenery shots.\n\n**Track** records smooth camera flights along waypoints. **Presets** saves your favorite setups.\n\nThe hints at the bottom show which button takes the photo, hides the menu or closes photo mode. The photo mode button can be changed in the **Controls** tab. |
 | `guide.boss_rush.title` | Boss Rush |
-| `guide.boss_rush.text` | Fight any boss of the game again, as often as you like. Spoiler warning: you can reach bosses you haven't met in the story yet.\n\n**Starting:** pick **Boss Rush** as the game mode in Dusklight's start menu. You land in the Boss Rush chamber, a hall full of boss statues. Midna explains everything the first time.\n\n**Fighting:** walk up to a statue and press {btn:A}. While you stand there, set up your items in the item wheel and the statue remembers them. At Zant's statue, {btn:DPAD_LEFT_RIGHT} picks one of his six phases.\n\n**Master Rush:** the Master Sword starts every boss back to back, timed as one run.\n\n**Modes** (call Midna in the chamber):<br/>**Normal**: everything allowed, times are only saved locally.<br/>**Glitchless**: only the gear Link normally has at each boss.<br/>**Glitched**: all items.<br/>Glitchless and Glitched turn off all Twilit Essentials features, cheats and other mods, so every run is fair.\n\n**Retry:** the **Retry button** (**Controls** tab) restarts the current fight. Call Midna during a fight to go back to the chamber.\n\n**Leaderboard:** turn on the **Online leaderboard** and set a **Player name** in the **Online** tab before you fight. Call Midna in the chamber to see the Top 10. |
+| `guide.boss_rush.text` | Fight any boss of the game again, as often as you like. Spoiler warning: you can reach bosses you haven't met in the story yet.\n\n**Starting:** pick **Boss Rush** as the game mode in Dusklight's start menu. You land in the Boss Rush chamber, a hall full of boss statues. Midna explains everything the first time.\n\n**Fighting:** walk up to a statue and press {btn:A}. While you stand there, set up your items in the item wheel and the statue remembers them. At Zant's statue, {btn:DPAD_LEFT_RIGHT} picks one of his six phases.\n\n**Master Rush:** the Master Sword starts every boss back to back, timed as one run.\n\n**Modes** (call Midna in the chamber):<br/>**Normal**: everything allowed, times are only saved locally.<br/>**Glitchless**: only the gear Link normally has at each boss.<br/>**Glitched**: all items.<br/>Glitchless and Glitched turn off all Twilit Essentials features, cheats and other mods, so every run is fair.\n\n**Replays and Splits:** save and watch fight replays in the **Replays** tab of the Boss Rush menu (or share your game code), and track your times in the **Splits** tab.\n\n**Retry:** the **Retry button** (**Controls** tab) restarts the current fight. Call Midna during a fight to go back to the chamber.\n\n**Leaderboard:** turn on the **Online leaderboard** and set a **Player name** in the **Online** tab before you fight. Call Midna in the chamber to see the Top 10. |
 | `guide.cave.title` | Cave of Ordeals |
-| `guide.cave.text` | A timed run through the **Cave of Ordeals**, with its own leaderboard.\n\n**Starting:** in the Boss Rush chamber, stand under the bell and press {btn:A} (**Start Cave**).\n\nYou fight through the floors one after another against the clock. The floors with the fairies are skipped. Just like the boss fights, your times count for the online leaderboard in Glitchless and Glitched mode.\n\nWith **Show Splits** on, a split list compares you to your best run. |
-| `guide.online.title` | Online Play |
-| `guide.online.text` | Play the Boss Rush and the Dungeon Rush together with other players over the internet.\n\n**Turning it on:** in the **Online** tab, turn on the **Online leaderboard**, set a **Player name** and turn on **Allow online**. You then see the other players in the Boss Rush chamber and in the Dungeon Rush hub.\n\n**Party:** invite players in the **Party** tab of the mod settings. In a party you fight bosses together: when someone starts a fight, the others can join by pressing {btn:A} in the chamber. In the Dungeon Rush, **Party mode** decides if you play **Together** (items, keys and progress are shared) or **Against each other** (the others are only ghosts).\n\n**Duel:** challenge another player to a PvP fight in the **Duel** tab. Whoever challenges picks the arena.\n\n**Chat:** press Enter to open the chat, Tab switches between everyone and your party. With **Voice chat** you can talk using your microphone.\n\nTimes you set while you are in a party are not uploaded to the leaderboard. Only Dungeon Rush runs where you play against each other count. |
+| `guide.cave.text` | A timed run through the **Cave of Ordeals**, solo or in a party, with its own leaderboard.\n\n**Starting:** in the Boss Rush chamber, stand under the bell and press {btn:A} (**Start Cave**).\n\nYou fight through the floors one after another against the clock. The floors with the fairies are skipped. Just like the boss fights, your solo times count for the online leaderboard in Glitchless and Glitched mode.\n\nWith **Show Splits** on, a split list compares you to your best run. |
+| `guide.online.title` | Rush Online |
+| `guide.online.text` | Play **Boss Rush** and **Dungeon Rush** together with other players over the internet (for multiplayer in the normal game, see **TE Online**).\n\n**Turning it on:** in the **Online** tab of Boss Rush or Dungeon Rush, turn on the **Online leaderboard**, set a **Player name** and turn on **Allow online**. You then see other players in the Boss Rush chamber and in the Dungeon Rush hub.\n\n**Party:** walk up to another player in the Boss Rush chamber or Dungeon Rush hub and press {btn:X} to invite them or accept their invite. Once you are in a party, a **Party** tab appears in the Boss Rush / Dungeon Rush menu. In Boss Rush, others join a started fight by pressing {btn:A} in the chamber. In Dungeon Rush, **Party mode** decides if you play **Together** (items, keys and progress are shared) or **Against each other** (the others are only ghosts).\n\n**Duel (Boss Rush):** walk up to another player in the Boss Rush chamber and press {btn:Y} to challenge them to a PvP fight (press {btn:Y} near them to accept). Whoever challenges picks the arena in the **Boss Rush** tab under **PvP**.\n\n**Chat:** press Enter to open the chat, Tab switches between everyone and your party. With **Voice chat** you can talk using your microphone.\n\nTimes you set while you are in a party are not uploaded to the leaderboard. Only Dungeon Rush runs where you play against each other count. |
 | `guide.dungeon_rush.title` | Dungeon Rush |
-| `guide.dungeon_rush.text` | Play through the game's dungeons from a central hub, with a timer and splits. Contains spoilers for the whole game.\n\n**Starting:** pick **Dungeon Rush** as the game mode in Dusklight's start menu. You land in a hub with a ring of doors, and Midna explains it the first time.\n\n**A run:** each door leads to a dungeon. Walk through one to start at that dungeon's entrance. A run is always the whole dungeon, the timer stops when the boss falls.\n\n**At a door:**<br/>set up your items in the item wheel, the door remembers them.<br/>{btn:Y} shows the splits: personal best, best segments and Sum of Best.<br/>{btn:X} changes your starting loadout, edits your splits and uploads them to the website.\n\n**Modes** (call Midna): **Normal** allows everything. **Glitchless** gives you only the gear and hearts Link normally has when entering the dungeon. **Glitched** unlocks every item. The mode is shared with the Boss Rush.\n\n**Inside a dungeon:** call Midna to go back to the hub, or press the **Retry button** to start over from the entrance. |
+| `guide.dungeon_rush.text` | Play through the game's dungeons from a central hub, with a timer, splits and ghosts. Contains spoilers for the whole game.\n\n**Starting:** pick **Dungeon Rush** as the game mode in Dusklight's start menu. You land in a hub with a ring of doors, and Midna explains it the first time.\n\n**A run:** each door leads to a dungeon. Walk through one to start at that dungeon's entrance. A run is always the whole dungeon, the timer stops when the boss falls.\n\n**At a door:**<br/>set up your items in the item wheel, the door remembers them.<br/>{btn:Y} shows the splits: personal best, best segments and Sum of Best.<br/>{btn:X} changes your starting loadout, edits your splits and uploads them to the website.\n\n**Ghosts and Leaderboard:** race against a **Ghost** of your personal best, the leaderboard or another run (**Dungeon Rush** tab), and manage **Split Presets** in the **Splits** tab.\n\n**Modes** (call Midna): **Normal** allows everything. **Glitchless** gives you only the gear and hearts Link normally has when entering the dungeon. **Glitched** unlocks every item. The mode is shared with the Boss Rush.\n\n**Inside a dungeon:** call Midna to go back to the hub, or press the **Retry button** to start over from the entrance. |
 
 </details>
