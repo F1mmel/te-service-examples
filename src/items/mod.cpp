@@ -66,6 +66,7 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
         bombBoomerang.combine_b_item = bombs[i];
         // Link throws the normal boomerang
         bombBoomerang.use_item = dItemNo_BOOMERANG_e;
+        // bombBoomerang.combine_text = "Tie on Bombs";
         bombBoomerang.icon_item = dItemNo_BOOMERANG_e;
         // from the game disc
         bombBoomerang.model = "dvd:/res/Object/O_gD_boom.arc/bmdr/o_gd_boom.bmd";
