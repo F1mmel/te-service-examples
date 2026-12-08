@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2702)
+## All keys (2733)
 
-Dumped keys for TE 3.2.8
+Dumped keys for TE 3.2.9
 
 <details><summary><code>settings</code> (171)</summary>
 
@@ -1910,7 +1910,7 @@ Dumped keys for TE 3.2.8
 
 </details>
 
-<details><summary><code>rush</code> (871)</summary>
+<details><summary><code>rush</code> (902)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2239,6 +2239,7 @@ Dumped keys for TE 3.2.8
 | `rush.te_online.count` | %s online - %s here |
 | `rush.te_online.chat_voice` | Chat & voice |
 | `rush.te_online.chat.stage` | Area |
+| `rush.te_online.chat.dead` | Dead |
 | `rush.te_online.status_off` | TE Online is off. |
 | `rush.te_online.status_rush` | TE Online is paused in Boss Rush and Dungeon Rush. |
 | `rush.te_online.status_title` | Connects once you are in the game. |
@@ -2341,6 +2342,18 @@ Dumped keys for TE 3.2.8
 | `rush.te_online.name_prompt.title` | Choose your name |
 | `rush.te_online.name_prompt.body` | TE Online shows your name to every player. Pick your own name (3 to 16 characters) to play online. Names like Link, Zelda or Ganon are not allowed. You can change it later in the TE Online settings. |
 | `rush.te_online.name_prompt.ok` | Play online |
+| `rush.te_online.rules_prompt.title` | TE Online rules |
+| `rush.te_online.rules_prompt.body` | • No piracy: dont share or ask for game files.<br/>• Use commands only when it fits: no spamming ! commands.<br/>• No NSFW skins, names or chat.<br/>• Be nice: no insults, harassment or hate.<br/>• Dont ruin the fun of others: no trolling in /play, races or duels.<br/>• Dont crash or lag others on purpose, report bugs instead.<br/>• Dont pretend to be staff or another player.<br/>• No advertising or scam links.<br/>• Keep personal info private, yours and that of others.<br/><br/>Report rule breakers with /report name message. Breaking the rules can get you muted, kicked or banned. |
+| `rush.te_online.rules_prompt.accept` | Accept |
+| `rush.te_online.rules_prompt.decline` | Decline |
+| `rush.te_online.intro.title_1` | Welcome to TE Online |
+| `rush.te_online.intro.body_1` | You play your own game, the other players show up in your world.<br/>• Press Enter to chat, /list shows who is online.<br/>• Voice chat, PvP and more are in the TE Online settings tab.<br/>• The TE Online tab in the menu bar has Party, Friends, Customization and Privacy. |
+| `rush.te_online.intro.title_2` | Online items |
+| `rush.te_online.intro.body_2` | While TE Online is on you get extra items. You find them in Quick Access and on the Online page of the item wheel.<br/>Put them on {btn:X}, {btn:Y} or {btn:Z} like any other item. |
+| `rush.te_online.intro.title_3` | Play together |
+| `rush.te_online.intro.body_3` | • /party invite name: play as a party, with World Sync in the leader's world.<br/>• /tp name: asks to teleport to someone.<br/>• /pvp name, /sumo name, /race name: challenge someone, /y accepts.<br/>• /play: hide and seek, prop hunt or murder mystery.<br/>More in the Introduction under Features. |
+| `rush.te_online.intro.next` | Next |
+| `rush.te_online.intro.done` | Lets go |
 | `rush.te_online.cmd.usage_race` | /race name: ice leaf race down Snowpeak against someone. /race alone leaves the race |
 | `rush.te_online.race.challenged` | %s challenges you to an ice leaf race down Snowpeak. Type /race %s to accept. |
 | `rush.te_online.race.notify` | %s challenges you to a race |
@@ -2363,13 +2376,17 @@ Dumped keys for TE 3.2.8
 | `rush.te_online.cmd.race_busy` | %s is busy right now (duel or race). |
 | `rush.te_online.cmd.usage_play` | /play: start hide and seek, prop hunt or murder mystery. /play join plays along, /play leave quits |
 | `rush.te_online.cmd.usage_play_start` | /play start: starts the game in 5 seconds. /play leave quits |
+| `rush.te_online.cmd.usage_map` | /map: switches the /play map, in the lobby right away, else from the next round |
+| `rush.te_online.cmd.map_not_play` | /map only works in /play. |
 | `rush.te_online.cmd.hide_open` | %s already opened a game. Type /play join to play. |
 | `rush.te_online.cmd.hide_none` | No game is open right now. Start one with /play. |
 | `rush.te_online.cmd.hide_in` | You are already in a game. |
 | `rush.te_online.cmd.hide_busy` | Finish your duel or race first. |
 | `rush.te_online.cmd.hide_private` | Not possible in a Private Party. |
 | `rush.te_online.cmd.hide_full` | The game is full. |
-| `rush.te_online.cmd.hide_few` | At least 2 players are needed. |
+| `rush.te_online.cmd.hide_few` | At least %s players are needed. |
+| `rush.te_online.cmd.hide_map_next` | Next round plays on %s. |
+| `rush.te_online.cmd.hide_map_bad` | This map doesn't work for this mode. |
 | `rush.te_online.hide.mode.hide` | Hide and Seek |
 | `rush.te_online.hide.mode.prop` | Prop Hunt |
 | `rush.te_online.hide.mode.murder` | Murder Mystery |
@@ -2415,6 +2432,7 @@ Dumped keys for TE 3.2.8
 | `rush.te_online.hide.busy` | Not right now. Get off your horse and finish your duel or race first. |
 | `rush.te_online.hide.out` | You left the play area and got brought back. |
 | `rush.te_online.hide.hud_lobby` | %s players |
+| `rush.te_online.hide.hud_need` | %s/%s players - waiting for more |
 | `rush.te_online.hide.hud_result` | Round over |
 | `rush.te_online.hide.hud_next` | Next round soon |
 | `rush.te_online.hide.hud_final` | Game over |
@@ -2439,6 +2457,9 @@ Dumped keys for TE 3.2.8
 | `rush.te_online.hide.pick_map` | Map |
 | `rush.te_online.hide.pick_rounds` | Rounds |
 | `rush.te_online.hide.pick_start` | Start |
+| `rush.te_online.hide.map_title` | Switch map |
+| `rush.te_online.hide.map_body` | In the lobby right away, else from the next round. |
+| `rush.te_online.hide.map_switch` | Switch |
 | `rush.te_online.mm.round_murderer` | Round %s: you are the Murderer! Your Master Sword unlocks in %s seconds. |
 | `rush.te_online.mm.round_sheriff` | Round %s: you are the Sheriff! Your bow unlocks in %s seconds. |
 | `rush.te_online.mm.round_innocent` | Round %s: you are Innocent! Survive and collect 10 gold for a bow. Round starts in %s seconds. |
@@ -2544,6 +2565,11 @@ Dumped keys for TE 3.2.8
 | `rush.te_online.cmd.usage_broadcast` | /broadcast message: announcement to everyone in TE Online |
 | `rush.te_online.cmd.usage_clearchat` | /clearchat: clears the chat for everyone |
 | `rush.te_online.cmd.usage_vanish` | /vanish: only admins see you, type it again to be visible |
+| `rush.te_online.cmd.usage_server` | /server main\|dev\|address: switches the TE Online server, stays saved |
+| `rush.te_online.cmd.server_now` | Server: %s |
+| `rush.te_online.cmd.server_switch` | Switching to %s |
+| `rush.te_online.server_fallback.title` | Server not reachable |
+| `rush.te_online.server_fallback.body` | Back to the main TE Online server. |
 | `rush.te_online.cmd.reply_none` | Nobody sent you a private message yet. |
 | `rush.te_online.cmd.tp_off` | %s does not take teleport requests. |
 | `rush.te_online.cmd.tp_toggled_off` | Teleport requests to you are off now. |
@@ -2725,6 +2751,7 @@ Dumped keys for TE 3.2.8
 | `rush.te_online.cmd.usage_spectate` | /spectate [play\|race\|name\|leave]: watch a running /play game or /race with a free 3D camera |
 | `rush.te_online.cmd.spec_none` | No active /play game or /race to spectate right now. |
 | `rush.te_online.cmd.spec_busy` | You cannot spectate right now. |
+| `rush.te_online.cmd.mm_dead_chat` | You can only message other dead players right now. |
 | `rush.te_online.cmd.spec_not_in` | %s is not in a /play game or /race. |
 | `rush.te_online.spec.joined_play` | Spectating %s in %s. Type /spectate to leave. |
 | `rush.te_online.spec.joined_race` | Spectating race: %s vs %s. Type /spectate to leave. |
@@ -2739,6 +2766,10 @@ Dumped keys for TE 3.2.8
 | `rush.te_online.spec.hud_waiting` | Waiting for start... |
 | `rush.te_online.spec.hud_racing` | Race in progress |
 | `rush.te_online.spec.controls` | L/R Up/Down  \|  A Boost  \|  D-Pad Next Player  \|  /spectate Leave |
+| `rush.te_online.spec.key_vertical` | Up/Down |
+| `rush.te_online.spec.key_boost` | Boost |
+| `rush.te_online.spec.key_next` | Next Player |
+| `rush.te_online.spec.key_leave` | /spectate Leave |
 | `rush.te_online.spec.race_go` | The race has started! |
 | `rush.te_online.spec.race_won_time` | %s won the race in %s! |
 | `rush.te_online.spec.race_won` | %s won the race! |
