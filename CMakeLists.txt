@@ -46,8 +46,14 @@ add_mod(te_items_example
         MOD_JSON src/items/mod.json
 )
 
+add_mod(te_chat_example
+        FEATURES game
+        SOURCES src/chat/mod.cpp
+        MOD_JSON src/chat/mod.json
+)
+
 foreach (target te_stamina_example te_collection_example te_localization_example te_quick_access_example
-         te_midna_flow_example te_items_example)
+         te_midna_flow_example te_items_example te_chat_example)
     target_include_directories(${target} PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/include")
     if (MSVC)
         target_link_options(${target} PRIVATE "/OPT:NOREF")

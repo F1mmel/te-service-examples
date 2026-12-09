@@ -7,6 +7,7 @@ Small example mods for the Twilit Essentials services.
 - `src/localization/` - own language
 - `src/quick_access/` - own Quick Access items
 - `src/midna_flow/` - Heal option in Midna's menu
+- `src/chat/` - own chat tab
 - `src/items/` - Rupee Pouch and Bomb Boomerang
 
 Headers are in `include/twilit_essentials/`, just copy the one you need.
