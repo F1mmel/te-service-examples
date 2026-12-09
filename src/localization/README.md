@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2733)
+## All keys (2752)
 
-Dumped keys for TE 3.2.9
+Dumped keys for TE 3.3.0
 
 <details><summary><code>settings</code> (171)</summary>
 
@@ -256,7 +256,7 @@ Dumped keys for TE 3.2.9
 
 </details>
 
-<details><summary><code>qol</code> (50)</summary>
+<details><summary><code>qol</code> (52)</summary>
 
 | Key | English |
 | --- | --- |
@@ -301,9 +301,11 @@ Dumped keys for TE 3.2.9
 | `qol.epona.auto_gallop` | Auto-gallop |
 | `qol.epona.auto_gallop.help` | Epona gallops at full speed without spurs while you push the stick forward.<br/>**Always**: always full speed.<br/>**Hold sprint button**: only while you hold {btn:SPRINT}. |
 | `qol.sit_mod` | Sit |
-| `qol.sit_mod.help` | Adds a Sit item to Quick Access and the Online item wheel page so Link can sit down anywhere. Only while TE Online is on. |
+| `qol.sit_mod.help` | Adds Sit and Malo Mart Dance items to Quick Access and the Online item wheel page. Only while TE Online is on. |
 | `qol.sit_item` | Sit |
 | `qol.sit_item.desc` | Take a seat and rest anywhere on solid ground. |
+| `qol.malo_mart_dance_item` | Malo Mart Dance |
+| `qol.malo_mart_dance_item.desc` | Dance like the Malo Mart clerk anywhere on solid ground. |
 | `qol.canoe_item` | Canoe |
 | `qol.canoe_item.desc` | Spawns a canoe on the water in front of you. Swim to it or jump in to ride it. Only while TE Online is on. |
 | `qol.canoe_e3_item` | Two-Seat Canoe |
@@ -1505,7 +1507,7 @@ Dumped keys for TE 3.2.9
 
 </details>
 
-<details><summary><code>collection</code> (102)</summary>
+<details><summary><code>collection</code> (107)</summary>
 
 | Key | English |
 | --- | --- |
@@ -1569,6 +1571,10 @@ Dumped keys for TE 3.2.9
 | `menus.collection_screen.dpad_items.help` | {btn:DPAD_UP} and {btn:DPAD_DOWN} open the Items tab instead of the item wheel. |
 | `menus.collection_screen.item_glyphs` | Item Button Glyphs |
 | `menus.collection_screen.item_glyphs.help` | Shows the X/Y/Z glyphs on assigned items even without {btn:DPAD_UP} opening Items. |
+| `menus.collection_screen.item_order` | Item Order |
+| `menus.collection_screen.item_order.help` | **Slots**: the game's slot order.<br/>**Unlock**: in the order you get them. |
+| `menus.collection_screen.item_order.slots` | Slots |
+| `menus.collection_screen.item_order.unlock` | Unlock |
 | `menus.collection_screen.item_wheel` | Advanced Item Wheel |
 | `menus.collection_screen.item_wheel.help` | Gives the item wheel the Advanced UI look. |
 | `menus.collection_screen.save_preview` | Save Preview |
@@ -1590,6 +1596,7 @@ Dumped keys for TE 3.2.9
 | `advanced_collection.tab.modded` | Modded |
 | `advanced_collection.tab.online` | Online |
 | `advanced_collection.tab.settings` | Settings |
+| `advanced_collection.tools.combo` | Combo |
 | `advanced_collection.expansions.wallets` | Wallets |
 | `advanced_collection.expansions.bomb_bags` | Bomb Bags |
 | `advanced_collection.expansions.quivers` | Quivers |
@@ -1910,7 +1917,7 @@ Dumped keys for TE 3.2.9
 
 </details>
 
-<details><summary><code>rush</code> (902)</summary>
+<details><summary><code>rush</code> (914)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2239,6 +2246,7 @@ Dumped keys for TE 3.2.9
 | `rush.te_online.count` | %s online - %s here |
 | `rush.te_online.chat_voice` | Chat & voice |
 | `rush.te_online.chat.stage` | Area |
+| `rush.te_online.chat.system` | System |
 | `rush.te_online.chat.dead` | Dead |
 | `rush.te_online.status_off` | TE Online is off. |
 | `rush.te_online.status_rush` | TE Online is paused in Boss Rush and Dungeon Rush. |
@@ -2340,7 +2348,7 @@ Dumped keys for TE 3.2.9
 | `rush.te_online.sumo_agreed` | %s and %s start a sumo match! |
 | `rush.te_online.sumo_won` | %s won the sumo match against %s! |
 | `rush.te_online.name_prompt.title` | Choose your name |
-| `rush.te_online.name_prompt.body` | TE Online shows your name to every player. Pick your own name (3 to 16 characters) to play online. Names like Link, Zelda or Ganon are not allowed. You can change it later in the TE Online settings. |
+| `rush.te_online.name_prompt.body` | TE Online shows your name to every player. Pick your own name (3 to 16 characters) to play online. Names like Link, Zelda, Ganon or Wolf 123 are not allowed. You can change it later in the TE Online settings. |
 | `rush.te_online.name_prompt.ok` | Play online |
 | `rush.te_online.rules_prompt.title` | TE Online rules |
 | `rush.te_online.rules_prompt.body` | • No piracy: dont share or ask for game files.<br/>• Use commands only when it fits: no spamming ! commands.<br/>• No NSFW skins, names or chat.<br/>• Be nice: no insults, harassment or hate.<br/>• Dont ruin the fun of others: no trolling in /play, races or duels.<br/>• Dont crash or lag others on purpose, report bugs instead.<br/>• Dont pretend to be staff or another player.<br/>• No advertising or scam links.<br/>• Keep personal info private, yours and that of others.<br/><br/>Report rule breakers with /report name message. Breaking the rules can get you muted, kicked or banned. |
@@ -2378,6 +2386,10 @@ Dumped keys for TE 3.2.9
 | `rush.te_online.cmd.usage_play_start` | /play start: starts the game in 5 seconds. /play leave quits |
 | `rush.te_online.cmd.usage_map` | /map: switches the /play map, in the lobby right away, else from the next round |
 | `rush.te_online.cmd.map_not_play` | /map only works in /play. |
+| `rush.te_online.cmd.usage_tags` | /tags: admin view in /play, shows every name tag (hidden and far players too) or turns it off |
+| `rush.te_online.cmd.tags_on` | Admin view on: you see every name tag in this game. |
+| `rush.te_online.cmd.tags_off` | Admin view off. |
+| `rush.te_online.cmd.tags_not_play` | /tags only works in /play. |
 | `rush.te_online.cmd.hide_open` | %s already opened a game. Type /play join to play. |
 | `rush.te_online.cmd.hide_none` | No game is open right now. Start one with /play. |
 | `rush.te_online.cmd.hide_in` | You are already in a game. |
@@ -2522,6 +2534,10 @@ Dumped keys for TE 3.2.9
 | `rush.te_online.chat` | Chat |
 | `rush.te_online.chat_timestamps` | Chat time stamps |
 | `rush.te_online.chat_timestamps.help` | Shows your computer's time in front of every new chat line. |
+| `rush.te_online.chat_tabs` | Chat tabs |
+| `rush.te_online.chat_tabs.help` | Splits the chat into tabs: All, System, Area, Party and mods. |
+| `rush.te_online.chat_pm_tabs` | Private messages in own tab |
+| `rush.te_online.chat_pm_tabs.help` | Opens a tab for every **/msg** conversation partner. |
 | `rush.te_online.chat_ping_volume` | Ping notification volume |
 | `rush.te_online.chat_ping_volume.help` | Volume of the notification sound when tagged or messaged in chat. |
 | `rush.te_online.cmd.usage_tp_req` | /tp name: asks to teleport to them (they accept with /tpaccept or decline with /tpdeny) |
@@ -2563,7 +2579,7 @@ Dumped keys for TE 3.2.9
 | `rush.te_online.cmd.usage_list` | /list: everyone in TE Online and where they are |
 | `rush.te_online.cmd.usage_report` | /report name message: reports a player to the team |
 | `rush.te_online.cmd.usage_broadcast` | /broadcast message: announcement to everyone in TE Online |
-| `rush.te_online.cmd.usage_clearchat` | /clearchat: clears the chat for everyone |
+| `rush.te_online.cmd.usage_clearchat` | /clearchat: clears the All chat for everyone and the Area chat in your area |
 | `rush.te_online.cmd.usage_vanish` | /vanish: only admins see you, type it again to be visible |
 | `rush.te_online.cmd.usage_server` | /server main\|dev\|address: switches the TE Online server, stays saved |
 | `rush.te_online.cmd.server_now` | Server: %s |
@@ -2650,6 +2666,9 @@ Dumped keys for TE 3.2.9
 | `rush.te_online.party.joined_self` | Joined %s's party. |
 | `rush.te_online.party.left` | %s left the party. |
 | `rush.te_online.party.left_self` | You left the party. |
+| `rush.te_online.party.dropped` | %s lost connection. They can rejoin for 10 minutes. |
+| `rush.te_online.party.rejoined` | %s rejoined the party. |
+| `rush.te_online.party.rejoined_self` | Rejoined your party. |
 | `rush.te_online.party.new_leader` | %s is now the party leader. |
 | `rush.te_online.party.disbanded` | The party was disbanded. |
 | `rush.te_online.party.kicked` | You were kicked from the party. |
