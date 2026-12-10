@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2752)
+## All keys (2756)
 
-Dumped keys for TE 3.3.0
+Dumped keys for TE 3.3.1
 
 <details><summary><code>settings</code> (171)</summary>
 
@@ -273,7 +273,7 @@ Dumped keys for TE 3.3.0
 | `qol.auto_zora_armor` | Auto Zora Armor |
 | `qol.auto_zora_armor.help` | **On**: puts on the **Zora Armor** in water and switches back on land.<br/>**On + shallow water**: also shows it under the water surface in shallow water.<br/>**On + shallow water, both feet**: the raised foot gets it at the same depth too. |
 | `qol.improved_zora_swimming` | Improved Zora Swimming |
-| `qol.improved_zora_swimming.help` | Smoother **Zora Armor** swimming: tap {btn:A} for a speed burst and roll, hold it to swim fast. |
+| `qol.improved_zora_swimming.help` | Smoother **Zora Armor** swimming: the stick alone swims fast, hold {btn:B} to swim slow. Tap {btn:A} for a speed burst and roll. |
 | `qol.spin_attack_charge_levels` | Spin attack charge levels |
 | `qol.spin_attack_charge_levels.help` | Hold the spin attack longer for up to three stronger levels with more reach. Drains stamina with **Stamina** on. |
 | `qol.disable_hit_stun` | Disable hit stun |
@@ -311,7 +311,7 @@ Dumped keys for TE 3.3.0
 | `qol.canoe_e3_item` | Two-Seat Canoe |
 | `qol.canoe_e3_item.desc` | Spawns a two-seat canoe on the water in front of you. Another TE Online player can ride along in the back seat. Only while TE Online is on. |
 | `qol.firework_item` | Firework Bazooka |
-| `qol.firework_item.desc` | Auru's cannon, loaded with fireworks that burst into colorful sparks and hurt no one. Aim like with the bow, no bow or arrows needed. Works on X and Y. The other TE Online players see them too. Only while TE Online is on. |
+| `qol.firework_item.desc` | Auru's cannon, loaded with fireworks that burst into colorful sparks and hurt no one. Aim like with the bow, no bow or arrows needed. Works on {btn:X}, {btn:Y} and {btn:Z}. The other TE Online players see them too. Only while TE Online is on. |
 
 </details>
 
@@ -908,7 +908,7 @@ Dumped keys for TE 3.3.0
 
 </details>
 
-<details><summary><code>customization</code> (79)</summary>
+<details><summary><code>customization</code> (81)</summary>
 
 | Key | English |
 | --- | --- |
@@ -937,6 +937,8 @@ Dumped keys for TE 3.3.0
 | `customization.button_hud.oot_controls.help` | {btn:X} swings the sword, {btn:B} puts it away, {btn:A} rolls and sprints. |
 | `customization.button_hud.oot_sort` | Item List Order |
 | `customization.button_hud.oot_sort.help` | Order of the items in the {btn:Z} item list. |
+| `customization.button_hud.oot_l_item` | Second Item |
+| `customization.button_hud.oot_l_item.help` | {btn:LB} uses a second item, {btn:LB} in the item list sets it. Needs Midna on {btn:DPAD_LEFT}. |
 | `customization.button_hud.oot_sort_default` | Default |
 | `customization.button_hud.oot_sort_frequency` | Most Used |
 | `customization.button_hud.oot_sort_recency` | Recently Used |
@@ -1917,7 +1919,7 @@ Dumped keys for TE 3.3.0
 
 </details>
 
-<details><summary><code>rush</code> (914)</summary>
+<details><summary><code>rush</code> (916)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2418,7 +2420,9 @@ Dumped keys for TE 3.3.0
 | `rush.te_online.hide.map.arbiter` | Arbiter's Grounds |
 | `rush.te_online.hide.map.snowpeak` | Snowpeak Ruins |
 | `rush.te_online.hide.map.hyrule_castle` | Hyrule Castle |
+| `rush.te_online.hide.map.faron_south` | South Faron Woods |
 | `rush.te_online.hide.open` | %s opened %s in %s! Type /play join to play. |
+| `rush.te_online.hide.remind` | %s's %s starts in %s seconds! Type /play join to play. |
 | `rush.te_online.hide.notify` | %s starts %s |
 | `rush.te_online.hide.join_hint` | Type /play join in the chat to play. |
 | `rush.te_online.hide.joined` | You joined %s in %s. Off to the lobby! |
