@@ -4,7 +4,7 @@
 
 #define TWILIT_ESSENTIALS_COLLECTION_SERVICE_ID "com.dusklight.twilit_essentials.collection"
 #define TWILIT_ESSENTIALS_COLLECTION_SERVICE_MAJOR 1u
-#define TWILIT_ESSENTIALS_COLLECTION_SERVICE_MINOR 1u
+#define TWILIT_ESSENTIALS_COLLECTION_SERVICE_MINOR 2u
 
 enum TwilitEssentialsCollectionKind : uint32_t {
     TWILIT_ESSENTIALS_COLLECTION_SWORD = 0,
@@ -77,6 +77,10 @@ struct TwilitEssentialsCollectionService {
     // v1.1
     ModResult (*set_equipped)(ModContext* caller, TwilitEssentialsCollectionSlotHandle handle,
         uint32_t equipped);
+
+    // takes over a game item, ignores kind, column and base_item (v1.2)
+    ModResult (*replace_item)(ModContext* caller, uint32_t item,
+        const TwilitEssentialsCollectionSlotDesc* desc, TwilitEssentialsCollectionSlotHandle* out_handle);
 };
 
 MOD_DECLARE_SERVICE(TwilitEssentialsCollectionService, svc_te_collection,
