@@ -10,6 +10,7 @@ IMPORT_OPTIONAL_SERVICE(TwilitEssentialsCollectionService, svc_te_collection);
 static TwilitEssentialsCollectionSlotHandle s_sword = 0;
 static TwilitEssentialsCollectionSlotHandle s_shield = 0;
 static TwilitEssentialsCollectionSlotHandle s_tunic = 0;
+static TwilitEssentialsCollectionSlotHandle s_ordonSword = 0;
 
 static uint32_t has_wooden_sword(void*) {
     return dComIfGs_isItemFirstBit(dItemNo_WOOD_STICK_e);
@@ -89,6 +90,20 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
     // tunic.pad_color = 0xFFFFFFFF;
     // tunic.iron_boots_hide_feet = 1;
     svc_te_collection->add_slot(mod_ctx, &tunic, &s_tunic);
+
+    // replace_item takes over a vanilla item instead of adding a slot: the Ordon Sword cell becomes
+    // this one, and it is worn whenever the Ordon Sword is equipped. Unlocked once you own it
+    TwilitEssentialsCollectionSlotDesc rusl = TWILIT_ESSENTIALS_COLLECTION_SLOT_DESC_INIT;
+    rusl.name = "Rusl's Sword";
+    rusl.description = "Rusl forged this one himself.";
+    // rusl.icon = "textures/rusl_sword.bti";
+    // rusl.model_arc = "RuslSword.arc";
+    // rusl.model_file_id = 0;
+    // rusl.sheath_file_id = 1;
+    // rusl.is_unlocked = nullptr;
+    svc_te_collection->replace_item(mod_ctx, dItemNo_SWORD_e, &rusl, &s_ordonSword);
+    // svc_te_collection->replace_item(mod_ctx, dItemNo_HYLIA_SHIELD_e, &shield, &handle);
+    // svc_te_collection->replace_item(mod_ctx, dItemNo_WEAR_KOKIRI_e, &tunic, &handle);
     return MOD_OK;
 }
 
@@ -101,11 +116,13 @@ MOD_EXPORT ModResult mod_shutdown(ModError*) {
         if (s_sword != 0) svc_te_collection->remove_slot(mod_ctx, s_sword);
         if (s_shield != 0) svc_te_collection->remove_slot(mod_ctx, s_shield);
         if (s_tunic != 0) svc_te_collection->remove_slot(mod_ctx, s_tunic);
+        if (s_ordonSword != 0) svc_te_collection->remove_slot(mod_ctx, s_ordonSword);
     }
 
     s_sword = 0;
     s_shield = 0;
     s_tunic = 0;
+    s_ordonSword = 0;
     return MOD_OK;
 }
 

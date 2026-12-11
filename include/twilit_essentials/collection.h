@@ -4,7 +4,7 @@
 
 #define TWILIT_ESSENTIALS_COLLECTION_SERVICE_ID "com.dusklight.twilit_essentials.collection"
 #define TWILIT_ESSENTIALS_COLLECTION_SERVICE_MAJOR 1u
-#define TWILIT_ESSENTIALS_COLLECTION_SERVICE_MINOR 1u
+#define TWILIT_ESSENTIALS_COLLECTION_SERVICE_MINOR 2u
 
 // Supported collection slot types
 enum TwilitEssentialsCollectionKind : uint32_t {
@@ -91,6 +91,11 @@ struct TwilitEssentialsCollectionService {
     // Equips (1) or unequips (0) the slot, same as pressing A on it in the menu (v1.1)
     ModResult (*set_equipped)(ModContext* caller, TwilitEssentialsCollectionSlotHandle handle,
         uint32_t equipped);
+
+    // Replaces a vanilla item (dItemNo_SWORD_e etc.): its slot shows your icon and name, and Link
+    // wears your model whenever that item is equipped. kind, column and base_item are ignored (v1.2)
+    ModResult (*replace_item)(ModContext* caller, uint32_t item,
+        const TwilitEssentialsCollectionSlotDesc* desc, TwilitEssentialsCollectionSlotHandle* out_handle);
 };
 
 MOD_DECLARE_SERVICE(TwilitEssentialsCollectionService, svc_te_collection,
