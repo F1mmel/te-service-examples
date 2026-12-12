@@ -3,11 +3,11 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2756)
+## All keys (2783)
 
-Dumped keys for TE 3.3.3
+Dumped keys for TE 3.3.4
 
-<details><summary><code>settings</code> (171)</summary>
+<details><summary><code>settings</code> (172)</summary>
 
 | Key | English |
 | --- | --- |
@@ -131,6 +131,7 @@ Dumped keys for TE 3.3.3
 | `tabs.te_online` | TE Online |
 | `tabs.customization` | Customization |
 | `tabs.privacy` | Privacy |
+| `tabs.admin` | Admin |
 | `tabs.replays` | Replays |
 | `tabs.split_presets` | Splits |
 | `tabs.splits` | Splits |
@@ -256,7 +257,7 @@ Dumped keys for TE 3.3.3
 
 </details>
 
-<details><summary><code>qol</code> (52)</summary>
+<details><summary><code>qol</code> (54)</summary>
 
 | Key | English |
 | --- | --- |
@@ -268,6 +269,8 @@ Dumped keys for TE 3.3.3
 | `qol.enable_third_item_slot.help` | Adds a 3rd item slot on {btn:Z}. Midna moves to her own button (see Controls tab). |
 | `qol.faster_call_cancel` | Faster call cancel |
 | `qol.faster_call_cancel.help` | Lets you cancel Midna's call faster. |
+| `qol.midna_water_talk` | Talk to Midna underwater |
+| `qol.midna_water_talk.help` | Lets you call Midna while underwater. |
 | `qol.on_shallow_water` | On + shallow water |
 | `qol.on_shallow_water_both_feet` | On + shallow water, both feet |
 | `qol.auto_zora_armor` | Auto Zora Armor |
@@ -539,7 +542,7 @@ Dumped keys for TE 3.3.3
 
 </details>
 
-<details><summary><code>boss_rush</code> (309)</summary>
+<details><summary><code>boss_rush</code> (311)</summary>
 
 | Key | English |
 | --- | --- |
@@ -582,6 +585,8 @@ Dumped keys for TE 3.3.3
 | `boss_rush.clear_best_timers.help` | Resets all Boss Rush best times. |
 | `boss_rush.separate_ganon_fights` | Separate Ganon fights |
 | `boss_rush.separate_ganon_fights.help` | Fights all 4 Ganon phases in sequence instead of separate statues. |
+| `boss_rush.separate_king_bulblin_fights` | Separate King Bulblin fights |
+| `boss_rush.separate_king_bulblin_fights.help` | When off, all 4 King Bulblin fights are fought in a row at one statue. |
 | `boss_rush.enable_dark_link` | Enable Dark Link |
 | `boss_rush.enable_dark_link.help` | Adds a Dark Link statue (needs the Dark Link mod). |
 | `boss_rush.show_boss_rush_portal` | Show boss rush portal |
@@ -1919,7 +1924,7 @@ Dumped keys for TE 3.3.3
 
 </details>
 
-<details><summary><code>rush</code> (916)</summary>
+<details><summary><code>rush</code> (938)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2041,6 +2046,15 @@ Dumped keys for TE 3.3.3
 | `rush.start` | <  Start: %s (%d/%d)  > |
 | `rush.start_phase_2` | Start Phase |
 | `rush.phase` | Phase |
+| `rush.battle` | Battle |
+| `rush.king_bulblin_1` | King Bulblin 1 |
+| `rush.king_bulblin_2` | King Bulblin 2 |
+| `rush.king_bulblin_3` | King Bulblin 3 |
+| `rush.king_bulblin_4` | King Bulblin 4 |
+| `rush.bridge_of_eldin` | Bridge of Eldin |
+| `rush.great_bridge_of_hylia` | Great Bridge of Hylia |
+| `rush.king_bulblin_all_fights` | King Bulblin (All Fights) |
+| `rush.every_fight_in_a_row` | Every fight in a row |
 | `rush.fight` | Fight |
 | `rush.start_master_rush` | Start Master Rush |
 | `rush.leave_boss_rush` | Leave Boss Rush |
@@ -2267,6 +2281,10 @@ Dumped keys for TE 3.3.3
 | `rush.te_online.cmd.duel_busy` | Too close to another duel. |
 | `rush.te_online.name_range` | Name tag range |
 | `rush.te_online.name_range.help` | How far away players' names still show above them. 9000 is the default, no limit. |
+| `rush.te_online.name_color` | Name color |
+| `rush.te_online.name_color.help` | Color of your name tag for other players. |
+| `rush.te_online.name_color_on` | Own name color |
+| `rush.te_online.name_color_on.help` | Admins only. Others see your name in your own color. |
 | `rush.te_online.admin_badge` | Admin |
 | `rush.te_online.pvp_badge` | PvP |
 | `rush.te_online.you_admin` | You are a TE Online admin now. |
@@ -2444,6 +2462,10 @@ Dumped keys for TE 3.3.3
 | `rush.te_online.hide.too_few` | Not enough players, the game is over. |
 | `rush.te_online.hide.left` | You left the game. |
 | `rush.te_online.hide.not_in` | You are not in a game. |
+| `rush.te_online.hide.door_title` | Leave Lobby |
+| `rush.te_online.hide.door_ask` | Are you sure you want to leave the lobby? |
+| `rush.te_online.hide.door_yes` | Yes |
+| `rush.te_online.hide.door_no` | No |
 | `rush.te_online.hide.already` | You are in a minigame. /play leave quits it. |
 | `rush.te_online.hide.busy` | Not right now. Get off your horse and finish your duel or race first. |
 | `rush.te_online.hide.out` | You left the play area and got brought back. |
@@ -2574,8 +2596,13 @@ Dumped keys for TE 3.3.3
 | `rush.te_online.cmd.usage_afk` | /afk: shows you as AFK until you move again |
 | `rush.te_online.cmd.afk_on` | You are now shown as AFK. |
 | `rush.te_online.cmd.afk_off` | You are no longer AFK. |
-| `rush.te_online.cmd.usage_ping` | /ping: shows your ping to the server |
+| `rush.te_online.cmd.usage_ping` | /ping [name]: shows your ping to the server, or theirs |
 | `rush.te_online.cmd.ping` | Ping: %s ms |
+| `rush.te_online.cmd.ping_of` | Ping of %s: %s ms |
+| `rush.te_online.cmd.ping_of_none` | %s has no ping yet. |
+| `rush.te_online.cmd.usage_playtime` | /playtime [name]: shows how long you or they have played TE Online |
+| `rush.te_online.cmd.playtime` | Your playtime: %s |
+| `rush.te_online.cmd.playtime_of` | Playtime of %s: %s |
 | `rush.te_online.cmd.usage_tps` | /tps: shows how the server is doing |
 | `rush.te_online.cmd.tps` | Server: %s TPS of 20, lag %s ms (worst %s ms), CPU %s, RAM %s MB |
 | `rush.te_online.cmd.tps_net` | Players: %s, messages %s/s in and %s/s out, traffic %s KB/s in and %s KB/s out |
@@ -2860,7 +2887,7 @@ Dumped keys for TE 3.3.3
 | `guide.reinforced_shield.title` | Ordon Hero's Shield |
 | `guide.reinforced_shield.text` | Jaggle puts metal on your Ordon Shield. It **never burns**, and with the hidden skill **Shield Attack** most enemies **fall over**. In return you take **25% more damage**, and heavy hits break your guard.\n\nUses **Show Ordonian Hero** and **Ordonian Hero unlock** (**Quest** to forge it with Jaggle, or **Always** to have it from the start).\n\n**1. Goron Mines:** once you have cleared them, Jaggle sends you the letter "Bring Me Your Shield!". You can also just go and talk to him.\n\n**2. Jaggle:** talk to him outside in Ordon during the day and give him your **Ordon Shield**. If you don't have it anymore (for example because it burned), he makes a new one for **100 Rupees**.\n\n**3. Wait one in-game day:** that's 24 in-game hours, about 16 to 17 real minutes. The clock only runs outside, like in Hyrule Field, Faron Woods, Lake Hylia or Castle Town. It stands still in Ordon, Kakariko, indoors, in dungeons and during cutscenes.\n\n**4. Pick it up:** Jaggle sends you "Your Shield's Ready!", but you don't need the letter. Talk to him and you get the shield, already equipped.\n\n**Shield Attack:** Bokoblins, Bulblins, Lizalfos, Dynalfos and many others fall over. Bosses and enemies that can't fall (like Darknuts or Stalfos) get the normal shield attack, so the Helm Splitter still works on them. |
 | `guide.te_online.title` | TE Online |
-| `guide.te_online.text` | Play the normal game online with other players. **TE Online** pauses automatically while you are in Boss Rush or Dungeon Rush.\n\n**Turning it on:** open the **TE Online** tab in the mod settings, turn on **TE Online** and pick a **Player name**. Once active, TE Online also gets its own menu bar tab with **TE Online**, **Party**, **Friends**, **Customization** and **Privacy**.\n\n**World and items:** see other players, their outfits and custom gear (**Gear sync**), head icons on the map and minimap, name tags, **Epona co-riding** and **wolf petting**. Online items appear in Quick Access and the Online item wheel page: **Sit**, **Canoe**, **Two-Seat Canoe** and **Firework Bazooka**.\n\n**Chat and voice:** press Enter to chat (supports images, timestamps, translation and ping volume). **Voice chat** can be set to **All**, **Current area**, **Nearby** (with 3D audio), **Party**, **Listen only** or **Off**.\n\n**Useful commands:**\n- **/msg name text** or **/w name text**, **/r text**: private messages\n- **/tp name**, **/tpaccept**, **/tpdeny**, **/tptoggle**: teleport requests\n- **/party**, **/friend**, **/y**: manage party or friends, accept the last invite or challenge\n- **/ignore name**, **/afk**, **/list**, **/ping**, **/spectate**, **/report**\n\n**Party and World Sync:** create a party with **/party** or in the **Party** tab. With **World Sync**, everyone joins the leader's world with shared progress, switches, items, enemies and Randomizer seed (your own save is backed up and restored when you leave). **Private Party** hides you from outsiders; **Party HUD** shows members' hearts, form and area.\n\n**PvP and Ragdoll:** turn on **PvP** in settings for open-world fights (red name tag), or challenge someone nearby with **/pvp name** (cheats off by default). **Ragdoll** enables physics ragdolling on knockdowns, falls, explosions and death, with presets and a **Ragdoll Keybind** to trigger it anytime. |
+| `guide.te_online.text` | Play the normal game online with other players. **TE Online** pauses automatically while you are in Boss Rush or Dungeon Rush.\n\n**Turning it on:** open the **TE Online** tab in the mod settings, turn on **TE Online** and pick a **Player name**. Once active, TE Online also gets its own menu bar tab with **TE Online**, **Party**, **Friends**, **Customization** and **Privacy**.\n\n**World and items:** see other players, their outfits and custom gear (**Gear sync**), head icons on the map and minimap, name tags, **Epona co-riding** and **wolf petting**. Online items appear in Quick Access and the Online item wheel page: **Sit**, **Canoe**, **Two-Seat Canoe** and **Firework Bazooka**.\n\n**Chat and voice:** press Enter to chat (supports images, timestamps, translation and ping volume). **Voice chat** can be set to **All**, **Current area**, **Nearby** (with 3D audio), **Party**, **Listen only** or **Off**.\n\n**Useful commands:**\n- **/msg name text** or **/w name text**, **/r text**: private messages\n- **/tp name**, **/tpaccept**, **/tpdeny**, **/tptoggle**: teleport requests\n- **/party**, **/friend**, **/y**: manage party or friends, accept the last invite or challenge\n- **/ignore name**, **/afk**, **/list**, **/ping**, **/playtime**, **/spectate**, **/report**\n\n**Party and World Sync:** create a party with **/party** or in the **Party** tab. With **World Sync**, everyone joins the leader's world with shared progress, switches, items, enemies and Randomizer seed (your own save is backed up and restored when you leave). **Private Party** hides you from outsiders; **Party HUD** shows members' hearts, form and area.\n\n**PvP and Ragdoll:** turn on **PvP** in settings for open-world fights (red name tag), or challenge someone nearby with **/pvp name** (cheats off by default). **Ragdoll** enables physics ragdolling on knockdowns, falls, explosions and death, with presets and a **Ragdoll Keybind** to trigger it anytime. |
 | `guide.minigames.title` | TE Online Minigames |
 | `guide.minigames.text` | Play multiplayer minigames with other **TE Online** players right inside the normal game.\n\n**Starting with /play:** type **/play** in chat to pick a mode, map and round count. Everyone in TE Online can join with **/play join** (**/play leave** quits, **/spectate** watches a running game or race with a free 3D camera):\n- **Hide and Seek:** hiders hide before seekers open their eyes; seekers catch hiders by touching them.\n- **Prop Hunt:** hiders disguise as world objects ({btn:X} changes prop, {btn:Y} places decoys, {btn:B} whistles for extra points); seekers have limited sword swings that refill on a catch.\n- **Murder Mystery:** the **Murderer** eliminates players with the Master Sword, the **Sheriff** stops them with the bow, and **Innocents** survive and collect 10 gold for a bow (or pick up the Sheriff's dropped bow). Eliminated players spectate.\n\n**Sumo:** type **/sumo name** near another player for a sumo match (add **on** or **off** for stamina; **/sumo** alone leaves).\n\n**Ice Leaf Race:** type **/race name** to race another player down Snowpeak (**/race** alone leaves). |
 | `guide.flurry_rush.title` | Flurry Rush |
