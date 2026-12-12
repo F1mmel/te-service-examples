@@ -3,11 +3,11 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2784)
+## All keys (2828)
 
-Dumped keys for TE 3.3.5
+Dumped keys for TE 3.3.6
 
-<details><summary><code>settings</code> (172)</summary>
+<details><summary><code>settings</code> (193)</summary>
 
 | Key | English |
 | --- | --- |
@@ -135,6 +135,27 @@ Dumped keys for TE 3.3.5
 | `tabs.replays` | Replays |
 | `tabs.split_presets` | Splits |
 | `tabs.splits` | Splits |
+| `tabs.experimental` | Experimental |
+| `experimental.description` | Changes the **game file** itself. Turning an option off restores the original. |
+| `experimental.buffers` | Frame Buffers |
+| `experimental.buffers.bigger` | Buffer Size |
+| `experimental.buffers.bigger.help` | Makes the game's **frame buffers** bigger. **Even Bigger** also gives the vertex buffer four times its size. |
+| `experimental.buffers.unsupported` | Not available for this Dusklight version. |
+| `experimental.buffers.running` | The game runs with: **%s**. |
+| `experimental.buffers.after_restart` | After a restart the game runs with: **%s**. |
+| `experimental.buffers.memory` | Drawback: needs about **%s MB** more video memory (%s x %s MB + %s MB). |
+| `experimental.buffers.sizes` | Sizes |
+| `experimental.buffers.column_original` | Original |
+| `experimental.buffers.column_bigger` | Bigger |
+| `experimental.buffers.column_even_bigger` | Even Bigger |
+| `experimental.buffers.usage` | Usage |
+| `experimental.buffers.hidden_players` | Players hidden because the buffers are full: %s |
+| `experimental.restart.title` | Restart Needed |
+| `experimental.restart.text` | The new sizes are only used after a restart. **Unsaved progress is lost.** |
+| `experimental.restart.now` | Restart Now |
+| `experimental.restart.later` | Later |
+| `experimental.failed.title` | Game File Not Changed |
+| `experimental.failed.text` | Check that the game folder is **writable** and the game is only open once. |
 | `bug_report.your_bug_report_has_been_sent_thank` | Your bug report has been sent. Thank you! |
 | `bug_report.report_id` | Report ID: %s |
 | `bug_report.if_the_problem_persists_mention_this_id` | If the problem persists, mention this ID in the Twilit Essentials Discord channel so your report can be found. |
@@ -257,7 +278,7 @@ Dumped keys for TE 3.3.5
 
 </details>
 
-<details><summary><code>qol</code> (54)</summary>
+<details><summary><code>qol</code> (56)</summary>
 
 | Key | English |
 | --- | --- |
@@ -305,6 +326,8 @@ Dumped keys for TE 3.3.5
 | `qol.epona.auto_gallop.help` | Epona gallops at full speed without spurs while you push the stick forward.<br/>**Always**: always full speed.<br/>**Hold sprint button**: only while you hold {btn:SPRINT}. |
 | `qol.sit_mod` | Sit |
 | `qol.sit_mod.help` | Adds Sit and Malo Mart Dance items to Quick Access and the Online item wheel page. Only while TE Online is on. |
+| `qol.unequip_items` | Unequip items |
+| `qol.unequip_items.help` | In the item wheel or Items tab, press the button an item is on to take it off. |
 | `qol.sit_item` | Sit |
 | `qol.sit_item.desc` | Take a seat and rest anywhere on solid ground. |
 | `qol.malo_mart_dance_item` | Malo Mart Dance |
@@ -1924,7 +1947,7 @@ Dumped keys for TE 3.3.5
 
 </details>
 
-<details><summary><code>rush</code> (939)</summary>
+<details><summary><code>rush</code> (960)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2422,6 +2445,7 @@ Dumped keys for TE 3.3.5
 | `rush.te_online.hide.mode.hide` | Hide and Seek |
 | `rush.te_online.hide.mode.prop` | Prop Hunt |
 | `rush.te_online.hide.mode.murder` | Murder Mystery |
+| `rush.te_online.hide.mode.freeze` | Freeze Tag |
 | `rush.te_online.hide.map.ordon` | Ordon Village |
 | `rush.te_online.hide.map.kakariko` | Kakariko Village |
 | `rush.te_online.hide.map.hidden` | Hidden Village |
@@ -2481,7 +2505,8 @@ Dumped keys for TE 3.3.5
 | `rush.te_online.hide.hud_eyes` | Eyes closed: %s |
 | `rush.te_online.hide.hud_hide` | Hide! |
 | `rush.te_online.hide.hud_seek` | %s hidden |
-| `rush.te_online.hide.key_prop` | Change prop |
+| `rush.te_online.hide.key_prev` | Previous prop |
+| `rush.te_online.hide.key_prop` | Next prop |
 | `rush.te_online.hide.key_copy` | Copy (%s) |
 | `rush.te_online.hide.key_whistle` | Whistle +1 |
 | `rush.te_online.hide.whistled` | You whistled: +1 point. |
@@ -2499,6 +2524,23 @@ Dumped keys for TE 3.3.5
 | `rush.te_online.hide.map_title` | Switch map |
 | `rush.te_online.hide.map_body` | In the lobby right away, else from the next round. |
 | `rush.te_online.hide.map_switch` | Switch |
+| `rush.te_online.ft.round_tag` | Round %s: you are a tagger! Eyes closed for %s seconds. |
+| `rush.te_online.ft.round_run` | Round %s: run! The taggers start in %s seconds. |
+| `rush.te_online.ft.go_tag` | Go! Touch the others to freeze them. |
+| `rush.te_online.ft.go_run` | The taggers are coming! Touch frozen players to free them. |
+| `rush.te_online.ft.frozen` | %s froze %s! |
+| `rush.te_online.ft.you_frozen` | %s froze you! You can be freed in %s seconds. |
+| `rush.te_online.ft.freed` | %s freed %s! |
+| `rush.te_online.ft.you_freed` | %s freed you! |
+| `rush.te_online.ft.result_all` | Everyone is frozen! |
+| `rush.te_online.ft.result_time` | Time's up! Everyone still free gets 2 points. |
+| `rush.te_online.ft.hud_tagger` | Tagger - round %s |
+| `rush.te_online.ft.hud_runner` | Runner - round %s |
+| `rush.te_online.ft.hud_frozen` | Frozen - round %s |
+| `rush.te_online.ft.hud_run` | Run! |
+| `rush.te_online.ft.hud_free` | %s free, %s frozen |
+| `rush.te_online.ft.hud_lock` | Can be freed in %s |
+| `rush.te_online.ft.hud_help` | Others can free you now |
 | `rush.te_online.mm.round_murderer` | Round %s: you are the Murderer! Your Master Sword unlocks in %s seconds. |
 | `rush.te_online.mm.round_sheriff` | Round %s: you are the Sheriff! Your bow unlocks in %s seconds. |
 | `rush.te_online.mm.round_innocent` | Round %s: you are Innocent! Survive and collect 10 gold for a bow. Round starts in %s seconds. |
@@ -2650,6 +2692,8 @@ Dumped keys for TE 3.3.5
 | `rush.te_online.priv_location.help` | Allow other players to see which area you are in on the online player list and /list. |
 | `rush.te_online.priv_custom_models` | Share custom models |
 | `rush.te_online.priv_custom_models.help` | Share your custom outfits and equipment models with other players. When off, others see vanilla models instead. |
+| `rush.te_online.full_models` | Higher Polygon Limit |
+| `rush.te_online.full_models.help` | TE Online: other players' models are no longer simplified, up to **100,000** triangles instead of 13,000. |
 | `rush.te_online.priv_friend_online` | Tell friends when I come online |
 | `rush.te_online.priv_friend_online.help` | Your friends get a chat message when you join TE Online. |
 | `rush.te_online.priv_tp` | Allow teleport requests |
