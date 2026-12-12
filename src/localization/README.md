@@ -3,7 +3,7 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2783)
+## All keys (2784)
 
 Dumped keys for TE 3.3.5
 
@@ -1924,7 +1924,7 @@ Dumped keys for TE 3.3.5
 
 </details>
 
-<details><summary><code>rush</code> (938)</summary>
+<details><summary><code>rush</code> (939)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2456,6 +2456,7 @@ Dumped keys for TE 3.3.5
 | `rush.te_online.hide.you_caught` | %s caught you! Now you seek too. |
 | `rush.te_online.hide.result_all` | Everyone was found! |
 | `rush.te_online.hide.result_time` | Time's up! Everyone still hidden gets 2 points. |
+| `rush.te_online.hide.result_empty` | No swings left for the seekers! Everyone still hidden gets 2 points. |
 | `rush.te_online.hide.result_left` | Round over, a player left. |
 | `rush.te_online.hide.scores` | Points: %s |
 | `rush.te_online.hide.winner` | %s wins with %s points! |
