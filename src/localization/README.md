@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2828)
+## All keys (2846)
 
-Dumped keys for TE 3.3.6
+Dumped keys for TE 3.3.7
 
 <details><summary><code>settings</code> (193)</summary>
 
@@ -207,7 +207,7 @@ Dumped keys for TE 3.3.6
 
 </details>
 
-<details><summary><code>general</code> (64)</summary>
+<details><summary><code>general</code> (66)</summary>
 
 | Key | English |
 | --- | --- |
@@ -265,6 +265,8 @@ Dumped keys for TE 3.3.6
 | `general.camera.third_person_aim.prompt` | Switch view |
 | `general.camera.third_person_aim_prompt` | Show view switch prompt |
 | `general.camera.third_person_aim_prompt.help` | Shows the Switch view hint while aiming. |
+| `general.camera.move_while_aiming` | Move while aiming |
+| `general.camera.move_while_aiming.help` | Walk with the left stick and aim with the right stick (works in first- and third-person). |
 | `general.camera.photo_mode` | Photo mode |
 | `general.camera.photo_mode.help` | Opens and closes with {btn:PHOTO}. Change the buttons under Controls. |
 | `general.camera.horse_no_auto_recenter` | Riding camera: no auto-recenter |
@@ -1024,7 +1026,7 @@ Dumped keys for TE 3.3.6
 
 </details>
 
-<details><summary><code>graphics</code> (182)</summary>
+<details><summary><code>graphics</code> (183)</summary>
 
 | Key | English |
 | --- | --- |
@@ -1080,6 +1082,7 @@ Dumped keys for TE 3.3.6
 | `graphics.grass.burn` | Fire Burns Grass |
 | `graphics.grass.ivy` | 3D Ivy |
 | `graphics.grass.detailed_lighting` | Detailed Blade Lighting |
+| `graphics.grass.camera_fade` | Fade Near Camera |
 | `graphics.snow_cover` | Snow Cover |
 | `graphics.snow_cover.snow_falls_on` | Snow Falls On |
 | `graphics.snow_cover.where` | Where |
@@ -1947,7 +1950,7 @@ Dumped keys for TE 3.3.6
 
 </details>
 
-<details><summary><code>rush</code> (960)</summary>
+<details><summary><code>rush</code> (975)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2277,6 +2280,8 @@ Dumped keys for TE 3.3.6
 | `rush.te_online.blocked_hint` | Select a player to unblock them. |
 | `rush.te_online.player_volume` | Volume |
 | `rush.te_online.player_volume.help` | How loud this player is in the voice chat. |
+| `rush.te_online.hide_model` | Hide model |
+| `rush.te_online.hide_model.help` | Show this player as the default vanilla Link instead of their custom model. |
 | `rush.te_online.block` | Block |
 | `rush.te_online.block.help` | You no longer see or hear each other and their messages are hidden. This blocks their IP address, so everyone playing from it is blocked too. |
 | `rush.te_online.unblock` | Unblock |
@@ -2439,6 +2444,8 @@ Dumped keys for TE 3.3.6
 | `rush.te_online.cmd.hide_busy` | Finish your duel or race first. |
 | `rush.te_online.cmd.hide_private` | Not possible in a Private Party. |
 | `rush.te_online.cmd.hide_full` | The game is full. |
+| `rush.te_online.cmd.hide_queued` | You will join the next round when this one ends. Type /play leave to cancel. |
+| `rush.te_online.cmd.hide_unqueued` | Left the queue for the next round. |
 | `rush.te_online.cmd.hide_few` | At least %s players are needed. |
 | `rush.te_online.cmd.hide_map_next` | Next round plays on %s. |
 | `rush.te_online.cmd.hide_map_bad` | This map doesn't work for this mode. |
@@ -2464,6 +2471,7 @@ Dumped keys for TE 3.3.6
 | `rush.te_online.hide.map.hyrule_castle` | Hyrule Castle |
 | `rush.te_online.hide.map.faron_south` | South Faron Woods |
 | `rush.te_online.hide.open` | %s opened %s in %s! Type /play join to play. |
+| `rush.te_online.hide.next_open` | Next round of %s starting soon! Type /play join to join. |
 | `rush.te_online.hide.remind` | %s's %s starts in %s seconds! Type /play join to play. |
 | `rush.te_online.hide.notify` | %s starts %s |
 | `rush.te_online.hide.join_hint` | Type /play join in the chat to play. |
@@ -2633,6 +2641,10 @@ Dumped keys for TE 3.3.6
 | `rush.te_online.voice_icon.name` | Next to name |
 | `rush.te_online.voice_icon.left` | Left |
 | `rush.te_online.cmd.usage_tptoggle` | /tptoggle: turns teleport requests to you off or back on |
+| `rush.te_online.cmd.usage_tpback` | /tpback: teleports you back to your previous location |
+| `rush.te_online.cmd.tpback_going` | Teleporting back to your previous location. |
+| `rush.te_online.cmd.tpback_none` | No previous teleport location saved. |
+| `rush.te_online.cmd.tpback_busy` | You can't teleport back right now. |
 | `rush.te_online.cmd.usage_msg` | /msg name message: private message |
 | `rush.te_online.cmd.usage_r` | /r message: answers the last private message |
 | `rush.te_online.cmd.usage_w` | /w name message: private message |
@@ -2651,7 +2663,13 @@ Dumped keys for TE 3.3.6
 | `rush.te_online.cmd.tps_net` | Players: %s, messages %s/s in and %s/s out, traffic %s KB/s in and %s KB/s out |
 | `rush.te_online.cmd.tps_top` | Most data: %s with %s KB/s in and %s KB/s out |
 | `rush.te_online.cmd.usage_list` | /list: everyone in TE Online and where they are |
-| `rush.te_online.cmd.usage_report` | /report name message: reports a player to the team |
+| `rush.te_online.cmd.usage_report` | /report [name]: opens the report window |
+| `rush.te_online.report.title` | Report Player |
+| `rush.te_online.report.body` | Describe what happened so the team can review it. |
+| `rush.te_online.report.player` | Player name |
+| `rush.te_online.report.reason` | Reason (required) |
+| `rush.te_online.report.send` | Send Report |
+| `rush.te_online.report.cancel` | Cancel |
 | `rush.te_online.cmd.usage_broadcast` | /broadcast message: announcement to everyone in TE Online |
 | `rush.te_online.cmd.usage_clearchat` | /clearchat: clears the All chat for everyone and the Area chat in your area |
 | `rush.te_online.cmd.usage_vanish` | /vanish: only admins see you, type it again to be visible |
