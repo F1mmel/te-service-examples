@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2846)
+## All keys (2864)
 
-Dumped keys for TE 3.3.8
+Dumped keys for TE 3.3.9
 
 <details><summary><code>settings</code> (193)</summary>
 
@@ -1950,7 +1950,7 @@ Dumped keys for TE 3.3.8
 
 </details>
 
-<details><summary><code>rush</code> (975)</summary>
+<details><summary><code>rush</code> (993)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2607,6 +2607,13 @@ Dumped keys for TE 3.3.8
 | `rush.te_online.name_tags` | Player name tags |
 | `rush.te_online.show_duels` | Show other duels |
 | `rush.te_online.show_duels.help` | Off: other players' /pvp barriers are hidden and have no collision, while you still see the fighters. Players in a duel never see outsiders. |
+| `rush.te_online.player_list_key` | Player list button |
+| `rush.te_online.player_list_key.help` | Key or button to open the online player list. |
+| `rush.te_online.player_list_key.tab` | Tab |
+| `rush.te_online.player_list_key.l3` | L3 |
+| `rush.te_online.player_list_key.r3` | R3 |
+| `rush.te_online.player_list_key.lb` | LB |
+| `rush.te_online.player_list_key.rb` | RB |
 | `rush.te_online.name_tags.help` | Show player names above other players in the world. |
 | `rush.te_online.chat` | Chat |
 | `rush.te_online.chat_timestamps` | Chat time stamps |
@@ -2929,6 +2936,17 @@ Dumped keys for TE 3.3.8
 | `rush.te_online.ragdoll.self_collision.help` | Prevents legs and arms from clipping into the torso or each other. |
 | `rush.te_online.ragdoll.reset` | Reset Defaults |
 | `rush.te_online.ragdoll.reset.help` | Resets all ragdoll physics settings to their default values. |
+| `rush.te_online.player_list` | Player list |
+| `rush.te_online.player_list_mode` | Activation |
+| `rush.te_online.player_list_mode.help` | Hold to view while pressed, or Toggle to open and close with a press. |
+| `rush.te_online.player_list_mode.hold` | Hold |
+| `rush.te_online.player_list_mode.toggle` | Toggle |
+| `rush.te_online.player_list_scale` | Player list size |
+| `rush.te_online.player_list_scale.help` | Scale of the player list overlay. 100% is the default. |
+| `rush.te_online.player_list_bg` | Player list background |
+| `rush.te_online.player_list_bg.help` | Opacity of the player list background. |
+| `rush.te_online.player_list_icons` | Player list icons |
+| `rush.te_online.player_list_icons.help` | Show each player's head icon in front of their name. |
 
 </details>
 
