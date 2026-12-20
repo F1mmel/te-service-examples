@@ -43,6 +43,7 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
     // pouch.icon = "textures/rupee_pouch.bti";
     // pouch.is_unlocked = nullptr; // always owned
     // pouch.icon_scale = 1.0f;
+    // pouch.te_online = 1; // only in TE Online
 
     // for the Advanced UI
     // pouch.model = "models/rupee_pouch.bmd";

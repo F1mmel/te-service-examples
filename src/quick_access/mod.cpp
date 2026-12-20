@@ -62,6 +62,8 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
     desc.get_count = charges;
     // desc.icon = "textures/heart_potion.bti";
     // desc.usable_in_air = 1;
+    // desc.te_online = 1; // only in TE Online
+    // desc.is_emote = 1; // also in the game modes
     // desc.user_data = nullptr;
     svc_te_quick_access->add_item(mod_ctx, &desc, &s_item);
 

@@ -4,7 +4,7 @@
 
 #define TWILIT_ESSENTIALS_QUICK_ACCESS_SERVICE_ID "com.dusklight.twilit_essentials.quick_access"
 #define TWILIT_ESSENTIALS_QUICK_ACCESS_SERVICE_MAJOR 1u
-#define TWILIT_ESSENTIALS_QUICK_ACCESS_SERVICE_MINOR 2u
+#define TWILIT_ESSENTIALS_QUICK_ACCESS_SERVICE_MINOR 3u
 
 #define TWILIT_ESSENTIALS_QUICK_ACCESS_ID_MAX 63u
 
@@ -53,11 +53,17 @@ struct TwilitEssentialsQuickAccessItemDesc {
 
     // 1 = gold frame, like the worn tunic (v1.2)
     uint32_t (*is_active)(void* user_data);
+
+    // 1 = only in TE Online (v1.3)
+    uint32_t te_online;
+
+    // with te_online, also works in the game modes (v1.3)
+    uint32_t is_emote;
 };
 
 #define TWILIT_ESSENTIALS_QUICK_ACCESS_ITEM_DESC_INIT                                          \
     {sizeof(TwilitEssentialsQuickAccessItemDesc), nullptr, nullptr, nullptr, 0xFFu, 0, nullptr, \
-        nullptr, nullptr, nullptr, 0xFFu, nullptr, 0xFFu, nullptr, 0xFFu, 0, nullptr}
+        nullptr, nullptr, nullptr, 0xFFu, nullptr, 0xFFu, nullptr, 0xFFu, 0, nullptr, 0u, 0u}
 
 // own page next to Items and Tunics (v1.2)
 struct TwilitEssentialsQuickAccessPageDesc {
