@@ -4,7 +4,7 @@
 
 #define TWILIT_ESSENTIALS_QUICK_ACCESS_SERVICE_ID "com.dusklight.twilit_essentials.quick_access"
 #define TWILIT_ESSENTIALS_QUICK_ACCESS_SERVICE_MAJOR 1u
-#define TWILIT_ESSENTIALS_QUICK_ACCESS_SERVICE_MINOR 2u
+#define TWILIT_ESSENTIALS_QUICK_ACCESS_SERVICE_MINOR 3u
 
 // Maximum length of an item or page id
 #define TWILIT_ESSENTIALS_QUICK_ACCESS_ID_MAX 63u
@@ -60,11 +60,17 @@ struct TwilitEssentialsQuickAccessItemDesc {
 
     // Optional, return 1 to give its slot the gold frame, like the tunic Link is wearing (v1.2)
     uint32_t (*is_active)(void* user_data);
+
+    // 1 = TE Online item, it only exists while TE Online is on (v1.3)
+    uint32_t te_online;
+
+    // 1 = emote, together with te_online it also works during the TE Online game modes (v1.3)
+    uint32_t is_emote;
 };
 
 #define TWILIT_ESSENTIALS_QUICK_ACCESS_ITEM_DESC_INIT                                          \
     {sizeof(TwilitEssentialsQuickAccessItemDesc), nullptr, nullptr, nullptr, 0xFFu, 0, nullptr, \
-        nullptr, nullptr, nullptr, 0xFFu, nullptr, 0xFFu, nullptr, 0xFFu, 0, nullptr}
+        nullptr, nullptr, nullptr, 0xFFu, nullptr, 0xFFu, nullptr, 0xFFu, 0, nullptr, 0u, 0u}
 
 // An own page next to Items and Tunics, L/R turns to it. Only shown while it has items (v1.2)
 struct TwilitEssentialsQuickAccessPageDesc {

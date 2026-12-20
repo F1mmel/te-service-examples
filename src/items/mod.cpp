@@ -44,6 +44,7 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
     // pouch.icon = "textures/rupee_pouch.bti";
     // pouch.is_unlocked = nullptr; // nullptr = always owned
     // pouch.icon_scale = 1.0f; // size in the item wheel, 1 = like the game items
+    // pouch.te_online = 1; // on the Online page instead of the Modded one, only there while TE Online is on
 
     // the Advanced UI shows the wallet in 3D, so you can provide a model for it here
     // pouch.model = "models/rupee_pouch.bmd";

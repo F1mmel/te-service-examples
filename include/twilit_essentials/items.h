@@ -4,7 +4,7 @@
 
 #define TWILIT_ESSENTIALS_ITEMS_SERVICE_ID "com.dusklight.twilit_essentials.items"
 #define TWILIT_ESSENTIALS_ITEMS_SERVICE_MAJOR 1u
-#define TWILIT_ESSENTIALS_ITEMS_SERVICE_MINOR 3u
+#define TWILIT_ESSENTIALS_ITEMS_SERVICE_MINOR 4u
 
 // Maximum length of an item id
 #define TWILIT_ESSENTIALS_ITEM_ID_MAX 63u
@@ -80,11 +80,14 @@ struct TwilitEssentialsItemDesc {
 
     // Text on R in the item wheel while this combined item can be made, nullptr = "Combine"
     const char* combine_text;
+
+    // 1 = TE Online item, it goes on the Online page instead of the Modded one and only exists while TE Online is on (since 1.4)
+    uint32_t te_online;
 };
 
 #define TWILIT_ESSENTIALS_ITEM_DESC_INIT                                                                  \
     {sizeof(TwilitEssentialsItemDesc), nullptr, nullptr, nullptr, nullptr, 0xFFu, nullptr, nullptr, nullptr, \
-        nullptr, 1.0f, nullptr, nullptr, nullptr, 1.0f, 0xFFu, nullptr, 0xFFu, nullptr, 0xFFu, nullptr}
+        nullptr, 1.0f, nullptr, nullptr, nullptr, 1.0f, 0xFFu, nullptr, 0xFFu, nullptr, 0xFFu, nullptr, 0u}
 
 struct TwilitEssentialsItemsService {
     ServiceHeader header;
