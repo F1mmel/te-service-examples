@@ -3,11 +3,11 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2864)
+## All keys (2969)
 
-Dumped keys for TE 3.3.9
+Dumped keys for TE 4.0.0
 
-<details><summary><code>settings</code> (193)</summary>
+<details><summary><code>settings</code> (196)</summary>
 
 | Key | English |
 | --- | --- |
@@ -130,8 +130,10 @@ Dumped keys for TE 3.3.9
 | `tabs.online` | Online |
 | `tabs.te_online` | TE Online |
 | `tabs.customization` | Customization |
+| `tabs.minigames` | Minigames |
 | `tabs.privacy` | Privacy |
 | `tabs.admin` | Admin |
+| `tabs.ban_appeal` | Ban appeal |
 | `tabs.replays` | Replays |
 | `tabs.split_presets` | Splits |
 | `tabs.splits` | Splits |
@@ -139,7 +141,7 @@ Dumped keys for TE 3.3.9
 | `experimental.description` | Changes the **game file** itself. Turning an option off restores the original. |
 | `experimental.buffers` | Frame Buffers |
 | `experimental.buffers.bigger` | Buffer Size |
-| `experimental.buffers.bigger.help` | Makes the game's **frame buffers** bigger. **Even Bigger** also gives the vertex buffer four times its size. |
+| `experimental.buffers.bigger.help` | Makes the game's **frame buffers** bigger. **Even Bigger** also gives the vertex buffer four times its size. **Maximum** makes it eight times as big and doubles the index buffer once more. |
 | `experimental.buffers.unsupported` | Not available for this Dusklight version. |
 | `experimental.buffers.running` | The game runs with: **%s**. |
 | `experimental.buffers.after_restart` | After a restart the game runs with: **%s**. |
@@ -148,6 +150,7 @@ Dumped keys for TE 3.3.9
 | `experimental.buffers.column_original` | Original |
 | `experimental.buffers.column_bigger` | Bigger |
 | `experimental.buffers.column_even_bigger` | Even Bigger |
+| `experimental.buffers.column_max` | Maximum |
 | `experimental.buffers.usage` | Usage |
 | `experimental.buffers.hidden_players` | Players hidden because the buffers are full: %s |
 | `experimental.restart.title` | Restart Needed |
@@ -207,7 +210,7 @@ Dumped keys for TE 3.3.9
 
 </details>
 
-<details><summary><code>general</code> (66)</summary>
+<details><summary><code>general</code> (68)</summary>
 
 | Key | English |
 | --- | --- |
@@ -266,7 +269,9 @@ Dumped keys for TE 3.3.9
 | `general.camera.third_person_aim_prompt` | Show view switch prompt |
 | `general.camera.third_person_aim_prompt.help` | Shows the Switch view hint while aiming. |
 | `general.camera.move_while_aiming` | Move while aiming |
-| `general.camera.move_while_aiming.help` | Walk with the left stick and aim with the right stick (works in first- and third-person). |
+| `general.camera.move_while_aiming.help` | Walk with the left stick and aim with the right stick (works in first- and third-person). The Hawkeye zooms with {btn:DPAD_UP_DOWN}. |
+| `general.camera.aim_from_camera` | Aim where the camera looks |
+| `general.camera.aim_from_camera.help` | Aiming starts in the camera's direction instead of where Link faces. |
 | `general.camera.photo_mode` | Photo mode |
 | `general.camera.photo_mode.help` | Opens and closes with {btn:PHOTO}. Change the buttons under Controls. |
 | `general.camera.horse_no_auto_recenter` | Riding camera: no auto-recenter |
@@ -280,7 +285,7 @@ Dumped keys for TE 3.3.9
 
 </details>
 
-<details><summary><code>qol</code> (56)</summary>
+<details><summary><code>qol</code> (62)</summary>
 
 | Key | English |
 | --- | --- |
@@ -334,12 +339,18 @@ Dumped keys for TE 3.3.9
 | `qol.sit_item.desc` | Take a seat and rest anywhere on solid ground. |
 | `qol.malo_mart_dance_item` | Malo Mart Dance |
 | `qol.malo_mart_dance_item.desc` | Dance like the Malo Mart clerk anywhere on solid ground. |
+| `qol.hug_item` | Hug |
+| `qol.hug_item.desc` | Stand in front of another TE Online player and press the button to hug them. Move to let go. |
 | `qol.canoe_item` | Canoe |
 | `qol.canoe_item.desc` | Spawns a canoe on the water in front of you. Swim to it or jump in to ride it. Only while TE Online is on. |
 | `qol.canoe_e3_item` | Two-Seat Canoe |
 | `qol.canoe_e3_item.desc` | Spawns a two-seat canoe on the water in front of you. Another TE Online player can ride along in the back seat. Only while TE Online is on. |
 | `qol.firework_item` | Firework Bazooka |
 | `qol.firework_item.desc` | Auru's cannon, loaded with fireworks that burst into colorful sparks and hurt no one. Aim like with the bow, no bow or arrows needed. Works on {btn:X}, {btn:Y} and {btn:Z}. The other TE Online players see them too. Only while TE Online is on. |
+| `qol.snowball_item` | Snowball |
+| `qol.snowball_item.desc` | Packs a snowball and throws it. Stuns enemies like a slingshot pebble and hurts no one. Flies straight ahead, hold the button to aim. Hits on other TE Online players land on their screen. Only in winter where it snows, and in Snowpeak. |
+| `qol.snowman_item` | Snowman |
+| `qol.snowman_item.desc` | Builds a snowman in front of you. Three sword hits knock your own one over. With TE Online everyone sees it and it stays. Only in winter where it snows, and in Snowpeak. |
 
 </details>
 
@@ -386,7 +397,7 @@ Dumped keys for TE 3.3.9
 
 </details>
 
-<details><summary><code>stamina</code> (96)</summary>
+<details><summary><code>stamina</code> (98)</summary>
 
 | Key | English |
 | --- | --- |
@@ -482,6 +493,8 @@ Dumped keys for TE 3.3.9
 | `stamina.sprint.wolf_sprint_speed.help` | How fast Wolf Link runs while sprinting, in percent of his normal running speed. |
 | `stamina.sprint.swim_sprint_hold_roll_button` | Swim sprint (hold roll button) |
 | `stamina.sprint.swim_sprint_hold_roll_button.help` | Hold {btn:SPRINT} while swimming to sprint. Not with the Zora Armor. |
+| `stamina.sprint.speed_lines` | Speed lines |
+| `stamina.sprint.speed_lines.help` | Show wind lines around you while sprinting. |
 | `stamina.sprint.swim_sprint_speed` | Swim sprint speed |
 | `stamina.sprint.swim_sprint_speed.help` | How fast Link swims while sprinting, in percent of his normal swimming speed. Also applies to Wolf Link. |
 | `stamina.sprint.drain_more_based_on_sprint` | Drain more based on sprint speed |
@@ -567,7 +580,7 @@ Dumped keys for TE 3.3.9
 
 </details>
 
-<details><summary><code>boss_rush</code> (311)</summary>
+<details><summary><code>boss_rush</code> (313)</summary>
 
 | Key | English |
 | --- | --- |
@@ -691,6 +704,8 @@ Dumped keys for TE 3.3.9
 | `boss_rush.voice.players_volume` | Players volume |
 | `boss_rush.voice.players_volume.help` | How loud you hear the other players. |
 | `boss_rush.voice.mic_level` | Microphone level |
+| `boss_rush.voice.threshold` | Voice threshold |
+| `boss_rush.voice.threshold.help` | You are only heard while your **Microphone level** is above this value. Raise it against background noise. |
 | `boss_rush.voice.player_volumes` | Volume per player |
 | `boss_rush.voice.player_volume.help` | How loud you hear this player. |
 | `boss_rush.voice.nobody_heard` | Nobody heard yet, players show up here once they talk. |
@@ -1026,11 +1041,11 @@ Dumped keys for TE 3.3.9
 
 </details>
 
-<details><summary><code>graphics</code> (183)</summary>
+<details><summary><code>graphics</code> (205)</summary>
 
 | Key | English |
 | --- | --- |
-| `graphics.description` | Color and lens effects, swaying foliage, 3D grass, snow on Link and the world, real-time shadows and realistic water. |
+| `graphics.description` | Color and lens effects, swaying foliage, 3D grass, snow on Link and the world, real-time shadows and realistic water and rain. |
 | `graphics.preset` | Preset |
 | `graphics.preset.help` | Sets all graphics options together, from **Performance** (lightest) to **Ultra** (most demanding). |
 | `graphics.preset.performance` | Performance |
@@ -1213,6 +1228,28 @@ Dumped keys for TE 3.3.9
 | `graphics.dynamic_shadows.deferred_fog_warning` | Off while "Deferred Fog" is enabled, together they flicker. |
 | `graphics.realistic_water.mirror_distortion` | Mirror Distortion |
 | `graphics.realistic_water.mirror_distortion_scale` | Mirror Distortion Scale |
+| `graphics.rim_light` | Rim Lighting |
+| `graphics.rim_light.intensity` | Intensity |
+| `graphics.rim_light.width` | Width |
+| `graphics.rain` | Realistic Rain |
+| `graphics.rain.preset.help` | How detailed the rain is. **Performance** leaves out reflections and distant rain. |
+| `graphics.rain.amount` | Rain Amount |
+| `graphics.rain.haze` | Rain Haze |
+| `graphics.rain.splashes` | Splashes |
+| `graphics.rain.wet_ground` | Wet Ground |
+| `graphics.rain.puddles` | Puddles |
+| `graphics.rain.camera_drops` | Water Drops on Camera |
+| `graphics.winter` | Winter |
+| `graphics.winter.season` | Active |
+| `graphics.winter.auto` | Auto (Dec - Feb) |
+| `graphics.winter.always` | Always |
+| `graphics.winter.off` | Off |
+| `graphics.winter.preset.help` | How detailed the snow is. **Performance** leaves grass, characters and objects without snow. |
+| `graphics.winter.snowfall` | Snowfall |
+| `graphics.winter.snow_cover` | Snow Cover |
+| `graphics.winter.footprints` | Footprints |
+| `graphics.winter.ice` | Frozen Water |
+| `graphics.winter.breath` | Cold Breath |
 
 </details>
 
@@ -1540,7 +1577,7 @@ Dumped keys for TE 3.3.9
 
 </details>
 
-<details><summary><code>collection</code> (107)</summary>
+<details><summary><code>collection</code> (119)</summary>
 
 | Key | English |
 | --- | --- |
@@ -1612,6 +1649,8 @@ Dumped keys for TE 3.3.9
 | `menus.collection_screen.item_wheel.help` | Gives the item wheel the Advanced UI look. |
 | `menus.collection_screen.save_preview` | Save Preview |
 | `menus.collection_screen.save_preview.help` | Saving takes a small screenshot that the file select shows next to each file. |
+| `menus.collection_screen.save_slots` | Multiple Saves per Slot |
+| `menus.collection_screen.save_slots.help` | Every save makes a new entry in the loaded slot, so nothing gets overwritten. Save and load them from the collection screen, change the slot on the title screen. With Dusklight's **Autosave** on, the newest 10 autosaves are kept too. |
 | `menus.collection_screen.speaker_names` | Speaker Names |
 | `menus.collection_screen.speaker_names.help` | Text boxes show who is speaking. |
 | `menus.collection_screen.dialog_style` | Dialogue Style |
@@ -1638,6 +1677,16 @@ Dumped keys for TE 3.3.9
 | `advanced_collection.load.which` | Load which quest log? |
 | `advanced_collection.load.question` | Load this quest log? |
 | `advanced_collection.load.warning` | Unsaved progress will be lost. |
+| `save_slots.title.save` | Save to Slot {slot} |
+| `save_slots.title.load` | Load from Slot {slot} |
+| `save_slots.load.help` | Loads another save of this slot. Unsaved progress is lost. |
+| `save_slots.new` | New Save |
+| `save_slots.full` | List Full |
+| `save_slots.full.help` | Overwrite or delete a save. |
+| `save_slots.auto` | Autosave |
+| `save_slots.empty` | No saves yet |
+| `save_slots.delete` | Delete |
+| `save_slots.delete.question` | Delete this save? |
 | `advanced_collection.options.targeting.help` | Hold: lock on only while holding the button. Switch: press once to lock on, again to release. |
 | `advanced_collection.options.rumble.help` | Turns controller vibration on or off. |
 | `advanced_collection.options.sound.help` | Sets how the game audio is output. |
@@ -1718,7 +1767,7 @@ Dumped keys for TE 3.3.9
 
 </details>
 
-<details><summary><code>names</code> (225)</summary>
+<details><summary><code>names</code> (227)</summary>
 
 | Key | English |
 | --- | --- |
@@ -1855,6 +1904,8 @@ Dumped keys for TE 3.3.9
 | `names.teleport_combo` | Teleport combo |
 | `names.easy_quick_spin` | Easy quick spin |
 | `names.no_sword_recoil` | No sword recoil |
+| `names.no_hit_stun` | No hit stun |
+| `names.infinite_epona_stamina` | Infinite Epona stamina |
 | `names.quick_transform` | Quick transform |
 | `names.cross` | Cross |
 | `names.circle` | Circle |
@@ -1950,7 +2001,7 @@ Dumped keys for TE 3.3.9
 
 </details>
 
-<details><summary><code>rush</code> (993)</summary>
+<details><summary><code>rush</code> (1045)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2059,6 +2110,7 @@ Dumped keys for TE 3.3.9
 | `rush.turned_off_for` | Turned off for %s: %s |
 | `rush.mod_not_allowed` | Mod not allowed |
 | `rush.stays_off_during` | %s stays off during %s. |
+| `rush.stays_off_until_restart` | %s stays off until you restart the game. |
 | `rush.normal_mode` | Normal mode |
 | `rush.practice_mode` | Practice mode |
 | `rush.not_in_the_boss_rush` | not in the Boss Rush |
@@ -2229,7 +2281,6 @@ Dumped keys for TE 3.3.9
 | `rush.go_to_the_boss_rush_chamber_first` | Go to the Boss Rush chamber first |
 | `rush.then_pick_the_replay_again` | Then pick the replay again. |
 | `rush.old_replay_could_not_be_opened` | Old replay could not be opened |
-| `rush.a_pause_left_right_1s_1s_hold` | A Pause   Left/Right -1s/+1s (hold L: frames)   X Speed   Y Camera   B Exit |
 | `rush.play` | Play |
 | `rush.pause` | Pause |
 | `rush.game_cam` | Game cam |
@@ -2240,8 +2291,6 @@ Dumped keys for TE 3.3.9
 | `rush.replay_could_not_start` | Replay could not start |
 | `rush.stand_in_the_chamber_and_try_again` | Stand in the chamber and try again. |
 | `rush.loading_replay` | Loading replay... |
-| `rush.paused` | PAUSED |
-| `rush.free_cam_2` | FREE CAM |
 | `rush.splits` | %s  -  Splits |
 | `rush.segment` | Segment |
 | `rush.split_time` | Time |
@@ -2317,10 +2366,22 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.pvp_badge` | PvP |
 | `rush.te_online.you_admin` | You are a TE Online admin now. |
 | `rush.te_online.you_not_admin` | You are no longer a TE Online admin. |
+| `rush.te_online.you_moderator` | You are a TE Online moderator now. |
+| `rush.te_online.you_not_moderator` | You are no longer a TE Online moderator. |
 | `rush.te_online.forever` | permanently |
 | `rush.te_online.until` | until %s |
 | `rush.te_online.banned_title` | Banned from TE Online |
 | `rush.te_online.banned_you` | You are banned from TE Online %s. Reason: %s |
+| `rush.te_online.appeal.title` | Ban appeal |
+| `rush.te_online.appeal.name` | Username |
+| `rush.te_online.appeal.message` | Your message (required) |
+| `rush.te_online.appeal.write` | Write appeal |
+| `rush.te_online.appeal.write.help` | The team gets your message together with the ban reason and your last public chat messages. |
+| `rush.te_online.appeal.send` | Send appeal |
+| `rush.te_online.appeal.sent` | Your appeal was sent to the team. |
+| `rush.te_online.appeal.wait` | Your appeal was sent. You can write another one from %s. |
+| `rush.te_online.appeal.failed` | The appeal could not be sent, try again later. |
+| `rush.te_online.appeal.hint` | You can appeal in the TE Online tab. |
 | `rush.te_online.muted_you` | You are muted %s. Reason: %s |
 | `rush.te_online.unmuted_you` | You can write and talk again. |
 | `rush.te_online.unbanned_you` | You are no longer banned from TE Online. |
@@ -2333,9 +2394,11 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.status_kicked` | You were kicked, TE Online connects again in a minute. |
 | `rush.te_online.status_owner` | You are the owner. |
 | `rush.te_online.status_admin` | You are an admin. |
+| `rush.te_online.status_moderator` | You are a moderator. |
 | `rush.te_online.cmd.offline` | Commands only work while you are connected to TE Online. |
 | `rush.te_online.cmd.unknown` | Unknown command. Type / to see all commands. |
 | `rush.te_online.cmd.no_perm` | Only admins can do that. |
+| `rush.te_online.cmd.mod_limit` | Moderators can ban and mute for 1 day at most, e.g. /ban name 12h reason. |
 | `rush.te_online.cmd.not_here` | That only works in TE Online. |
 | `rush.te_online.cmd.self` | You cannot do that to yourself. |
 | `rush.te_online.cmd.no_name` | Which player? Start typing the name after the command. |
@@ -2351,7 +2414,7 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.cmd.pvp_unlocked` | %s can use PvP again. |
 | `rush.te_online.cmd.tped` | teleported to %s. |
 | `rush.te_online.cmd.tp_brought` | %s was teleported to %s. |
-| `rush.te_online.cmd.tp_busy` | %s is in a duel right now. |
+| `rush.te_online.cmd.tp_busy` | %s is in a game or duel right now. |
 | `rush.te_online.cmd.log` | %s: %s |
 | `rush.te_online.pvp_locked_you` | An admin switched your PvP off %s. Reason: %s |
 | `rush.te_online.pvp_unlocked_you` | You can use PvP again. |
@@ -2360,7 +2423,8 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.cmd.muted` | %s is muted %s. Reason: %s |
 | `rush.te_online.cmd.unbanned` | %s is no longer banned. |
 | `rush.te_online.cmd.unmuted` | %s is no longer muted. |
-| `rush.te_online.cmd.kicked` | %s was kicked. |
+| `rush.te_online.cmd.kicked` | %s was kicked. Reason: %s |
+| `rush.te_online.cmd.no_reason` | A reason is missing: /kick name reason |
 | `rush.te_online.cmd.pvp_off` | PvP of %s is switched off. |
 | `rush.te_online.cmd.admin_on` | %s is an admin now. |
 | `rush.te_online.cmd.admin_off` | %s is no longer an admin. |
@@ -2401,6 +2465,7 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.rules_prompt.title` | TE Online rules |
 | `rush.te_online.rules_prompt.body` | • No piracy: dont share or ask for game files.<br/>• Use commands only when it fits: no spamming ! commands.<br/>• No NSFW skins, names or chat.<br/>• Be nice: no insults, harassment or hate.<br/>• Dont ruin the fun of others: no trolling in /play, races or duels.<br/>• Dont crash or lag others on purpose, report bugs instead.<br/>• Dont pretend to be staff or another player.<br/>• No advertising or scam links.<br/>• Keep personal info private, yours and that of others.<br/><br/>Report rule breakers with /report name message. Breaking the rules can get you muted, kicked or banned. |
 | `rush.te_online.rules_prompt.accept` | Accept |
+| `rush.te_online.rules_prompt.close` | Close |
 | `rush.te_online.rules_prompt.decline` | Decline |
 | `rush.te_online.intro.title_1` | Welcome to TE Online |
 | `rush.te_online.intro.body_1` | You play your own game, the other players show up in your world.<br/>• Press Enter to chat, /list shows who is online.<br/>• Voice chat, PvP and more are in the TE Online settings tab.<br/>• The TE Online tab in the menu bar has Party, Friends, Customization and Privacy. |
@@ -2438,6 +2503,7 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.cmd.tags_on` | Admin view on: you see every name tag in this game. |
 | `rush.te_online.cmd.tags_off` | Admin view off. |
 | `rush.te_online.cmd.tags_not_play` | /tags only works in /play. |
+| `rush.te_online.cmd.tags_spectate` | /tags is off while you spectate. |
 | `rush.te_online.cmd.hide_open` | %s already opened a game. Type /play join to play. |
 | `rush.te_online.cmd.hide_none` | No game is open right now. Start one with /play. |
 | `rush.te_online.cmd.hide_in` | You are already in a game. |
@@ -2513,12 +2579,17 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.hide.hud_eyes` | Eyes closed: %s |
 | `rush.te_online.hide.hud_hide` | Hide! |
 | `rush.te_online.hide.hud_seek` | %s hidden |
-| `rush.te_online.hide.key_prev` | Previous prop |
-| `rush.te_online.hide.key_prop` | Next prop |
+| `rush.te_online.hide.key_prev` | Previous |
+| `rush.te_online.hide.key_prop` | Next |
 | `rush.te_online.hide.key_copy` | Copy (%s) |
 | `rush.te_online.hide.key_whistle` | Whistle +1 |
+| `rush.te_online.hide.key_list` | All props |
+| `rush.te_online.hide.key_pick` | Select |
+| `rush.te_online.hide.key_close` | Close |
+| `rush.te_online.hide.key_free` | Break free |
+| `rush.te_online.hide.hud_held` | %s is carrying you |
 | `rush.te_online.hide.whistled` | You whistled: +1 point. |
-| `rush.te_online.hide.hunter_lives` | Your hearts are your %s sword swings. Each swing costs one, catching a prop refills them. |
+| `rush.te_online.hide.hunter_lives` | You have %s hearts. Each sword swing costs %s, catching a prop refills them. |
 | `rush.te_online.hide.hunter_empty` | No swings left. You can't hit anything until the next round. |
 | `rush.te_online.hide.map_new` | Next map: %s |
 | `rush.te_online.hide.no_dive` | No diving in minigames. |
@@ -2534,7 +2605,7 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.hide.map_switch` | Switch |
 | `rush.te_online.ft.round_tag` | Round %s: you are a tagger! Eyes closed for %s seconds. |
 | `rush.te_online.ft.round_run` | Round %s: run! The taggers start in %s seconds. |
-| `rush.te_online.ft.go_tag` | Go! Touch the others to freeze them. |
+| `rush.te_online.ft.go_tag` | Go! Touch the others to freeze them. {btn:SPRINT}: sprint. Every freeze gives stamina back. |
 | `rush.te_online.ft.go_run` | The taggers are coming! Touch frozen players to free them. |
 | `rush.te_online.ft.frozen` | %s froze %s! |
 | `rush.te_online.ft.you_frozen` | %s froze you! You can be freed in %s seconds. |
@@ -2549,6 +2620,8 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.ft.hud_free` | %s free, %s frozen |
 | `rush.te_online.ft.hud_lock` | Can be freed in %s |
 | `rush.te_online.ft.hud_help` | Others can free you now |
+| `rush.te_online.ft.key_sprint` | Sprint |
+| `rush.te_online.ft.hud_guard` | No recovery near frozen players |
 | `rush.te_online.mm.round_murderer` | Round %s: you are the Murderer! Your Master Sword unlocks in %s seconds. |
 | `rush.te_online.mm.round_sheriff` | Round %s: you are the Sheriff! Your bow unlocks in %s seconds. |
 | `rush.te_online.mm.round_innocent` | Round %s: you are Innocent! Survive and collect 10 gold for a bow. Round starts in %s seconds. |
@@ -2583,6 +2656,22 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.mm.hud_bow_dropped` | Sheriff's bow dropped! Follow the arrow |
 | `rush.te_online.mm.key_sword` | Master Sword |
 | `rush.te_online.mm.key_bow` | Bow |
+| `rush.te_online.minigames.general` | General |
+| `rush.te_online.minigames.hud_scale` | HUD size |
+| `rush.te_online.minigames.hud_scale.help` | Scale of the minigame HUD and control hints. 100% is the default. |
+| `rush.te_online.minigames.hud_bg` | HUD background |
+| `rush.te_online.minigames.hud_bg.help` | Opacity of the minigame HUD background and border. 0% hides the box. |
+| `rush.te_online.minigames.hide_hints` | Hide button hints |
+| `rush.te_online.minigames.hide_hints.help` | Hide the control hints below the minigame and spectator HUD. |
+| `rush.te_online.minigames.sounds` | Countdown & round sounds |
+| `rush.te_online.minigames.sounds.help` | Play sounds for countdowns, round start and end, and catches or kills. |
+| `rush.te_online.minigames.spec_speed` | Spectate camera speed |
+| `rush.te_online.minigames.spec_speed.help` | Movement and turn speed of the free spectator camera. |
+| `rush.te_online.minigames.spec_speed.slow` | Slow |
+| `rush.te_online.minigames.spec_speed.normal` | Normal |
+| `rush.te_online.minigames.spec_speed.fast` | Fast |
+| `rush.te_online.mm.bow_button` | Bow on a shoulder button |
+| `rush.te_online.mm.bow_button.help` | Draws and shoots the bow in Murder Mystery. The normal item button keeps working. While you have the bow, this shoulder button does nothing else. |
 | `rush.te_online.duel.you_out` | You left the duel area |
 | `rush.te_online.duel.foe_out` | Your opponent left the duel area |
 | `rush.te_online.duel.time_draw` | Time's up! |
@@ -2616,6 +2705,9 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.player_list_key.rb` | RB |
 | `rush.te_online.name_tags.help` | Show player names above other players in the world. |
 | `rush.te_online.chat` | Chat |
+| `rush.te_online.chat_key` | Chat button |
+| `rush.te_online.chat_key.help` | Key or button that opens the chat in TE Online. |
+| `rush.te_online.chat_key.enter` | Enter |
 | `rush.te_online.chat_timestamps` | Chat time stamps |
 | `rush.te_online.chat_timestamps.help` | Shows your computer's time in front of every new chat line. |
 | `rush.te_online.chat_tabs` | Chat tabs |
@@ -2656,6 +2748,9 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.cmd.usage_r` | /r message: answers the last private message |
 | `rush.te_online.cmd.usage_w` | /w name message: private message |
 | `rush.te_online.cmd.usage_afk` | /afk: shows you as AFK until you move again |
+| `rush.te_online.cmd.usage_all` | /all: your messages go to everyone, no matter which tab is open |
+| `rush.te_online.cmd.usage_area` | /area: your messages go to players in your area, no matter which tab is open |
+| `rush.te_online.cmd.usage_pc` | /pc: your messages go to your party, no matter which tab is open |
 | `rush.te_online.cmd.afk_on` | You are now shown as AFK. |
 | `rush.te_online.cmd.afk_off` | You are no longer AFK. |
 | `rush.te_online.cmd.usage_ping` | /ping [name]: shows your ping to the server, or theirs |
@@ -2670,6 +2765,7 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.cmd.tps_net` | Players: %s, messages %s/s in and %s/s out, traffic %s KB/s in and %s KB/s out |
 | `rush.te_online.cmd.tps_top` | Most data: %s with %s KB/s in and %s KB/s out |
 | `rush.te_online.cmd.usage_list` | /list: everyone in TE Online and where they are |
+| `rush.te_online.cmd.usage_rules` | /rules: shows the TE Online rules |
 | `rush.te_online.cmd.usage_report` | /report [name]: opens the report window |
 | `rush.te_online.report.title` | Report Player |
 | `rush.te_online.report.body` | Describe what happened so the team can review it. |
@@ -2678,7 +2774,7 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.report.send` | Send Report |
 | `rush.te_online.report.cancel` | Cancel |
 | `rush.te_online.cmd.usage_broadcast` | /broadcast message: announcement to everyone in TE Online |
-| `rush.te_online.cmd.usage_clearchat` | /clearchat: clears the All chat for everyone and the Area chat in your area |
+| `rush.te_online.cmd.usage_clearchat` | /clearchat: clears the All chat for every player and the Area chat in your area, admins keep it |
 | `rush.te_online.cmd.usage_vanish` | /vanish: only admins see you, type it again to be visible |
 | `rush.te_online.cmd.usage_server` | /server main\|dev\|address: switches the TE Online server, stays saved |
 | `rush.te_online.cmd.server_now` | Server: %s |
@@ -2696,19 +2792,22 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.cmd.report_no_text` | Write what happened after the name. |
 | `rush.te_online.cmd.pm_empty` | The message is empty. |
 | `rush.te_online.cmd.no_text` | Write the message after the command. |
-| `rush.te_online.cmd.chat_cleared` | Chat cleared for everyone. |
+| `rush.te_online.cmd.chat_cleared` | Chat cleared for all players. |
 | `rush.te_online.cmd.vanished` | %s is invisible now. |
 | `rush.te_online.cmd.unvanished` | %s is visible again. |
 | `rush.te_online.chat.pm` | PM |
 | `rush.te_online.chat.pm_to` | to |
 | `rush.te_online.chat.broadcast` | Broadcast |
 | `rush.te_online.chat_cleared` | The chat was cleared. |
+| `rush.te_online.chat_cleared_staff` | The chat was cleared for players. |
 | `rush.te_online.chat.image_failed` | The picture could not be sent. |
 | `rush.te_online.vanish_on` | Vanish on: only admins see you. |
 | `rush.te_online.vanish_off` | Vanish off: everyone sees you again. |
 | `rush.te_online.vanish_badge` | Vanish |
 | `rush.te_online.status_vanished` | Vanish is on. |
 | `rush.te_online.list.header` | In TE Online (%s): |
+| `rush.te_online.list.header_play` | In %s (%s): |
+| `rush.te_online.list.points` | %s pts |
 | `rush.te_online.privacy.visibility` | Visibility |
 | `rush.te_online.privacy.interactions` | Interactions |
 | `rush.te_online.priv_map` | Show me on the map |
@@ -2857,7 +2956,7 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.outdated_prompt.body_ver` | You need the latest version of Twilit Essentials (%s) to join TE Online. Please update Twilit Essentials first. |
 | `rush.te_online.outdated_prompt.ok` | OK |
 | `rush.te_online.pause_time` | Pause time |
-| `rush.te_online.pause_time.help` | Pauses your game when you open the item wheel. Stays off in duels, minigames and party sync. |
+| `rush.te_online.pause_time.help` | Pauses your game when you open a menu. Stays off in duels, minigames and party sync. |
 | `rush.te_online.friends.invites` | Pending Invites |
 | `rush.te_online.friends.invites_hint` | Click an invite to accept or decline it. |
 | `rush.te_online.friends.invite_row` | Invite from %s |
@@ -2947,10 +3046,14 @@ Dumped keys for TE 3.3.9
 | `rush.te_online.player_list_bg.help` | Opacity of the player list background. |
 | `rush.te_online.player_list_icons` | Player list icons |
 | `rush.te_online.player_list_icons.help` | Show each player's head icon in front of their name. |
+| `rush.te_online.pronouns` | Pronouns |
+| `rush.te_online.pronouns.help` | Optional pronouns shown below your name tag (e.g. she/her, he/him, they/them). Leave empty to hide. |
+| `rush.te_online.show_pronouns` | Show pronouns |
+| `rush.te_online.show_pronouns.help` | Show other players' pronouns in smaller text below their name tag. |
 
 </details>
 
-<details><summary><code>guide</code> (47)</summary>
+<details><summary><code>guide</code> (49)</summary>
 
 | Key | English |
 | --- | --- |
@@ -3001,5 +3104,7 @@ Dumped keys for TE 3.3.9
 | `guide.online.text` | Play **Boss Rush** and **Dungeon Rush** together with other players over the internet (for multiplayer in the normal game, see **TE Online**).\n\n**Turning it on:** in the **Online** tab of Boss Rush or Dungeon Rush, turn on the **Online leaderboard**, set a **Player name** and turn on **Allow online**. You then see other players in the Boss Rush chamber and in the Dungeon Rush hub.\n\n**Party:** walk up to another player in the Boss Rush chamber or Dungeon Rush hub and press {btn:X} to invite them or accept their invite. Once you are in a party, a **Party** tab appears in the Boss Rush / Dungeon Rush menu. In Boss Rush, others join a started fight by pressing {btn:A} in the chamber. In Dungeon Rush, **Party mode** decides if you play **Together** (items, keys and progress are shared) or **Against each other** (the others are only ghosts).\n\n**Duel (Boss Rush):** walk up to another player in the Boss Rush chamber and press {btn:Y} to challenge them to a PvP fight (press {btn:Y} near them to accept). Whoever challenges picks the arena in the **Boss Rush** tab under **PvP**.\n\n**Chat:** press Enter to open the chat, Tab switches between everyone and your party. With **Voice chat** you can talk using your microphone.\n\nTimes you set while you are in a party are not uploaded to the leaderboard. Only Dungeon Rush runs where you play against each other count. |
 | `guide.dungeon_rush.title` | Dungeon Rush |
 | `guide.dungeon_rush.text` | Play through the game's dungeons from a central hub, with a timer, splits and ghosts. Contains spoilers for the whole game.\n\n**Starting:** pick **Dungeon Rush** as the game mode in Dusklight's start menu. You land in a hub with a ring of doors, and Midna explains it the first time.\n\n**A run:** each door leads to a dungeon. Walk through one to start at that dungeon's entrance. A run is always the whole dungeon, the timer stops when the boss falls.\n\n**At a door:**<br/>set up your items in the item wheel, the door remembers them.<br/>{btn:Y} shows the splits: personal best, best segments and Sum of Best.<br/>{btn:X} changes your starting loadout, edits your splits and uploads them to the website.\n\n**Ghosts and Leaderboard:** race against a **Ghost** of your personal best, the leaderboard or another run (**Dungeon Rush** tab), and manage **Split Presets** in the **Splits** tab.\n\n**Modes** (call Midna): **Normal** allows everything. **Glitchless** gives you only the gear and hearts Link normally has when entering the dungeon. **Glitched** unlocks every item. The mode is shared with the Boss Rush.\n\n**Inside a dungeon:** call Midna to go back to the hub, or press the **Retry button** to start over from the entrance. |
+| `guide.winter.title` | Winter |
+| `guide.winter.text` | From **December to February** it snows wherever you are outside, and the snow settles on everything, even on grass, characters and players. There is none in the desert, on Death Mountain, in the Twilight or in dungeons, except in the courtyards of Hyrule Castle.\n\n**Footprints:** Link, Epona, the villagers and the enemies leave tracks in the snow. In TE Online you see the tracks of the others too.\n\n**Frozen Water:** ponds, lakes and rivers freeze over along the shore, further out they stay open. The ice is thin: it breaks where someone swims or a canoe passes, and freezes over again after a while.\n\n**Cold Breath:** little clouds of breath in the cold air.\n\n**Snowball:** in the item wheel on the **Online** page while TE Online is on, otherwise on the **Modded** page. Put it on {btn:X}, {btn:Y} or {btn:Z}. Press it to throw straight ahead right away. Hold it to aim, let go to throw, {btn:B} puts the ball away. You aim like with the bow, over the shoulder or in first person, as set under **Third-person camera**. It stuns enemies like a slingshot pebble and hurts no one. In TE Online you can hit the others, and the snow lands on their screen.\n\n**Snowman:** on the same page, builds one in front of you. Three sword hits knock your own one over. In TE Online everyone sees it and it stays, up to 3 per player in each area.\n\n**Options** (tab **Graphics**, Winter): **Active** (**Auto** from December to February, **Always** or **Off**), **Preset** (how detailed the snow is), **Snowfall**, **Snow Cover**, **Footprints**, **Frozen Water** and **Cold Breath**. |
 
 </details>
