@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2969)
+## All keys (2977)
 
-Dumped keys for TE 4.0.0
+Dumped keys for TE 4.0.1
 
 <details><summary><code>settings</code> (196)</summary>
 
@@ -334,7 +334,7 @@ Dumped keys for TE 4.0.0
 | `qol.sit_mod` | Sit |
 | `qol.sit_mod.help` | Adds Sit and Malo Mart Dance items to Quick Access and the Online item wheel page. Only while TE Online is on. |
 | `qol.unequip_items` | Unequip items |
-| `qol.unequip_items.help` | In the item wheel or Items tab, press the button an item is on to take it off. |
+| `qol.unequip_items.help` | In the item wheel or Items tab, press the button an item is on to take it off. In the OoT item list, press {btn:A}. |
 | `qol.sit_item` | Sit |
 | `qol.sit_item.desc` | Take a seat and rest anywhere on solid ground. |
 | `qol.malo_mart_dance_item` | Malo Mart Dance |
@@ -350,7 +350,7 @@ Dumped keys for TE 4.0.0
 | `qol.snowball_item` | Snowball |
 | `qol.snowball_item.desc` | Packs a snowball and throws it. Stuns enemies like a slingshot pebble and hurts no one. Flies straight ahead, hold the button to aim. Hits on other TE Online players land on their screen. Only in winter where it snows, and in Snowpeak. |
 | `qol.snowman_item` | Snowman |
-| `qol.snowman_item.desc` | Builds a snowman in front of you. Three sword hits knock your own one over. With TE Online everyone sees it and it stays. Only in winter where it snows, and in Snowpeak. |
+| `qol.snowman_item.desc` | Builds a snowman in front of you. Three sword hits knock your own one over, after 10 minutes it falls apart by itself. With TE Online everyone sees it. Only in winter where it snows, and in Snowpeak. |
 
 </details>
 
@@ -953,7 +953,7 @@ Dumped keys for TE 4.0.0
 
 </details>
 
-<details><summary><code>customization</code> (81)</summary>
+<details><summary><code>customization</code> (83)</summary>
 
 | Key | English |
 | --- | --- |
@@ -1004,6 +1004,8 @@ Dumped keys for TE 4.0.0
 | `customization.button_hud.below_icon` | Below Icon |
 | `customization.button_hud.shoulder_buttons` | Shoulder Buttons |
 | `customization.button_hud.shoulder_buttons.help` | Where the HD layout shows the {btn:Z} and Midna ({btn:MIDNA}) symbols.<br/>**Badge**: small symbol in the icon's corner.<br/>**Below Icon**: under the icon. |
+| `customization.button_hud.hide_prompts` | Hide Button Prompts |
+| `customization.button_hud.hide_prompts.help` | Hides the button prompts at the bottom of the screen, like {btn:A} to talk or pick up. |
 | `customization.button_hud.large_glyphs` | Large Button Symbols |
 | `customization.button_hud.large_glyphs.help` | Shows the {btn:A} {btn:B} {btn:X} {btn:Y} symbols large instead of a small badge, with items beside the button. |
 | `customization.button_hud.button_color` | Button Color |
@@ -1041,7 +1043,7 @@ Dumped keys for TE 4.0.0
 
 </details>
 
-<details><summary><code>graphics</code> (205)</summary>
+<details><summary><code>graphics</code> (209)</summary>
 
 | Key | English |
 | --- | --- |
@@ -1250,6 +1252,10 @@ Dumped keys for TE 4.0.0
 | `graphics.winter.footprints` | Footprints |
 | `graphics.winter.ice` | Frozen Water |
 | `graphics.winter.breath` | Cold Breath |
+| `graphics.desert` | Desert |
+| `graphics.desert.preset.help` | How detailed the sand is. |
+| `graphics.desert.wind` | Blowing Sand |
+| `graphics.desert.footprints` | Footprints |
 
 </details>
 
@@ -2001,7 +2007,7 @@ Dumped keys for TE 4.0.0
 
 </details>
 
-<details><summary><code>rush</code> (1045)</summary>
+<details><summary><code>rush</code> (1047)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2463,7 +2469,7 @@ Dumped keys for TE 4.0.0
 | `rush.te_online.name_prompt.body` | TE Online shows your name to every player. Pick your own name (3 to 16 characters) to play online. Names like Link, Zelda, Ganon or Wolf 123 are not allowed. You can change it later in the TE Online settings. |
 | `rush.te_online.name_prompt.ok` | Play online |
 | `rush.te_online.rules_prompt.title` | TE Online rules |
-| `rush.te_online.rules_prompt.body` | • No piracy: dont share or ask for game files.<br/>• Use commands only when it fits: no spamming ! commands.<br/>• No NSFW skins, names or chat.<br/>• Be nice: no insults, harassment or hate.<br/>• Dont ruin the fun of others: no trolling in /play, races or duels.<br/>• Dont crash or lag others on purpose, report bugs instead.<br/>• Dont pretend to be staff or another player.<br/>• No advertising or scam links.<br/>• Keep personal info private, yours and that of others.<br/><br/>Report rule breakers with /report name message. Breaking the rules can get you muted, kicked or banned. |
+| `rush.te_online.rules_prompt.body` | • No piracy: dont share or ask for game files.<br/>• Use commands only when it fits: no spamming ! commands.<br/>• No NSFW skins, names or chat.<br/>• Be nice: no insults, harassment or hate.<br/>• Pronouns are meant for just that: pronouns. Disrespect will not be tolerated, so please only use them as intended.<br/>• Dont ruin the fun of others: no trolling in /play, races or duels.<br/>• Dont crash or lag others on purpose, report bugs instead.<br/>• Dont pretend to be staff or another player.<br/>• No advertising or scam links.<br/>• Keep personal info private, yours and that of others.<br/><br/>Report rule breakers with /report name message. Breaking the rules can get you muted, kicked or banned. |
 | `rush.te_online.rules_prompt.accept` | Accept |
 | `rush.te_online.rules_prompt.close` | Close |
 | `rush.te_online.rules_prompt.decline` | Decline |
@@ -3050,6 +3056,8 @@ Dumped keys for TE 4.0.0
 | `rush.te_online.pronouns.help` | Optional pronouns shown below your name tag (e.g. she/her, he/him, they/them). Leave empty to hide. |
 | `rush.te_online.show_pronouns` | Show pronouns |
 | `rush.te_online.show_pronouns.help` | Show other players' pronouns in smaller text below their name tag. |
+| `rush.te_online.player_list_pronouns` | Pronouns in player list |
+| `rush.te_online.player_list_pronouns.help` | Show players' pronouns behind their name in the player list. |
 
 </details>
 
@@ -3093,7 +3101,7 @@ Dumped keys for TE 4.0.0
 | `guide.map_markers.title` | Map Markers |
 | `guide.map_markers.text` | Place your own markers on the map. **Menus** tab, **Map Markers**.\n\n**On the map:** press {btn:Y} to place a marker or to remove the one under the cursor. Press {btn:X} to choose its symbol and color.\n\n**Beacon:** markers with the Beacon symbol show up as **light beams** in the world and on a **compass** at the top of the screen, so you always know where to go.\n\n**More options:**<br/>**Show on minimap** and **Show markers from other areas**: see markers on the minimap, including neighbouring regions.<br/>**Hide icons in light beams** and **Marker size**: customize how markers look.<br/>**Remove when reached**: a marker disappears once Link gets there.<br/>**Remove all markers**: clears every marker of this save.\n\nMarkers are stored with your save file. |
 | `guide.graphics.title` | Graphics |
-| `guide.graphics.text` | Visual upgrades in the **Graphics** tab. Pick a **Preset** from **Performance** to **Ultra**, or share setups with **Export / Import Graphics Settings**.\n\n**Dynamic Shadows:** real-time shadows for the world and characters, plus optional **Light Source Shadows**.\n\n**Realistic Water:** reflections (sky, screen space or mirror), refraction, waves, shore foam, caustics, waterfalls, underwater light rays, **Water Line** and **Water Drops on Camera**.\n\n**Volumetric Clouds &amp; Lighting:** 3D clouds, weather effects, cloud shadows, light shafts, moonlight and lens flare.\n\n**3D Grass and Wind:** swaying foliage and cloth, plus 3D grass and 3D ivy that bend around characters and can be cut with the sword or burned with fire.\n\n**Color &amp; Lens:** tune saturation, contrast, temperature, vignette, film grain, chromatic aberration and sharpening. |
+| `guide.graphics.text` | Visual upgrades in the **Graphics** tab. Pick a **Preset** from **Performance** to **Ultra**, or share setups with **Export / Import Graphics Settings**.\n\n**Dynamic Shadows:** real-time shadows for the world and characters, plus optional **Light Source Shadows**.\n\n**Realistic Water:** reflections (sky, screen space or mirror), refraction, waves, shore foam, caustics, waterfalls, underwater light rays, **Water Line** and **Water Drops on Camera**.\n\n**Volumetric Clouds &amp; Lighting:** 3D clouds, weather effects, cloud shadows, light shafts, moonlight and lens flare.\n\n**3D Grass and Wind:** swaying foliage and cloth, plus 3D grass and 3D ivy that bend around characters and can be cut with the sword or burned with fire.\n\n**Desert:** detailed sand with wind ripples, drifts, weathered walls, blowing sand and footprints.\n\n**Color &amp; Lens:** tune saturation, contrast, temperature, vignette, film grain, chromatic aberration and sharpening. |
 | `guide.photo_mode.title` | Photo Mode |
 | `guide.photo_mode.text` | Freeze the game and take pictures. **Camera** tab, **Photo mode**.\n\nPress {btn:PHOTO} to open and close it. The world stops and you can fly the camera around freely.\n\nIn its menu you can change the **time of day**, **weather** and **graphics preset**, add **depth of field**, **filters** like Black &amp; White or Golden Hour, **particles** like leaves, petals and fireflies, and **frames**. You can also hide Link for scenery shots.\n\n**Track** records smooth camera flights along waypoints. **Presets** saves your favorite setups.\n\nThe hints at the bottom show which button takes the photo, hides the menu or closes photo mode. The photo mode button can be changed in the **Controls** tab. |
 | `guide.boss_rush.title` | Boss Rush |
@@ -3105,6 +3113,6 @@ Dumped keys for TE 4.0.0
 | `guide.dungeon_rush.title` | Dungeon Rush |
 | `guide.dungeon_rush.text` | Play through the game's dungeons from a central hub, with a timer, splits and ghosts. Contains spoilers for the whole game.\n\n**Starting:** pick **Dungeon Rush** as the game mode in Dusklight's start menu. You land in a hub with a ring of doors, and Midna explains it the first time.\n\n**A run:** each door leads to a dungeon. Walk through one to start at that dungeon's entrance. A run is always the whole dungeon, the timer stops when the boss falls.\n\n**At a door:**<br/>set up your items in the item wheel, the door remembers them.<br/>{btn:Y} shows the splits: personal best, best segments and Sum of Best.<br/>{btn:X} changes your starting loadout, edits your splits and uploads them to the website.\n\n**Ghosts and Leaderboard:** race against a **Ghost** of your personal best, the leaderboard or another run (**Dungeon Rush** tab), and manage **Split Presets** in the **Splits** tab.\n\n**Modes** (call Midna): **Normal** allows everything. **Glitchless** gives you only the gear and hearts Link normally has when entering the dungeon. **Glitched** unlocks every item. The mode is shared with the Boss Rush.\n\n**Inside a dungeon:** call Midna to go back to the hub, or press the **Retry button** to start over from the entrance. |
 | `guide.winter.title` | Winter |
-| `guide.winter.text` | From **December to February** it snows wherever you are outside, and the snow settles on everything, even on grass, characters and players. There is none in the desert, on Death Mountain, in the Twilight or in dungeons, except in the courtyards of Hyrule Castle.\n\n**Footprints:** Link, Epona, the villagers and the enemies leave tracks in the snow. In TE Online you see the tracks of the others too.\n\n**Frozen Water:** ponds, lakes and rivers freeze over along the shore, further out they stay open. The ice is thin: it breaks where someone swims or a canoe passes, and freezes over again after a while.\n\n**Cold Breath:** little clouds of breath in the cold air.\n\n**Snowball:** in the item wheel on the **Online** page while TE Online is on, otherwise on the **Modded** page. Put it on {btn:X}, {btn:Y} or {btn:Z}. Press it to throw straight ahead right away. Hold it to aim, let go to throw, {btn:B} puts the ball away. You aim like with the bow, over the shoulder or in first person, as set under **Third-person camera**. It stuns enemies like a slingshot pebble and hurts no one. In TE Online you can hit the others, and the snow lands on their screen.\n\n**Snowman:** on the same page, builds one in front of you. Three sword hits knock your own one over. In TE Online everyone sees it and it stays, up to 3 per player in each area.\n\n**Options** (tab **Graphics**, Winter): **Active** (**Auto** from December to February, **Always** or **Off**), **Preset** (how detailed the snow is), **Snowfall**, **Snow Cover**, **Footprints**, **Frozen Water** and **Cold Breath**. |
+| `guide.winter.text` | From **December to February** it snows wherever you are outside, and the snow settles on everything, even on grass, characters and players. There is none in the desert, on Death Mountain, in the Twilight or in dungeons, except in the courtyards of Hyrule Castle and of the mansion in Snowpeak.\n\n**Footprints:** Link, Epona, the villagers and the enemies leave tracks in the snow, and so do the spinner, bombs, arrows and other items. In TE Online you see the tracks of the others too.\n\n**Frozen Water:** ponds, lakes and rivers freeze over along the shore, further out they stay open. The ice is thin: it breaks where someone swims or a canoe passes, and freezes over again after a while.\n\n**Cold Breath:** little clouds of breath in the cold air.\n\n**Snowball:** in the item wheel on the **Online** page while TE Online is on, otherwise on the **Modded** page. Put it on {btn:X}, {btn:Y} or {btn:Z}. Press it to throw straight ahead right away. Hold it to aim, let go to throw, {btn:B} puts the ball away. You aim like with the bow, over the shoulder or in first person, as set under **Third-person camera**. It stuns enemies like a slingshot pebble and hurts no one. In TE Online you can hit the others, and the snow lands on their screen.\n\n**Snowman:** on the same page, builds one in front of you. Three sword hits knock your own one over, after 10 minutes it falls apart by itself. In TE Online everyone sees it, up to 3 per player in each area.\n\n**Options** (tab **Graphics**, Winter): **Active** (**Auto** from December to February, **Always** or **Off**), **Preset** (how detailed the snow is), **Snowfall**, **Snow Cover**, **Footprints**, **Frozen Water** and **Cold Breath**. |
 
 </details>
