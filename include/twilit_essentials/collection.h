@@ -4,7 +4,7 @@
 
 #define TWILIT_ESSENTIALS_COLLECTION_SERVICE_ID "com.dusklight.twilit_essentials.collection"
 #define TWILIT_ESSENTIALS_COLLECTION_SERVICE_MAJOR 1u
-#define TWILIT_ESSENTIALS_COLLECTION_SERVICE_MINOR 2u
+#define TWILIT_ESSENTIALS_COLLECTION_SERVICE_MINOR 3u
 
 // Supported collection slot types
 enum TwilitEssentialsCollectionKind : uint32_t {
@@ -35,7 +35,8 @@ struct TwilitEssentialsCollectionSlotDesc {
     const char* icon;
     uint32_t icon_arc_file_id;
 
-    // Model archive and file IDs
+    // Model archive and file IDs. Can also be a single .bmd/.bdl from your res, the file IDs are
+    // ignored then (v1.3)
     const char* model_arc;
     uint32_t model_file_id;
     uint32_t sheath_file_id;
@@ -59,12 +60,17 @@ struct TwilitEssentialsCollectionSlotDesc {
 
     // Looping colour animation (brk file id in model_arc), like the Death Sword pulse, 0xFFFF = none (v1.1)
     uint32_t brk_file_id;
+
+    // Sheath (.bmd/.bdl) and looping colour animation (.brk) as single files from your res, only used
+    // when model_arc is a .bmd/.bdl (v1.3)
+    const char* sheath_model;
+    const char* model_brk;
 };
 
 #define TWILIT_ESSENTIALS_COLLECTION_SLOT_DESC_INIT                                      \
     {sizeof(TwilitEssentialsCollectionSlotDesc), 0, 0, 0xFFu, nullptr, nullptr, nullptr, \
         0xFFFFu, nullptr, 0, 0xFFFFu, {0.0f, 0.0f, 0.0f}, {0.0f, 0.0f, 0.0f}, 1.0f,      \
-        0xFFFFFFFFu, 1, nullptr, nullptr, 0xFFFFu}
+        0xFFFFFFFFu, 1, nullptr, nullptr, 0xFFFFu, nullptr, nullptr}
 
 struct TwilitEssentialsCollectionService {
     ServiceHeader header;

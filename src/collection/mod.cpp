@@ -45,6 +45,10 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
     // sword.model_arc = "TrainingStick.arc";
     // sword.model_file_id = 0;
     // sword.sheath_file_id = 0xFFFF;
+    // or without an .arc, straight from res/:
+    // sword.model_arc = "models/training_stick.bmd";
+    // sword.sheath_model = "models/training_stick_sheath.bmd";
+    // sword.model_brk = "models/training_stick.brk";
     // sword.offset[0] = 0.0f;
     // sword.rotation[0] = 0.0f;
     // sword.scale = 1.0f;
@@ -66,6 +70,7 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
     // shield.icon_arc_file_id = 0xFFFF;
     // shield.model_arc = "PatchedShield.arc";
     // shield.model_file_id = 0;
+    // shield.model_arc = "models/patched_shield.bmd"; // works without an .arc too
     // shield.offset[0] = 0.0f;
     // shield.rotation[0] = 0.0f;
     // shield.scale = 1.0f;
