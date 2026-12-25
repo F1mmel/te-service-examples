@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2977)
+## All keys (2999)
 
-Dumped keys for TE 4.0.1
+Dumped keys for TE 4.0.2
 
 <details><summary><code>settings</code> (196)</summary>
 
@@ -2007,7 +2007,7 @@ Dumped keys for TE 4.0.1
 
 </details>
 
-<details><summary><code>rush</code> (1047)</summary>
+<details><summary><code>rush</code> (1069)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2117,6 +2117,7 @@ Dumped keys for TE 4.0.1
 | `rush.mod_not_allowed` | Mod not allowed |
 | `rush.stays_off_during` | %s stays off during %s. |
 | `rush.stays_off_until_restart` | %s stays off until you restart the game. |
+| `rush.not_together_with` | %s doesn't work together with %s. |
 | `rush.normal_mode` | Normal mode |
 | `rush.practice_mode` | Practice mode |
 | `rush.not_in_the_boss_rush` | not in the Boss Rush |
@@ -2369,6 +2370,7 @@ Dumped keys for TE 4.0.1
 | `rush.te_online.name_color_on` | Own name color |
 | `rush.te_online.name_color_on.help` | Admins only. Others see your name in your own color. |
 | `rush.te_online.admin_badge` | Admin |
+| `rush.te_online.moderator_badge` | Moderator |
 | `rush.te_online.pvp_badge` | PvP |
 | `rush.te_online.you_admin` | You are a TE Online admin now. |
 | `rush.te_online.you_not_admin` | You are no longer a TE Online admin. |
@@ -2397,6 +2399,9 @@ Dumped keys for TE 4.0.1
 | `rush.te_online.tp_going` | Teleporting to %s... |
 | `rush.te_online.tp_moved_by` | %s is teleporting you to %s... |
 | `rush.te_online.tp_failed` | No spot known for that player yet, try again in a moment. |
+| `rush.te_online.tp_missing_stage` | Cannot teleport: missing custom stage (%s). |
+| `rush.te_online.stage_downloading` | Downloading custom stage (%s)... |
+| `rush.te_online.stage_download_failed` | Could not load custom stage (%s). |
 | `rush.te_online.status_kicked` | You were kicked, TE Online connects again in a minute. |
 | `rush.te_online.status_owner` | You are the owner. |
 | `rush.te_online.status_admin` | You are an admin. |
@@ -2460,6 +2465,7 @@ Dumped keys for TE 4.0.1
 | `rush.te_online.sumo.accepting` | Sumo match with %s accepted. |
 | `rush.te_online.sumo.leaving` | You leave the sumo match. |
 | `rush.te_online.sumo.wolf` | Sumo only works in human form. |
+| `rush.te_online.sumo.version` | Sumo needs the same Twilit Essentials version on both sides. |
 | `rush.te_online.sumo.time_draw` | Time's up! The sumo match ended in a draw. |
 | `rush.te_online.sumo.stamina_on` | stamina on |
 | `rush.te_online.sumo.stamina_off` | stamina off |
@@ -2502,7 +2508,7 @@ Dumped keys for TE 4.0.1
 | `rush.te_online.cmd.race_sent` | Race challenge sent to %s. They accept with /race and your name. |
 | `rush.te_online.cmd.race_busy` | %s is busy right now (duel or race). |
 | `rush.te_online.cmd.usage_play` | /play: start hide and seek, prop hunt or murder mystery. /play join plays along, /play leave quits |
-| `rush.te_online.cmd.usage_play_start` | /play start: starts the game in 5 seconds. /play leave quits |
+| `rush.te_online.cmd.usage_play_start` | /play start: starts the game in 5 seconds. /play leave quits, /play leaveall ends it for everyone |
 | `rush.te_online.cmd.usage_map` | /map: switches the /play map, in the lobby right away, else from the next round |
 | `rush.te_online.cmd.map_not_play` | /map only works in /play. |
 | `rush.te_online.cmd.usage_tags` | /tags: admin view in /play, shows every name tag (hidden and far players too) or turns it off |
@@ -2519,6 +2525,8 @@ Dumped keys for TE 4.0.1
 | `rush.te_online.cmd.hide_queued` | You will join the next round when this one ends. Type /play leave to cancel. |
 | `rush.te_online.cmd.hide_unqueued` | Left the queue for the next round. |
 | `rush.te_online.cmd.hide_few` | At least %s players are needed. |
+| `rush.te_online.cmd.hide_closed` | The game of %s was ended. |
+| `rush.te_online.cmd.not_in_game` | %s is not in your game. |
 | `rush.te_online.cmd.hide_map_next` | Next round plays on %s. |
 | `rush.te_online.cmd.hide_map_bad` | This map doesn't work for this mode. |
 | `rush.te_online.hide.mode.hide` | Hide and Seek |
@@ -2542,6 +2550,7 @@ Dumped keys for TE 4.0.1
 | `rush.te_online.hide.map.snowpeak` | Snowpeak Ruins |
 | `rush.te_online.hide.map.hyrule_castle` | Hyrule Castle |
 | `rush.te_online.hide.map.faron_south` | South Faron Woods |
+| `rush.te_online.hide.map.sewer` | Hyrule Castle Sewers |
 | `rush.te_online.hide.open` | %s opened %s in %s! Type /play join to play. |
 | `rush.te_online.hide.next_open` | Next round of %s starting soon! Type /play join to join. |
 | `rush.te_online.hide.remind` | %s's %s starts in %s seconds! Type /play join to play. |
@@ -2565,6 +2574,7 @@ Dumped keys for TE 4.0.1
 | `rush.te_online.hide.scores` | Points: %s |
 | `rush.te_online.hide.winner` | %s wins with %s points! |
 | `rush.te_online.hide.too_few` | Not enough players, the game is over. |
+| `rush.te_online.hide.closed` | An admin ended the game. |
 | `rush.te_online.hide.left` | You left the game. |
 | `rush.te_online.hide.not_in` | You are not in a game. |
 | `rush.te_online.hide.door_title` | Leave Lobby |
@@ -2806,6 +2816,8 @@ Dumped keys for TE 4.0.1
 | `rush.te_online.chat.broadcast` | Broadcast |
 | `rush.te_online.chat_cleared` | The chat was cleared. |
 | `rush.te_online.chat_cleared_staff` | The chat was cleared for players. |
+| `rush.te_online.chat.reply_to` | Replying to %s |
+| `rush.te_online.chat.picture` | Picture |
 | `rush.te_online.chat.image_failed` | The picture could not be sent. |
 | `rush.te_online.vanish_on` | Vanish on: only admins see you. |
 | `rush.te_online.vanish_off` | Vanish off: everyone sees you again. |
@@ -2822,6 +2834,8 @@ Dumped keys for TE 4.0.1
 | `rush.te_online.priv_location.help` | Allow other players to see which area you are in on the online player list and /list. |
 | `rush.te_online.priv_custom_models` | Share custom models |
 | `rush.te_online.priv_custom_models.help` | Share your custom outfits and equipment models with other players. When off, others see vanilla models instead. |
+| `rush.te_online.custom_stages` | Sync custom stages |
+| `rush.te_online.custom_stages.help` | Share and download custom stages when teleporting to or joining other players. |
 | `rush.te_online.full_models` | Higher Polygon Limit |
 | `rush.te_online.full_models.help` | TE Online: other players' models are no longer simplified, up to **100,000** triangles instead of 13,000. |
 | `rush.te_online.priv_friend_online` | Tell friends when I come online |
@@ -2976,7 +2990,15 @@ Dumped keys for TE 4.0.1
 | `rush.te_online.cmd.usage_spectate` | /spectate [play\|race\|name\|leave]: watch a running /play game or /race with a free 3D camera |
 | `rush.te_online.cmd.spec_none` | No active /play game or /race to spectate right now. |
 | `rush.te_online.cmd.spec_busy` | You cannot spectate right now. |
-| `rush.te_online.cmd.mm_dead_chat` | You can only message other dead players right now. |
+| `rush.te_online.cmd.mm_dead_chat` | You can't message players who are still alive in your round. |
+| `rush.te_online.cmd.usage_murderer` | /murderer: you are the Murderer next round, again to take it back |
+| `rush.te_online.cmd.usage_sheriff` | /sheriff: you are the Sheriff next round, again to take it back |
+| `rush.te_online.cmd.mm_only` | Only in a Murder Mystery game. |
+| `rush.te_online.cmd.mm_wish_murderer` | You will be the Murderer next round. |
+| `rush.te_online.cmd.mm_wish_sheriff` | You will be the Sheriff next round. |
+| `rush.te_online.cmd.mm_wish_off_murderer` | You will no longer be the Murderer next round. |
+| `rush.te_online.cmd.mm_wish_off_sheriff` | You will no longer be the Sheriff next round. |
+| `rush.te_online.cmd.mm_wish_wait` | Not two rounds in a row. You can use it again next round. |
 | `rush.te_online.cmd.spec_not_in` | %s is not in a /play game or /race. |
 | `rush.te_online.spec.joined_play` | Spectating %s in %s. Type /spectate to leave. |
 | `rush.te_online.spec.joined_race` | Spectating race: %s vs %s. Type /spectate to leave. |
