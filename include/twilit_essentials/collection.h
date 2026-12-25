@@ -31,7 +31,7 @@ struct TwilitEssentialsCollectionSlotDesc {
     const char* icon;
     uint32_t icon_arc_file_id;
 
-    // .arc and its file ids, or just a .bmd/.bdl (v1.3)
+    // .arc and its file ids
     const char* model_arc;
     uint32_t model_file_id;
     uint32_t sheath_file_id;
@@ -51,7 +51,10 @@ struct TwilitEssentialsCollectionSlotDesc {
     // looping .brk in model_arc, 0xFFFF = none (v1.1)
     uint32_t brk_file_id;
 
-    // only when model_arc is a .bmd/.bdl (v1.3)
+    // .bmd/.bdl instead of model_arc (v1.3)
+    const char* model_bmd;
+
+    // only with model_bmd (v1.3)
     const char* sheath_model;
     const char* model_brk;
 };
@@ -59,7 +62,7 @@ struct TwilitEssentialsCollectionSlotDesc {
 #define TWILIT_ESSENTIALS_COLLECTION_SLOT_DESC_INIT                                      \
     {sizeof(TwilitEssentialsCollectionSlotDesc), 0, 0, 0xFFu, nullptr, nullptr, nullptr, \
         0xFFFFu, nullptr, 0, 0xFFFFu, {0.0f, 0.0f, 0.0f}, {0.0f, 0.0f, 0.0f}, 1.0f,      \
-        0xFFFFFFFFu, 1, nullptr, nullptr, 0xFFFFu, nullptr, nullptr}
+        0xFFFFFFFFu, 1, nullptr, nullptr, 0xFFFFu, nullptr, nullptr, nullptr}
 
 struct TwilitEssentialsCollectionService {
     ServiceHeader header;
