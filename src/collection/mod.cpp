@@ -41,13 +41,14 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
     // sword.column = 0;
     // sword.icon = "textures/training_stick.bti";
     // sword.icon_arc_file_id = 0xFFFF;
+    // without a model it looks like base_item
+    sword.model_arc = "models/training_stick.bmd";
+    // sword.sheath_model = "models/training_stick_sheath.bmd";
+    // sword.model_brk = "models/training_stick.brk";
+    // or from an .arc
     // sword.model_arc = "TrainingStick.arc";
     // sword.model_file_id = 0;
     // sword.sheath_file_id = 0xFFFF;
-    // or without an .arc
-    // sword.model_arc = "models/training_stick.bmd";
-    // sword.sheath_model = "models/training_stick_sheath.bmd";
-    // sword.model_brk = "models/training_stick.brk";
     // sword.offset[0] = 0.0f;
     // sword.rotation[0] = 0.0f;
     // sword.scale = 1.0f;
