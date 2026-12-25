@@ -43,7 +43,7 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
     // sword.icon = "textures/training_stick.bti";
     // sword.icon_arc_file_id = 0xFFFF;
     // a single .bmd/.bdl straight from res/, no .arc needed. Without a model it looks like base_item
-    sword.model_arc = "models/training_stick.bmd";
+    sword.model_bmd = "models/training_stick.bmd";
     // sword.sheath_model = "models/training_stick_sheath.bmd";
     // sword.model_brk = "models/training_stick.brk";
     // or out of an .arc, then with the file IDs in there:
@@ -71,7 +71,7 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
     // shield.icon_arc_file_id = 0xFFFF;
     // shield.model_arc = "PatchedShield.arc";
     // shield.model_file_id = 0;
-    // shield.model_arc = "models/patched_shield.bmd"; // works without an .arc too
+    // shield.model_bmd = "models/patched_shield.bmd"; // instead of the .arc
     // shield.offset[0] = 0.0f;
     // shield.rotation[0] = 0.0f;
     // shield.scale = 1.0f;
