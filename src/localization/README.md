@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (2999)
+## All keys (3012)
 
-Dumped keys for TE 4.0.2
+Dumped keys for TE 4.0.3
 
 <details><summary><code>settings</code> (196)</summary>
 
@@ -953,7 +953,7 @@ Dumped keys for TE 4.0.2
 
 </details>
 
-<details><summary><code>customization</code> (83)</summary>
+<details><summary><code>customization</code> (86)</summary>
 
 | Key | English |
 | --- | --- |
@@ -1033,6 +1033,9 @@ Dumped keys for TE 4.0.2
 | `customization.quick_access.item_bar_botw_style` | Item Bar (BotW-style) |
 | `customization.quick_access.appearance` | Appearance |
 | `customization.quick_access.appearance.help` | **Radial**: vanilla item wheel.<br/>**Item Bar**: bar at the top of the screen like in Breath of the Wild. Press {btn:X} in the menu to edit it. |
+| `customization.minimap` | Minimap |
+| `customization.minimap.kakariko` | Show Kakariko |
+| `customization.minimap.kakariko.help` | Show Kakariko Village on the Hyrule Field minimap. |
 | `customization.compass.x_offset.help` | Moves the compass horizontally. |
 | `customization.compass.y_offset.help` | Moves the compass vertically. |
 | `customization.map_markers.x_offset.help` | Moves the Mark / Style hints on the map horizontally. |
@@ -1043,11 +1046,11 @@ Dumped keys for TE 4.0.2
 
 </details>
 
-<details><summary><code>graphics</code> (209)</summary>
+<details><summary><code>graphics</code> (217)</summary>
 
 | Key | English |
 | --- | --- |
-| `graphics.description` | Color and lens effects, swaying foliage, 3D grass, snow on Link and the world, real-time shadows and realistic water and rain. |
+| `graphics.description` | Color and lens effects, swaying foliage, 3D grass, snow on Link and the world, real-time shadows and realistic water, rain and fire. |
 | `graphics.preset` | Preset |
 | `graphics.preset.help` | Sets all graphics options together, from **Performance** (lightest) to **Ultra** (most demanding). |
 | `graphics.preset.performance` | Performance |
@@ -1241,6 +1244,14 @@ Dumped keys for TE 4.0.2
 | `graphics.rain.wet_ground` | Wet Ground |
 | `graphics.rain.puddles` | Puddles |
 | `graphics.rain.camera_drops` | Water Drops on Camera |
+| `graphics.fire` | Enhanced Fire |
+| `graphics.fire.preset.help` | How finely the flames are drawn and how many sparks can fly at once. |
+| `graphics.fire.size` | Flame Size |
+| `graphics.fire.brightness` | Brightness |
+| `graphics.fire.sharpness` | Sharpness |
+| `graphics.fire.sparks` | Sparks |
+| `graphics.fire.glow` | Soft Glow |
+| `graphics.fire.glow.help` | The game's own orange haze around fire. |
 | `graphics.winter` | Winter |
 | `graphics.winter.season` | Active |
 | `graphics.winter.auto` | Auto (Dec - Feb) |
@@ -1610,7 +1621,7 @@ Dumped keys for TE 4.0.2
 | `menus.collection_screen.yeti_unlock.help` | **Off**: Ashei doesn't give them to you.<br/>**Quest**: Ashei gives them to you on Snowpeak.<br/>**Always**: yours from the start. |
 | `menus.collection_screen.unlock.quest` | Quest |
 | `menus.collection_screen.unlock.always` | Always |
-| `menus.collection_screen.unlock_randomizer` | Always off in the Randomizer. |
+| `menus.collection_screen.unlock_randomizer` | Randomizer: only Off or Always, no quest. |
 | `menus.collection_screen.yeti_textures` | Yeti Textures |
 | `menus.collection_screen.yeti_textures.help` | Only Clothes changes just the outfit, Everything also gives the sword, shield, bow, face and hair the Yeti look. |
 | `menus.collection_screen.yeti_textures.tunic` | Only Clothes |
@@ -2007,7 +2018,7 @@ Dumped keys for TE 4.0.2
 
 </details>
 
-<details><summary><code>rush</code> (1069)</summary>
+<details><summary><code>rush</code> (1071)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2368,7 +2379,7 @@ Dumped keys for TE 4.0.2
 | `rush.te_online.name_color` | Name color |
 | `rush.te_online.name_color.help` | Color of your name tag for other players. |
 | `rush.te_online.name_color_on` | Own name color |
-| `rush.te_online.name_color_on.help` | Admins only. Others see your name in your own color. |
+| `rush.te_online.name_color_on.help` | Others see your name in your own color. |
 | `rush.te_online.admin_badge` | Admin |
 | `rush.te_online.moderator_badge` | Moderator |
 | `rush.te_online.pvp_badge` | PvP |
@@ -2376,6 +2387,10 @@ Dumped keys for TE 4.0.2
 | `rush.te_online.you_not_admin` | You are no longer a TE Online admin. |
 | `rush.te_online.you_moderator` | You are a TE Online moderator now. |
 | `rush.te_online.you_not_moderator` | You are no longer a TE Online moderator. |
+| `rush.te_online.perm.added` | You can now use: %s |
+| `rush.te_online.perm.removed` | You can no longer use: %s |
+| `rush.te_online.perm.image` | pictures in the chat (Ctrl+V) |
+| `rush.te_online.perm.color` | your own name color (TE Online menu) |
 | `rush.te_online.forever` | permanently |
 | `rush.te_online.until` | until %s |
 | `rush.te_online.banned_title` | Banned from TE Online |
@@ -2409,7 +2424,7 @@ Dumped keys for TE 4.0.2
 | `rush.te_online.cmd.offline` | Commands only work while you are connected to TE Online. |
 | `rush.te_online.cmd.unknown` | Unknown command. Type / to see all commands. |
 | `rush.te_online.cmd.no_perm` | Only admins can do that. |
-| `rush.te_online.cmd.mod_limit` | Moderators can ban and mute for 1 day at most, e.g. /ban name 12h reason. |
+| `rush.te_online.cmd.mod_limit` | You can ban and mute for 1 day at most, e.g. /ban name 12h reason. |
 | `rush.te_online.cmd.not_here` | That only works in TE Online. |
 | `rush.te_online.cmd.self` | You cannot do that to yourself. |
 | `rush.te_online.cmd.no_name` | Which player? Start typing the name after the command. |
@@ -2508,7 +2523,7 @@ Dumped keys for TE 4.0.2
 | `rush.te_online.cmd.race_sent` | Race challenge sent to %s. They accept with /race and your name. |
 | `rush.te_online.cmd.race_busy` | %s is busy right now (duel or race). |
 | `rush.te_online.cmd.usage_play` | /play: start hide and seek, prop hunt or murder mystery. /play join plays along, /play leave quits |
-| `rush.te_online.cmd.usage_play_start` | /play start: starts the game in 5 seconds. /play leave quits, /play leaveall ends it for everyone |
+| `rush.te_online.cmd.usage_play_start` | /play start: starts the game in 5 seconds. /play leave quits, /play cancel ends it for everyone |
 | `rush.te_online.cmd.usage_map` | /map: switches the /play map, in the lobby right away, else from the next round |
 | `rush.te_online.cmd.map_not_play` | /map only works in /play. |
 | `rush.te_online.cmd.usage_tags` | /tags: admin view in /play, shows every name tag (hidden and far players too) or turns it off |
@@ -2706,8 +2721,6 @@ Dumped keys for TE 4.0.2
 | `rush.te_online.map_hover_names.help` | Show player names when hovering over their icon on the map. |
 | `rush.te_online.minimap_count` | Player count |
 | `rush.te_online.minimap_count.help` | Show how many players are online and in your area. |
-| `rush.te_online.minimap_kakariko` | Kakariko on minimap |
-| `rush.te_online.minimap_kakariko.help` | Show Kakariko Village on the Hyrule Field minimap. |
 | `rush.te_online.display` | Display |
 | `rush.te_online.name_tags` | Player name tags |
 | `rush.te_online.show_duels` | Show other duels |
@@ -2838,8 +2851,8 @@ Dumped keys for TE 4.0.2
 | `rush.te_online.custom_stages.help` | Share and download custom stages when teleporting to or joining other players. |
 | `rush.te_online.full_models` | Higher Polygon Limit |
 | `rush.te_online.full_models.help` | TE Online: other players' models are no longer simplified, up to **100,000** triangles instead of 13,000. |
-| `rush.te_online.priv_friend_online` | Tell friends when I come online |
-| `rush.te_online.priv_friend_online.help` | Your friends get a chat message when you join TE Online. |
+| `rush.te_online.priv_friend_online` | Tell friends when I go online or offline |
+| `rush.te_online.priv_friend_online.help` | Your friends get a chat message when you join or leave TE Online. |
 | `rush.te_online.priv_tp` | Allow teleport requests |
 | `rush.te_online.priv_tp.help` | Allow other players to send you /tp teleport requests. |
 | `rush.te_online.priv_pm` | Allow private messages |
@@ -2949,6 +2962,7 @@ Dumped keys for TE 4.0.2
 | `rush.te_online.friends.list` | Friends (%s): %s |
 | `rush.te_online.friends.added` | Added %s to your friends. |
 | `rush.te_online.friends.came_online` | %s is now online. |
+| `rush.te_online.friends.went_offline` | %s is now offline. |
 | `rush.te_online.friends.is_online` | %s is online. |
 | `rush.te_online.friends.removed` | Removed %s from your friends. |
 | `rush.te_online.friends.already` | %s is already on your friends list. |
@@ -2990,7 +3004,6 @@ Dumped keys for TE 4.0.2
 | `rush.te_online.cmd.usage_spectate` | /spectate [play\|race\|name\|leave]: watch a running /play game or /race with a free 3D camera |
 | `rush.te_online.cmd.spec_none` | No active /play game or /race to spectate right now. |
 | `rush.te_online.cmd.spec_busy` | You cannot spectate right now. |
-| `rush.te_online.cmd.mm_dead_chat` | You can't message players who are still alive in your round. |
 | `rush.te_online.cmd.usage_murderer` | /murderer: you are the Murderer next round, again to take it back |
 | `rush.te_online.cmd.usage_sheriff` | /sheriff: you are the Sheriff next round, again to take it back |
 | `rush.te_online.cmd.mm_only` | Only in a Murder Mystery game. |
@@ -3095,9 +3108,9 @@ Dumped keys for TE 4.0.2
 | `guide.continue` | Continue |
 | `guide.intro_features` | Explanations for the most important features of Twilit Essentials. Pick a topic on the left. |
 | `guide.yeti.title` | Yeti Clothes |
-| `guide.yeti.text` | Warm fur clothes for the snow that grant **immunity to freezing**. They work for Link and for Linkle, who gets her own version.\n\n**How to get them:** on **Snowpeak**, talk to **Ashei**. The first time you talk to her she gives you her sketch. Right after that she tells you it's pretty cold up there and hands you the **Yeti Clothes**.\n\nAlready met Ashei on Snowpeak before? Then you simply have them once you load your save.\n\n**Wearing them:** pick them in the Collection screen next to your other clothes, or on the **Tunics** page of Quick Access.\n\n**Options** (**Appearance** tab, Clothes):<br/>**Show Yeti Clothes**: shows or hides them in the Collection.<br/>**Yeti Clothes unlock**: **Off** (no quest), **Quest** (from Ashei on Snowpeak), or **Always** (yours from the start; always off in the Randomizer).<br/>**Yeti Textures**: with **Only Clothes**, the frosty look for sword, shield, bow, face and hair only shows on Snowpeak and in Snowpeak Ruins. **Everything** shows it everywhere. |
+| `guide.yeti.text` | Warm fur clothes for the snow that grant **immunity to freezing**. They work for Link and for Linkle, who gets her own version.\n\n**How to get them:** on **Snowpeak**, talk to **Ashei**. The first time you talk to her she gives you her sketch. Right after that she tells you it's pretty cold up there and hands you the **Yeti Clothes**.\n\nAlready met Ashei on Snowpeak before? Then you simply have them once you load your save.\n\n**Wearing them:** pick them in the Collection screen next to your other clothes, or on the **Tunics** page of Quick Access.\n\n**Options** (**Appearance** tab, Clothes):<br/>**Show Yeti Clothes**: shows or hides them in the Collection.<br/>**Yeti Clothes unlock**: **Off** (no quest), **Quest** (from Ashei on Snowpeak), or **Always** (yours from the start; the only way in the Randomizer).<br/>**Yeti Textures**: with **Only Clothes**, the frosty look for sword, shield, bow, face and hair only shows on Snowpeak and in Snowpeak Ruins. **Everything** shows it everywhere. |
 | `guide.ordon_hero.title` | Ordonian Hero |
-| `guide.ordon_hero.text` | A thank-you from the people of Ordon for keeping the children safe. While you wear the clothes, **Epona runs 15% faster**. Linkle gets her own version, the **Ordonian Heroine** clothes.\n\n**First:** in **Appearance** (Clothes), turn on **Show Ordonian Hero** and set **Ordonian Hero unlock** to **Quest** (or **Always** to start with them right away; always off in the Randomizer).\n\n**1. Wagon escort:** the quest starts once Telma's wagon has made it to Kakariko. From then on the children are safe there.\n\n**2. The letter:** the postman brings you "Come Home to Ordon!". He only shows up in **Hyrule Field**: walk into one of the open areas there and he comes running. You don't have to wait for him, you can go to Ordon right away.\n\n**3. Bo:** talk to Bo in Ordon during the day. Link tells him the children are safe, and Bo asks you to tell the others.\n\n**4. The villagers:** talk to each of them once, in any order:\n- **Hanch** and **Jaggle**: outside in the village\n- **Uli**: in her house\n- **Pergie**: in Jaggle's house\n- **Sera**: in her shop\n- **Fado**: at the ranch\nBo always tells you who still doesn't know.\n\n**5. Back to Bo:** once everyone knows, he gives you the clothes.\n\nThe clothes are in the Collection screen next to your other clothes. **Ordonian Hero cap** gives them Link's cap or Linkle's hood, **Ordonian Hero SD textures** switches to low-res textures, and **Reset Ordonian Hero quest** lets you replay the quest. |
+| `guide.ordon_hero.text` | A thank-you from the people of Ordon for keeping the children safe. While you wear the clothes, **Epona runs 15% faster**. Linkle gets her own version, the **Ordonian Heroine** clothes.\n\n**First:** in **Appearance** (Clothes), turn on **Show Ordonian Hero** and set **Ordonian Hero unlock** to **Quest** (or **Always** to start with them right away; the only way in the Randomizer).\n\n**1. Wagon escort:** the quest starts once Telma's wagon has made it to Kakariko. From then on the children are safe there.\n\n**2. The letter:** the postman brings you "Come Home to Ordon!". He only shows up in **Hyrule Field**: walk into one of the open areas there and he comes running. You don't have to wait for him, you can go to Ordon right away.\n\n**3. Bo:** talk to Bo in Ordon during the day. Link tells him the children are safe, and Bo asks you to tell the others.\n\n**4. The villagers:** talk to each of them once, in any order:\n- **Hanch** and **Jaggle**: outside in the village\n- **Uli**: in her house\n- **Pergie**: in Jaggle's house\n- **Sera**: in her shop\n- **Fado**: at the ranch\nBo always tells you who still doesn't know.\n\n**5. Back to Bo:** once everyone knows, he gives you the clothes.\n\nThe clothes are in the Collection screen next to your other clothes. **Ordonian Hero cap** gives them Link's cap or Linkle's hood, **Ordonian Hero SD textures** switches to low-res textures, and **Reset Ordonian Hero quest** lets you replay the quest. |
 | `guide.reinforced_shield.title` | Ordon Hero's Shield |
 | `guide.reinforced_shield.text` | Jaggle puts metal on your Ordon Shield. It **never burns**, and with the hidden skill **Shield Attack** most enemies **fall over**. In return you take **25% more damage**, and heavy hits break your guard.\n\nUses **Show Ordonian Hero** and **Ordonian Hero unlock** (**Quest** to forge it with Jaggle, or **Always** to have it from the start).\n\n**1. Goron Mines:** once you have cleared them, Jaggle sends you the letter "Bring Me Your Shield!". You can also just go and talk to him.\n\n**2. Jaggle:** talk to him outside in Ordon during the day and give him your **Ordon Shield**. If you don't have it anymore (for example because it burned), he makes a new one for **100 Rupees**.\n\n**3. Wait one in-game day:** that's 24 in-game hours, about 16 to 17 real minutes. The clock only runs outside, like in Hyrule Field, Faron Woods, Lake Hylia or Castle Town. It stands still in Ordon, Kakariko, indoors, in dungeons and during cutscenes.\n\n**4. Pick it up:** Jaggle sends you "Your Shield's Ready!", but you don't need the letter. Talk to him and you get the shield, already equipped.\n\n**Shield Attack:** Bokoblins, Bulblins, Lizalfos, Dynalfos and many others fall over. Bosses and enemies that can't fall (like Darknuts or Stalfos) get the normal shield attack, so the Helm Splitter still works on them. |
 | `guide.te_online.title` | TE Online |
