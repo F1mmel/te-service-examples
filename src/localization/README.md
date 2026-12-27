@@ -3,11 +3,11 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (3012)
+## All keys (3061)
 
-Dumped keys for TE 4.0.3
+Dumped keys for TE 4.0.4
 
-<details><summary><code>settings</code> (196)</summary>
+<details><summary><code>settings</code> (207)</summary>
 
 | Key | English |
 | --- | --- |
@@ -141,7 +141,7 @@ Dumped keys for TE 4.0.3
 | `experimental.description` | Changes the **game file** itself. Turning an option off restores the original. |
 | `experimental.buffers` | Frame Buffers |
 | `experimental.buffers.bigger` | Buffer Size |
-| `experimental.buffers.bigger.help` | Makes the game's **frame buffers** bigger. **Even Bigger** also gives the vertex buffer four times its size. **Maximum** makes it eight times as big and doubles the index buffer once more. |
+| `experimental.buffers.bigger.help` | Makes the game's **frame buffers** bigger. **Even Bigger** also gives the vertex buffer four times its size. **Maximum** makes it eight times as big and doubles the index buffer once more. In TE Online other players' models are then no longer simplified, up to **100,000** triangles instead of 13,000. |
 | `experimental.buffers.unsupported` | Not available for this Dusklight version. |
 | `experimental.buffers.running` | The game runs with: **%s**. |
 | `experimental.buffers.after_restart` | After a restart the game runs with: **%s**. |
@@ -203,7 +203,18 @@ Dumped keys for TE 4.0.3
 | `settings_transfer.the_file_picker_could_not_be_opened` | The file picker could not be opened. |
 | `settings_transfer.export_settings` | Export settings |
 | `settings_transfer.import_settings` | Import settings |
-| `settings_transfer.export_import_settings` | Export / import settings |
+| `settings_transfer.export_import_settings` | Export / import |
+| `settings_transfer.export_account` | Export account |
+| `settings_transfer.import_account` | Import account |
+| `settings_transfer.account_export_warning` | Anyone who has this file can play as you, so never share it. |
+| `settings_transfer.account_import_warning` | This replaces your account and settings on this device. |
+| `settings_transfer.account_restart` | Restart the game to finish the import. |
+| `settings_transfer.account_exported` | Account exported. |
+| `settings_transfer.account_imported` | Account imported. |
+| `settings_transfer.account_restored` | Your account was restored. |
+| `settings_transfer.account_export_failed` | Account export failed |
+| `settings_transfer.account_import_failed` | Account import failed |
+| `settings_transfer.not_an_account_file` | This is not a Twilit Essentials account file. |
 | `settings_transfer.graphics_exported` | Graphics settings exported. |
 | `settings_transfer.imported_graphics` | Imported %s graphics settings. |
 | `bug_report.request_not_started` | The request could not be started (HTTP service unavailable). |
@@ -2018,7 +2029,7 @@ Dumped keys for TE 4.0.3
 
 </details>
 
-<details><summary><code>rush</code> (1071)</summary>
+<details><summary><code>rush</code> (1109)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2357,6 +2368,7 @@ Dumped keys for TE 4.0.3
 | `rush.te_online.count` | %s online - %s here |
 | `rush.te_online.chat_voice` | Chat & voice |
 | `rush.te_online.chat.stage` | Area |
+| `rush.te_online.chat.mod` | Mod |
 | `rush.te_online.chat.system` | System |
 | `rush.te_online.chat.dead` | Dead |
 | `rush.te_online.status_off` | TE Online is off. |
@@ -2431,6 +2443,8 @@ Dumped keys for TE 4.0.3
 | `rush.te_online.cmd.usage_ban` | /ban name duration reason: keeps them out of TE Online (30m, 24h, 2d, 1w, empty = permanent) |
 | `rush.te_online.cmd.usage_mute` | /mute name duration reason: no chat and voice for them (30m, 24h, 2d, 1w, empty = permanent) |
 | `rush.te_online.cmd.usage_kick` | /kick name reason: throws them out, they can come back after a minute |
+| `rush.te_online.cmd.usage_warn` | /warn name reason: shows them a popup they have to confirm, without a reason a window opens |
+| `rush.te_online.cmd.usage_history` | /history name: shows their kicks, bans, mutes and warnings |
 | `rush.te_online.cmd.usage_unban` | /unban name: lifts their ban |
 | `rush.te_online.cmd.usage_unmute` | /unmute name: gives them chat and voice back |
 | `rush.te_online.cmd.usage_tp` | /tp name: takes you to them, also into another area. /tp name target: brings name to target |
@@ -2450,6 +2464,8 @@ Dumped keys for TE 4.0.3
 | `rush.te_online.cmd.unbanned` | %s is no longer banned. |
 | `rush.te_online.cmd.unmuted` | %s is no longer muted. |
 | `rush.te_online.cmd.kicked` | %s was kicked. Reason: %s |
+| `rush.te_online.cmd.warned` | %s was warned. Reason: %s |
+| `rush.te_online.cmd.warn_read` | %s has confirmed the warning. |
 | `rush.te_online.cmd.no_reason` | A reason is missing: /kick name reason |
 | `rush.te_online.cmd.pvp_off` | PvP of %s is switched off. |
 | `rush.te_online.cmd.admin_on` | %s is an admin now. |
@@ -2487,7 +2503,7 @@ Dumped keys for TE 4.0.3
 | `rush.te_online.sumo_agreed` | %s and %s start a sumo match! |
 | `rush.te_online.sumo_won` | %s won the sumo match against %s! |
 | `rush.te_online.name_prompt.title` | Choose your name |
-| `rush.te_online.name_prompt.body` | TE Online shows your name to every player. Pick your own name (3 to 16 characters) to play online. Names like Link, Zelda, Ganon or Wolf 123 are not allowed. You can change it later in the TE Online settings. |
+| `rush.te_online.name_prompt.body` | TE Online shows your name to every player. Pick your own name (3 to 16 characters) to play online. Insults and names like Link, Zelda, Ganon or Wolf 123 are not allowed. You can change it later in the TE Online settings. |
 | `rush.te_online.name_prompt.ok` | Play online |
 | `rush.te_online.rules_prompt.title` | TE Online rules |
 | `rush.te_online.rules_prompt.body` | • No piracy: dont share or ask for game files.<br/>• Use commands only when it fits: no spamming ! commands.<br/>• No NSFW skins, names or chat.<br/>• Be nice: no insults, harassment or hate.<br/>• Pronouns are meant for just that: pronouns. Disrespect will not be tolerated, so please only use them as intended.<br/>• Dont ruin the fun of others: no trolling in /play, races or duels.<br/>• Dont crash or lag others on purpose, report bugs instead.<br/>• Dont pretend to be staff or another player.<br/>• No advertising or scam links.<br/>• Keep personal info private, yours and that of others.<br/><br/>Report rule breakers with /report name message. Breaking the rules can get you muted, kicked or banned. |
@@ -2742,7 +2758,7 @@ Dumped keys for TE 4.0.3
 | `rush.te_online.chat_tabs` | Chat tabs |
 | `rush.te_online.chat_tabs.help` | Splits the chat into tabs: All, System, Area, Party and mods. |
 | `rush.te_online.chat_pm_tabs` | Private messages in own tab |
-| `rush.te_online.chat_pm_tabs.help` | Opens a tab for every **/msg** conversation partner. |
+| `rush.te_online.chat_pm_tabs.help` | Opens a tab for every **/msg** conversation partner. A middle click on the tab closes it. |
 | `rush.te_online.chat_ping_volume` | Ping notification volume |
 | `rush.te_online.chat_ping_volume.help` | Volume of the notification sound when tagged or messaged in chat. |
 | `rush.te_online.cmd.usage_tp_req` | /tp name: asks to teleport to them (they accept with /tpaccept or decline with /tpdeny) |
@@ -2780,6 +2796,7 @@ Dumped keys for TE 4.0.3
 | `rush.te_online.cmd.usage_all` | /all: your messages go to everyone, no matter which tab is open |
 | `rush.te_online.cmd.usage_area` | /area: your messages go to players in your area, no matter which tab is open |
 | `rush.te_online.cmd.usage_pc` | /pc: your messages go to your party, no matter which tab is open |
+| `rush.te_online.cmd.usage_mod` | /mod: your messages go to moderators, admins and the owner, no matter which tab is open |
 | `rush.te_online.cmd.afk_on` | You are now shown as AFK. |
 | `rush.te_online.cmd.afk_off` | You are no longer AFK. |
 | `rush.te_online.cmd.usage_ping` | /ping [name]: shows your ping to the server, or theirs |
@@ -2802,6 +2819,41 @@ Dumped keys for TE 4.0.3
 | `rush.te_online.report.reason` | Reason (required) |
 | `rush.te_online.report.send` | Send Report |
 | `rush.te_online.report.cancel` | Cancel |
+| `rush.te_online.warn.title` | Warn Player |
+| `rush.te_online.warn.body` | A big popup shows them your message. They have to confirm it before they can close it. |
+| `rush.te_online.warn.reason` | Reason |
+| `rush.te_online.warn.custom` | Own message |
+| `rush.te_online.warn.reasons.pronouns` | Pronouns |
+| `rush.te_online.warn.reasons.insults` | Insults |
+| `rush.te_online.warn.reasons.nsfw` | NSFW |
+| `rush.te_online.warn.reasons.trolling` | Trolling |
+| `rush.te_online.warn.reasons.spam` | Spam |
+| `rush.te_online.warn.reasons.crashing` | Crashing |
+| `rush.te_online.warn.reasons.piracy` | Piracy |
+| `rush.te_online.warn.reasons.impersonating` | Impersonating |
+| `rush.te_online.warn.reasons.ads` | Ads |
+| `rush.te_online.warn.reasons.private` | Private info |
+| `rush.te_online.warn.message` | Message (required) |
+| `rush.te_online.warn.send` | Send Warning |
+| `rush.te_online.warned.title` | Message from the TE Online team |
+| `rush.te_online.warned.headline` | WARN RECEIVED |
+| `rush.te_online.warned.understood` | I understand |
+| `rush.te_online.warned.close` | Close |
+| `rush.te_online.warned.chat` | You received a warning: %s |
+| `rush.te_online.history.title` | History |
+| `rush.te_online.history.none` | No entries |
+| `rush.te_online.history.by` | by %s |
+| `rush.te_online.history.as` | as %s |
+| `rush.te_online.history.banned_now` | Currently banned (%s) |
+| `rush.te_online.history.muted_now` | Currently muted (%s) |
+| `rush.te_online.history.kind.ban` | Ban |
+| `rush.te_online.history.kind.unban` | Ban lifted |
+| `rush.te_online.history.kind.kick` | Kick |
+| `rush.te_online.history.kind.mute` | Mute |
+| `rush.te_online.history.kind.unmute` | Mute lifted |
+| `rush.te_online.history.kind.warn` | Warning |
+| `rush.te_online.history.kind.pvpoff` | PvP off |
+| `rush.te_online.history.kind.pvpon` | PvP allowed |
 | `rush.te_online.cmd.usage_broadcast` | /broadcast message: announcement to everyone in TE Online |
 | `rush.te_online.cmd.usage_clearchat` | /clearchat: clears the All chat for every player and the Area chat in your area, admins keep it |
 | `rush.te_online.cmd.usage_vanish` | /vanish: only admins see you, type it again to be visible |
@@ -2849,8 +2901,6 @@ Dumped keys for TE 4.0.3
 | `rush.te_online.priv_custom_models.help` | Share your custom outfits and equipment models with other players. When off, others see vanilla models instead. |
 | `rush.te_online.custom_stages` | Sync custom stages |
 | `rush.te_online.custom_stages.help` | Share and download custom stages when teleporting to or joining other players. |
-| `rush.te_online.full_models` | Higher Polygon Limit |
-| `rush.te_online.full_models.help` | TE Online: other players' models are no longer simplified, up to **100,000** triangles instead of 13,000. |
 | `rush.te_online.priv_friend_online` | Tell friends when I go online or offline |
 | `rush.te_online.priv_friend_online.help` | Your friends get a chat message when you join or leave TE Online. |
 | `rush.te_online.priv_tp` | Allow teleport requests |
@@ -2955,7 +3005,6 @@ Dumped keys for TE 4.0.3
 | `rush.te_online.friends_hint` | Friends are highlighted in mint green on the map, minimap and name tags. |
 | `rush.te_online.friends.add` | Add friend |
 | `rush.te_online.friends.remove` | Remove friend |
-| `rush.te_online.friends.badge` | Friend |
 | `rush.te_online.friends.online` | Online |
 | `rush.te_online.friends.offline` | Offline |
 | `rush.te_online.friends.empty` | Your friends list is empty. |
@@ -3088,7 +3137,7 @@ Dumped keys for TE 4.0.3
 | `rush.te_online.player_list_icons` | Player list icons |
 | `rush.te_online.player_list_icons.help` | Show each player's head icon in front of their name. |
 | `rush.te_online.pronouns` | Pronouns |
-| `rush.te_online.pronouns.help` | Optional pronouns shown below your name tag (e.g. she/her, he/him, they/them). Leave empty to hide. |
+| `rush.te_online.pronouns.help` | Optional pronouns shown below your name tag (e.g. she/her, he/him, they/them). Leave empty to hide. Jokes and insults are not shown. |
 | `rush.te_online.show_pronouns` | Show pronouns |
 | `rush.te_online.show_pronouns.help` | Show other players' pronouns in smaller text below their name tag. |
 | `rush.te_online.player_list_pronouns` | Pronouns in player list |
