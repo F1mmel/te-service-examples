@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (3061)
+## All keys (3063)
 
-Dumped keys for TE 4.0.4
+Dumped keys for TE 4.0.5
 
 <details><summary><code>settings</code> (207)</summary>
 
@@ -2029,7 +2029,7 @@ Dumped keys for TE 4.0.4
 
 </details>
 
-<details><summary><code>rush</code> (1109)</summary>
+<details><summary><code>rush</code> (1111)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2443,7 +2443,7 @@ Dumped keys for TE 4.0.4
 | `rush.te_online.cmd.usage_ban` | /ban name duration reason: keeps them out of TE Online (30m, 24h, 2d, 1w, empty = permanent) |
 | `rush.te_online.cmd.usage_mute` | /mute name duration reason: no chat and voice for them (30m, 24h, 2d, 1w, empty = permanent) |
 | `rush.te_online.cmd.usage_kick` | /kick name reason: throws them out, they can come back after a minute |
-| `rush.te_online.cmd.usage_warn` | /warn name reason: shows them a popup they have to confirm, without a reason a window opens |
+| `rush.te_online.cmd.usage_warn` | /warn name: opens a window for a warning they have to confirm |
 | `rush.te_online.cmd.usage_history` | /history name: shows their kicks, bans, mutes and warnings |
 | `rush.te_online.cmd.usage_unban` | /unban name: lifts their ban |
 | `rush.te_online.cmd.usage_unmute` | /unmute name: gives them chat and voice back |
@@ -2466,6 +2466,7 @@ Dumped keys for TE 4.0.4
 | `rush.te_online.cmd.kicked` | %s was kicked. Reason: %s |
 | `rush.te_online.cmd.warned` | %s was warned. Reason: %s |
 | `rush.te_online.cmd.warn_read` | %s has confirmed the warning. |
+| `rush.te_online.cmd.warn_deleted` | The warning for %s was deleted. Reason: %s |
 | `rush.te_online.cmd.no_reason` | A reason is missing: /kick name reason |
 | `rush.te_online.cmd.pvp_off` | PvP of %s is switched off. |
 | `rush.te_online.cmd.admin_on` | %s is an admin now. |
@@ -2846,6 +2847,7 @@ Dumped keys for TE 4.0.4
 | `rush.te_online.history.as` | as %s |
 | `rush.te_online.history.banned_now` | Currently banned (%s) |
 | `rush.te_online.history.muted_now` | Currently muted (%s) |
+| `rush.te_online.history.delete_warn` | Delete Warning |
 | `rush.te_online.history.kind.ban` | Ban |
 | `rush.te_online.history.kind.unban` | Ban lifted |
 | `rush.te_online.history.kind.kick` | Kick |
