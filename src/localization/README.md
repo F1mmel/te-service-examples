@@ -3,9 +3,9 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (3063)
+## All keys (3070)
 
-Dumped keys for TE 4.0.5
+Dumped keys for TE 4.0.6
 
 <details><summary><code>settings</code> (207)</summary>
 
@@ -315,7 +315,7 @@ Dumped keys for TE 4.0.5
 | `qol.auto_zora_armor` | Auto Zora Armor |
 | `qol.auto_zora_armor.help` | **On**: puts on the **Zora Armor** in water and switches back on land.<br/>**On + shallow water**: also shows it under the water surface in shallow water.<br/>**On + shallow water, both feet**: the raised foot gets it at the same depth too. |
 | `qol.improved_zora_swimming` | Improved Zora Swimming |
-| `qol.improved_zora_swimming.help` | Smoother **Zora Armor** swimming: the stick alone swims fast, hold {btn:B} to swim slow. Tap {btn:A} for a speed burst and roll. |
+| `qol.improved_zora_swimming.help` | Smoother **Zora Armor** swimming: the stick alone swims fast, hold {btn:SWORD} to swim slow. Tap {btn:A} for a speed burst and roll. |
 | `qol.spin_attack_charge_levels` | Spin attack charge levels |
 | `qol.spin_attack_charge_levels.help` | Hold the spin attack longer for up to three stronger levels with more reach. Drains stamina with **Stamina** on. |
 | `qol.disable_hit_stun` | Disable hit stun |
@@ -945,7 +945,7 @@ Dumped keys for TE 4.0.5
 | `controls.stamina.sprint_mode.help` | **Hold**: sprint while held.<br/>**Toggle**: tap to sprint. Stops when you release the stick, tap again or run out of stamina. |
 | `controls.jump` | Jump & climbing |
 | `controls.jump.jump_button` | Jump / climb button |
-| `controls.jump.jump_button.help` | Button for **Manual jump** and for leaps in the stick direction while climbing (walls, ledges, ladders; {btn:B} works there too), even with Manual jump off. {btn:LS\|L3}/{btn:C\|R3} are the stick clicks, {btn:L\|L2}/{btn:R\|R2} the triggers, {btn:LB}/{btn:Z\|RB} the bumpers; with Manual jump on {btn:LB}, Midna moves to {btn:DPAD_LEFT}. |
+| `controls.jump.jump_button.help` | Button for **Manual jump** and for leaps in the stick direction while climbing (walls, ledges, ladders; {btn:SWORD} works there too), even with Manual jump off. {btn:LS\|L3}/{btn:C\|R3} are the stick clicks, {btn:L\|L2}/{btn:R\|R2} the triggers, {btn:LB}/{btn:Z\|RB} the bumpers; with Manual jump on {btn:LB}, Midna moves to {btn:DPAD_LEFT}. |
 | `controls.jump.mode` | Jump direction |
 | `controls.jump.mode.help` | **Forward**: Link always hops forward. **Upward**: standing still, Link jumps straight up; while moving, he jumps forward. |
 | `controls.jump.mode_forward` | Forward |
@@ -2029,7 +2029,7 @@ Dumped keys for TE 4.0.5
 
 </details>
 
-<details><summary><code>rush</code> (1111)</summary>
+<details><summary><code>rush</code> (1118)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2467,6 +2467,7 @@ Dumped keys for TE 4.0.5
 | `rush.te_online.cmd.warned` | %s was warned. Reason: %s |
 | `rush.te_online.cmd.warn_read` | %s has confirmed the warning. |
 | `rush.te_online.cmd.warn_deleted` | The warning for %s was deleted. Reason: %s |
+| `rush.te_online.cmd.hist_deleted` | Deleted from the history of %s: %s |
 | `rush.te_online.cmd.no_reason` | A reason is missing: /kick name reason |
 | `rush.te_online.cmd.pvp_off` | PvP of %s is switched off. |
 | `rush.te_online.cmd.admin_on` | %s is an admin now. |
@@ -2600,8 +2601,8 @@ Dumped keys for TE 4.0.5
 | `rush.te_online.hide.caught` | %s caught %s! |
 | `rush.te_online.hide.you_caught` | %s caught you! Now you seek too. |
 | `rush.te_online.hide.result_all` | Everyone was found! |
-| `rush.te_online.hide.result_time` | Time's up! Everyone still hidden gets 2 points. |
-| `rush.te_online.hide.result_empty` | No swings left for the seekers! Everyone still hidden gets 2 points. |
+| `rush.te_online.hide.result_time` | Time's up! +%s for everyone still hidden. |
+| `rush.te_online.hide.result_empty` | No swings left for the seekers! +%s for everyone still hidden. |
 | `rush.te_online.hide.result_left` | Round over, a player left. |
 | `rush.te_online.hide.scores` | Points: %s |
 | `rush.te_online.hide.winner` | %s wins with %s points! |
@@ -2630,13 +2631,13 @@ Dumped keys for TE 4.0.5
 | `rush.te_online.hide.key_prev` | Previous |
 | `rush.te_online.hide.key_prop` | Next |
 | `rush.te_online.hide.key_copy` | Copy (%s) |
-| `rush.te_online.hide.key_whistle` | Whistle +1 |
+| `rush.te_online.hide.key_whistle` | Whistle +%s |
 | `rush.te_online.hide.key_list` | All props |
 | `rush.te_online.hide.key_pick` | Select |
 | `rush.te_online.hide.key_close` | Close |
 | `rush.te_online.hide.key_free` | Break free |
 | `rush.te_online.hide.hud_held` | %s is carrying you |
-| `rush.te_online.hide.whistled` | You whistled: +1 point. |
+| `rush.te_online.hide.whistled` | You whistled: +%s |
 | `rush.te_online.hide.hunter_lives` | You have %s hearts. Each sword swing costs %s, catching a prop refills them. |
 | `rush.te_online.hide.hunter_empty` | No swings left. You can't hit anything until the next round. |
 | `rush.te_online.hide.map_new` | Next map: %s |
@@ -2660,7 +2661,7 @@ Dumped keys for TE 4.0.5
 | `rush.te_online.ft.freed` | %s freed %s! |
 | `rush.te_online.ft.you_freed` | %s freed you! |
 | `rush.te_online.ft.result_all` | Everyone is frozen! |
-| `rush.te_online.ft.result_time` | Time's up! Everyone still free gets 2 points. |
+| `rush.te_online.ft.result_time` | Time's up! +%s for everyone still free. |
 | `rush.te_online.ft.hud_tagger` | Tagger - round %s |
 | `rush.te_online.ft.hud_runner` | Runner - round %s |
 | `rush.te_online.ft.hud_frozen` | Frozen - round %s |
@@ -2672,10 +2673,10 @@ Dumped keys for TE 4.0.5
 | `rush.te_online.ft.hud_guard` | No recovery near frozen players |
 | `rush.te_online.mm.round_murderer` | Round %s: you are the Murderer! Your Master Sword unlocks in %s seconds. |
 | `rush.te_online.mm.round_sheriff` | Round %s: you are the Sheriff! Your bow unlocks in %s seconds. |
-| `rush.te_online.mm.round_innocent` | Round %s: you are Innocent! Survive and collect 10 gold for a bow. Round starts in %s seconds. |
+| `rush.te_online.mm.round_innocent` | Round %s: you are Innocent! Survive and collect %s gold for a bow. Round starts in %s seconds. |
 | `rush.te_online.mm.go_murderer` | Weapons live! Eliminate everyone with the Master Sword without getting caught. |
 | `rush.te_online.mm.go_sheriff` | Weapons live! Find and shoot the Murderer. Shooting an Innocent eliminates you too. |
-| `rush.te_online.mm.go_innocent` | The round is live! Watch out for the Murderer and collect 10 gold for a bow. |
+| `rush.te_online.mm.go_innocent` | The round is live! Watch out for the Murderer and collect %s gold for a bow. |
 | `rush.te_online.mm.result_murderer` | The Murderer (%s) eliminated everyone! |
 | `rush.te_online.mm.result_innocent` | Innocents win! The Murderer was %s. |
 | `rush.te_online.mm.result_time` | Time's up! Innocents win! The Murderer was %s. |
@@ -2689,7 +2690,10 @@ Dumped keys for TE 4.0.5
 | `rush.te_online.mm.mistake` | %s shot an Innocent (%s) and was eliminated too! |
 | `rush.te_online.mm.bow_dropped` | The Sheriff's bow dropped! An Innocent can pick it up. |
 | `rush.te_online.mm.you_took_bow` | You picked up the Sheriff's bow! Stop the Murderer. |
-| `rush.te_online.mm.you_gold_bow` | 10 gold collected! You unlocked a bow to stop the Murderer. |
+| `rush.te_online.mm.you_gold_bow` | %s gold collected! You unlocked a bow to stop the Murderer. |
+| `rush.te_online.mm.gold_up` | An Innocent got a bow! The next one costs %s gold. |
+| `rush.te_online.mm.sense_awake` | Only a few are left: your Murderer Sense awakens! Every %s seconds you briefly see where they are and where they walked. |
+| `rush.te_online.mm.sense_warn` | Only a few are left: from now on the Murderer can briefly sense you and see your tracks! Keep moving. |
 | `rush.te_online.mm.bow_taken` | %s picked up the Sheriff's bow! |
 | `rush.te_online.mm.hud_murderer` | Murderer - round %s |
 | `rush.te_online.mm.hud_sheriff` | Sheriff - round %s |
@@ -2698,6 +2702,8 @@ Dumped keys for TE 4.0.5
 | `rush.te_online.mm.hud_dead` | Eliminated - round %s |
 | `rush.te_online.mm.hud_wait` | Weapons unlock soon... |
 | `rush.te_online.mm.hud_targets` | %s targets left |
+| `rush.te_online.mm.hud_sense` | %s targets left - Sense active |
+| `rush.te_online.mm.hud_sense_wait` | %s targets left - Sense in %s s |
 | `rush.te_online.mm.hud_bow_ready` | %s alive - Bow ready |
 | `rush.te_online.mm.hud_gold` | %s alive - Gold: %s/%s |
 | `rush.te_online.mm.hud_spectate` | Spectating - %s alive |
@@ -2847,7 +2853,8 @@ Dumped keys for TE 4.0.5
 | `rush.te_online.history.as` | as %s |
 | `rush.te_online.history.banned_now` | Currently banned (%s) |
 | `rush.te_online.history.muted_now` | Currently muted (%s) |
-| `rush.te_online.history.delete_warn` | Delete Warning |
+| `rush.te_online.history.delete` | Delete Entry |
+| `rush.te_online.history.delete_keeps` | Only the entry is deleted, the penalty itself stays. |
 | `rush.te_online.history.kind.ban` | Ban |
 | `rush.te_online.history.kind.unban` | Ban lifted |
 | `rush.te_online.history.kind.kick` | Kick |
@@ -3169,13 +3176,13 @@ Dumped keys for TE 4.0.5
 | `guide.minigames.title` | TE Online Minigames |
 | `guide.minigames.text` | Play multiplayer minigames with other **TE Online** players right inside the normal game.\n\n**Starting with /play:** type **/play** in chat to pick a mode, map and round count. Everyone in TE Online can join with **/play join** (**/play leave** quits, **/spectate** watches a running game or race with a free 3D camera):\n- **Hide and Seek:** hiders hide before seekers open their eyes; seekers catch hiders by touching them.\n- **Prop Hunt:** hiders disguise as world objects ({btn:X} changes prop, {btn:Y} places decoys, {btn:B} whistles for extra points); seekers have limited sword swings that refill on a catch.\n- **Murder Mystery:** the **Murderer** eliminates players with the Master Sword, the **Sheriff** stops them with the bow, and **Innocents** survive and collect 10 gold for a bow (or pick up the Sheriff's dropped bow). Eliminated players spectate.\n\n**Sumo:** type **/sumo name** near another player for a sumo match (add **on** or **off** for stamina; **/sumo** alone leaves).\n\n**Ice Leaf Race:** type **/race name** to race another player down Snowpeak (**/race** alone leaves). |
 | `guide.flurry_rush.title` | Flurry Rush |
-| `guide.flurry_rush.text` | Dodge an attack at the very last moment and time slows down, so you can strike again and again.\n\n**How it works:** lock on to an enemy with {btn:L}. Just before its attack hits you, push the stick sideways or back and press {btn:A} to side hop or backflip. If your timing was right, everything slows down. Now hit {btn:B} as fast as you can.\n\n**Unlocking** (**Combat** tab, Flurry Rush, **Unlock**):<br/>**Learn as hidden skill** (default): first learn all seven hidden skills from the Hero's Shade, then howl at the howling stone in the **Gerudo Desert**. A golden wolf then awaits you in the **Sacred Grove** where the Temple of Time once stood, and the Hero's Shade teaches you Flurry Rush as the eighth hidden skill.<br/>**Always available**: you can use it right away.\n\n**Perfect dodge window**: how many frames after the dodge still count as perfect. Lower is harder.<br/>**Forget Flurry Rush**: resets the skill on this save, so you can learn it again. |
+| `guide.flurry_rush.text` | Dodge an attack at the very last moment and time slows down, so you can strike again and again.\n\n**How it works:** lock on to an enemy with {btn:L}. Just before its attack hits you, push the stick sideways or back and press {btn:A} to side hop or backflip. If your timing was right, everything slows down. Now hit {btn:SWORD} as fast as you can.\n\n**Unlocking** (**Combat** tab, Flurry Rush, **Unlock**):<br/>**Learn as hidden skill** (default): first learn all seven hidden skills from the Hero's Shade, then howl at the howling stone in the **Gerudo Desert**. A golden wolf then awaits you in the **Sacred Grove** where the Temple of Time once stood, and the Hero's Shade teaches you Flurry Rush as the eighth hidden skill.<br/>**Always available**: you can use it right away.\n\n**Perfect dodge window**: how many frames after the dodge still count as perfect. Lower is harder.<br/>**Forget Flurry Rush**: resets the skill on this save, so you can learn it again. |
 | `guide.bullet_time.title` | Bullet Time |
 | `guide.bullet_time.text` | Aim the bow in mid-air and time slows down. **Combat** tab, **Bullet Time**.\n\n**How:** jump or fall from a high place, like a cliff or a tall ledge. A small hop is not enough. While you are in the air, draw the bow (bomb arrows and the Hawkeye work too). The world slows down, but Link and his arrows keep their full speed, so you have time to line up your shot.\n\n**It ends** when you land, stop aiming, press {btn:A} or run out of stamina.\n\nWith **Stamina** turned on, Bullet Time drains the meter: a full meter lasts about 10 seconds. Without it, it lasts until you land. |
 | `guide.stamina.title` | Stamina and Sprint |
 | `guide.stamina.text` | A stamina meter for fights, climbing and swimming. **Stamina &amp; Sprint** tab.\n\n**What uses stamina:** sword attacks, hidden skills, jump and spin attacks, rolls, side hops and backflips, blocking, climbing, climb leaps, hanging on ledges, swimming and aiming with items like the bow. Pick what counts in **Choose Stamina Activities** and how much each one costs in **Set Stamina Costs**.\n\n**Sprint:** hold {btn:SPRINT} while running. This also works as a wolf, while swimming (not with the Zora Armor) and for Epona's auto-gallop. In the **Controls** tab, **Sprint mode** lets you tap instead of hold.\n\n**Out of stamina:** Link is exhausted and can't attack, roll or sprint until the meter has refilled a bit. Blocking with an empty meter breaks your guard. With **Drown when out of stamina**, running out while swimming costs you a heart.\n\n**More stamina:** with **Scale max stamina with max hearts**, every new heart container gives you more stamina.\n\nThe meter can be a bar in the HUD or a wheel next to Link (**HUD** tab, Stamina Bar, Style). |
 | `guide.movement.title` | Jump, Climbing and Epona |
-| `guide.movement.text` | Extra movement, riding and controller options across **Gameplay**, **Controls** and **HUD**.\n\n**Manual jump** (**Gameplay** tab): jump on the ground as human or wolf with {btn:JUMP}. Under **Controls** (Jump &amp; climbing), pick **Forward** or **Upward** jump direction and adjust **Jump height**.\n\n**Climb, ledge and ladder leaps:** while climbing vines, hanging on ledges or on ladders, press {btn:JUMP} (or {btn:B}) to leap in the stick direction. This works even when Manual jump is off.\n\n**Epona** (**Gameplay** tab): adjust **Turn speed** and **Top speed**, turn on **Unlimited spurs** and **Auto-gallop** (**Always** or **Hold sprint button**). Under **Camera**, **Riding camera: no auto-recenter** keeps the camera where you point it.\n\n**Custom Face Buttons and OoT layout** (**Controls** and **HUD** tabs): remap Action ({btn:A}), Sword ({btn:B}), {btn:X} and {btn:Y} freely with **Custom Face Buttons**, or switch the HUD, text boxes and windows to the **OoT (Modern)** layout. |
+| `guide.movement.text` | Extra movement, riding and controller options across **Gameplay**, **Controls** and **HUD**.\n\n**Manual jump** (**Gameplay** tab): jump on the ground as human or wolf with {btn:JUMP}. Under **Controls** (Jump &amp; climbing), pick **Forward** or **Upward** jump direction and adjust **Jump height**.\n\n**Climb, ledge and ladder leaps:** while climbing vines, hanging on ledges or on ladders, press {btn:JUMP} (or {btn:SWORD}) to leap in the stick direction. This works even when Manual jump is off.\n\n**Epona** (**Gameplay** tab): adjust **Turn speed** and **Top speed**, turn on **Unlimited spurs** and **Auto-gallop** (**Always** or **Hold sprint button**). Under **Camera**, **Riding camera: no auto-recenter** keeps the camera where you point it.\n\n**Custom Face Buttons and OoT layout** (**Controls** and **HUD** tabs): remap Action ({btn:A}), Sword ({btn:B}), {btn:X} and {btn:Y} freely with **Custom Face Buttons**, or switch the HUD, text boxes and windows to the **OoT (Modern)** layout. |
 | `guide.zora.title` | Zora Swimming |
 | `guide.zora.text` | Two helpers for the **Zora Armor**, both in the **Gameplay** tab.\n\n**Auto Zora Armor:** Link puts on the Zora Armor as soon as he swims and switches back to his old clothes on land. You need to own the Zora Armor.<br/>**On**: only while swimming.<br/>**On + shallow water**: also when you wade through shallow water.<br/>**On + shallow water, both feet**: the raised foot gets it too.\n\n**Improved Zora Swimming:** with the Zora Armor under water, just steer with the stick, no button needed. Tap {btn:A} for a speed burst with a barrel roll, hold {btn:A} to swim fast. Link leans into turns and leaves a trail of bubbles. |
 | `guide.quick_access.title` | Quick Access |
@@ -3199,6 +3206,6 @@ Dumped keys for TE 4.0.5
 | `guide.dungeon_rush.title` | Dungeon Rush |
 | `guide.dungeon_rush.text` | Play through the game's dungeons from a central hub, with a timer, splits and ghosts. Contains spoilers for the whole game.\n\n**Starting:** pick **Dungeon Rush** as the game mode in Dusklight's start menu. You land in a hub with a ring of doors, and Midna explains it the first time.\n\n**A run:** each door leads to a dungeon. Walk through one to start at that dungeon's entrance. A run is always the whole dungeon, the timer stops when the boss falls.\n\n**At a door:**<br/>set up your items in the item wheel, the door remembers them.<br/>{btn:Y} shows the splits: personal best, best segments and Sum of Best.<br/>{btn:X} changes your starting loadout, edits your splits and uploads them to the website.\n\n**Ghosts and Leaderboard:** race against a **Ghost** of your personal best, the leaderboard or another run (**Dungeon Rush** tab), and manage **Split Presets** in the **Splits** tab.\n\n**Modes** (call Midna): **Normal** allows everything. **Glitchless** gives you only the gear and hearts Link normally has when entering the dungeon. **Glitched** unlocks every item. The mode is shared with the Boss Rush.\n\n**Inside a dungeon:** call Midna to go back to the hub, or press the **Retry button** to start over from the entrance. |
 | `guide.winter.title` | Winter |
-| `guide.winter.text` | From **December to February** it snows wherever you are outside, and the snow settles on everything, even on grass, characters and players. There is none in the desert, on Death Mountain, in the Twilight or in dungeons, except in the courtyards of Hyrule Castle and of the mansion in Snowpeak.\n\n**Footprints:** Link, Epona, the villagers and the enemies leave tracks in the snow, and so do the spinner, bombs, arrows and other items. In TE Online you see the tracks of the others too.\n\n**Frozen Water:** ponds, lakes and rivers freeze over along the shore, further out they stay open. The ice is thin: it breaks where someone swims or a canoe passes, and freezes over again after a while.\n\n**Cold Breath:** little clouds of breath in the cold air.\n\n**Snowball:** in the item wheel on the **Online** page while TE Online is on, otherwise on the **Modded** page. Put it on {btn:X}, {btn:Y} or {btn:Z}. Press it to throw straight ahead right away. Hold it to aim, let go to throw, {btn:B} puts the ball away. You aim like with the bow, over the shoulder or in first person, as set under **Third-person camera**. It stuns enemies like a slingshot pebble and hurts no one. In TE Online you can hit the others, and the snow lands on their screen.\n\n**Snowman:** on the same page, builds one in front of you. Three sword hits knock your own one over, after 10 minutes it falls apart by itself. In TE Online everyone sees it, up to 3 per player in each area.\n\n**Options** (tab **Graphics**, Winter): **Active** (**Auto** from December to February, **Always** or **Off**), **Preset** (how detailed the snow is), **Snowfall**, **Snow Cover**, **Footprints**, **Frozen Water** and **Cold Breath**. |
+| `guide.winter.text` | From **December to February** it snows wherever you are outside, and the snow settles on everything, even on grass, characters and players. There is none in the desert, on Death Mountain, in the Twilight or in dungeons, except in the courtyards of Hyrule Castle and of the mansion in Snowpeak.\n\n**Footprints:** Link, Epona, the villagers and the enemies leave tracks in the snow, and so do the spinner, bombs, arrows and other items. In TE Online you see the tracks of the others too.\n\n**Frozen Water:** ponds, lakes and rivers freeze over along the shore, further out they stay open. The ice is thin: it breaks where someone swims or a canoe passes, and freezes over again after a while.\n\n**Cold Breath:** little clouds of breath in the cold air.\n\n**Snowball:** in the item wheel on the **Online** page while TE Online is on, otherwise on the **Modded** page. Put it on {btn:X}, {btn:Y} or {btn:Z}. Press it to throw straight ahead right away. Hold it to aim, let go to throw, {btn:SWORD} puts the ball away. You aim like with the bow, over the shoulder or in first person, as set under **Third-person camera**. It stuns enemies like a slingshot pebble and hurts no one. In TE Online you can hit the others, and the snow lands on their screen.\n\n**Snowman:** on the same page, builds one in front of you. Three sword hits knock your own one over, after 10 minutes it falls apart by itself. In TE Online everyone sees it, up to 3 per player in each area.\n\n**Options** (tab **Graphics**, Winter): **Active** (**Auto** from December to February, **Always** or **Off**), **Preset** (how detailed the snow is), **Snowfall**, **Snow Cover**, **Footprints**, **Frozen Water** and **Cold Breath**. |
 
 </details>
