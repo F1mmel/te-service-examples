@@ -3,11 +3,11 @@
 Adds a `demo` language. Texts that are missing in
 `res/localization/demo/<feature>/<feature>.json` fall back to English.
 
-## All keys (3070)
+## All keys (3156)
 
-Dumped keys for TE 4.0.7
+Dumped keys for TE 4.0.8
 
-<details><summary><code>settings</code> (207)</summary>
+<details><summary><code>settings</code> (208)</summary>
 
 | Key | English |
 | --- | --- |
@@ -36,6 +36,7 @@ Dumped keys for TE 4.0.7
 | `tabs.menus` | Menus |
 | `tabs.controls` | Controls |
 | `tabs.party` | Party |
+| `tabs.party_finder` | Party Finder |
 | `tabs.friends` | Friends |
 | `tabs.duel` | Duel |
 | `tabs.hud` | HUD |
@@ -296,7 +297,7 @@ Dumped keys for TE 4.0.7
 
 </details>
 
-<details><summary><code>qol</code> (62)</summary>
+<details><summary><code>qol</code> (67)</summary>
 
 | Key | English |
 | --- | --- |
@@ -310,6 +311,11 @@ Dumped keys for TE 4.0.7
 | `qol.faster_call_cancel.help` | Lets you cancel Midna's call faster. |
 | `qol.midna_water_talk` | Talk to Midna underwater |
 | `qol.midna_water_talk.help` | Lets you call Midna while underwater. |
+| `qol.agitha_all_bugs` | Give Agitha all bugs at once |
+| `qol.agitha_all_bugs.help` | **Agitha** gets an extra option that hands over all your golden bugs. You then get every reward one after another. |
+| `qol.agitha_all_bugs.yes` | Yes |
+| `qol.agitha_all_bugs.all` | Give all bugs |
+| `qol.agitha_all_bugs.no` | No |
 | `qol.on_shallow_water` | On + shallow water |
 | `qol.on_shallow_water_both_feet` | On + shallow water, both feet |
 | `qol.auto_zora_armor` | Auto Zora Armor |
@@ -353,9 +359,9 @@ Dumped keys for TE 4.0.7
 | `qol.hug_item` | Hug |
 | `qol.hug_item.desc` | Stand in front of another TE Online player and press the button to hug them. Move to let go. |
 | `qol.canoe_item` | Canoe |
-| `qol.canoe_item.desc` | Spawns a canoe on the water in front of you. Swim to it or jump in to ride it. Only while TE Online is on. |
+| `qol.canoe_item.desc` | Spawns a canoe on the water in front of you. Swim to it or jump in to ride it. Hold {btn:R} while paddling to go faster. Only while TE Online is on. |
 | `qol.canoe_e3_item` | Two-Seat Canoe |
-| `qol.canoe_e3_item.desc` | Spawns a two-seat canoe on the water in front of you. Another TE Online player can ride along in the back seat. Only while TE Online is on. |
+| `qol.canoe_e3_item.desc` | Spawns a two-seat canoe on the water in front of you. Another TE Online player can ride along in the back seat. Hold {btn:R} while paddling to go faster. Only while TE Online is on. |
 | `qol.firework_item` | Firework Bazooka |
 | `qol.firework_item.desc` | Auru's cannon, loaded with fireworks that burst into colorful sparks and hurt no one. Aim like with the bow, no bow or arrows needed. Works on {btn:X}, {btn:Y} and {btn:Z}. The other TE Online players see them too. Only while TE Online is on. |
 | `qol.snowball_item` | Snowball |
@@ -964,7 +970,7 @@ Dumped keys for TE 4.0.7
 
 </details>
 
-<details><summary><code>customization</code> (86)</summary>
+<details><summary><code>customization</code> (90)</summary>
 
 | Key | English |
 | --- | --- |
@@ -1003,6 +1009,10 @@ Dumped keys for TE 4.0.7
 | `customization.button_hud.nintendo_switch` | Nintendo Switch |
 | `customization.button_hud.steam_deck` | Steam Deck |
 | `customization.button_hud.layout.help` | **GameCube**: original button cluster.<br/>**HD**: {btn:A}, {btn:B}, {btn:X} and {btn:Y} in a diamond like on a controller. All button prompts show the chosen controller symbols.<br/>**OoT (Modern)**: one item slot. {btn:R} uses it, hold {btn:Z} for the item list, {btn:Y} jumps, Midna is on {btn:MIDNA}. Face buttons and jump can be changed under Controls, Custom Face Buttons. As wolf the HD layout is shown. |
+| `customization.button_hud.layout_human` | Human layout |
+| `customization.button_hud.layout_human.help` | Layout as human. **Default** uses the layout above. |
+| `customization.button_hud.layout_wolf` | Wolf layout |
+| `customization.button_hud.layout_wolf.help` | Layout as wolf. **Default** uses the layout above. |
 | `customization.button_hud.scale` | Scale |
 | `customization.button_hud.scale.help` | Size of the HD buttons. |
 | `customization.button_hud.button_icons` | Button Icons |
@@ -2029,7 +2039,7 @@ Dumped keys for TE 4.0.7
 
 </details>
 
-<details><summary><code>rush</code> (1118)</summary>
+<details><summary><code>rush</code> (1194)</summary>
 
 | Key | English |
 | --- | --- |
@@ -2498,6 +2508,7 @@ Dumped keys for TE 4.0.7
 | `rush.te_online.sumo.accepting` | Sumo match with %s accepted. |
 | `rush.te_online.sumo.leaving` | You leave the sumo match. |
 | `rush.te_online.sumo.wolf` | Sumo only works in human form. |
+| `rush.te_online.sumo.water` | Sumo doesn't work in deep water. |
 | `rush.te_online.sumo.version` | Sumo needs the same Twilit Essentials version on both sides. |
 | `rush.te_online.sumo.time_draw` | Time's up! The sumo match ended in a draw. |
 | `rush.te_online.sumo.stamina_on` | stamina on |
@@ -2508,7 +2519,8 @@ Dumped keys for TE 4.0.7
 | `rush.te_online.name_prompt.body` | TE Online shows your name to every player. Pick your own name (3 to 16 characters) to play online. Insults and names like Link, Zelda, Ganon or Wolf 123 are not allowed. You can change it later in the TE Online settings. |
 | `rush.te_online.name_prompt.ok` | Play online |
 | `rush.te_online.rules_prompt.title` | TE Online rules |
-| `rush.te_online.rules_prompt.body` | • No piracy: dont share or ask for game files.<br/>• Use commands only when it fits: no spamming ! commands.<br/>• No NSFW skins, names or chat.<br/>• Be nice: no insults, harassment or hate.<br/>• Pronouns are meant for just that: pronouns. Disrespect will not be tolerated, so please only use them as intended.<br/>• Dont ruin the fun of others: no trolling in /play, races or duels.<br/>• Dont crash or lag others on purpose, report bugs instead.<br/>• Dont pretend to be staff or another player.<br/>• No advertising or scam links.<br/>• Keep personal info private, yours and that of others.<br/><br/>Report rule breakers with /report name message. Breaking the rules can get you muted, kicked or banned. |
+| `rush.te_online.rules_prompt.body` | No piracy: Dont share or ask for game files.\nNo pictures of custom models: Dont share them because of copyright.\nBe nice: No insults, harassment or hate.\nNo NSFW: Not in skins, names, pictures or chat.\nPronouns: Meant for just that, pronouns. Disrespect will not be tolerated, so please only use them as intended.\nPick your own name: Nothing generic like Link, Zelda, Ganon, Wolf or Player.\nNo trolling: Dont ruin the fun of others in /play, races or duels.\nNo cheating: Dont use cheats or exploits to win in /play, races or duels.\nNo spam: Dont flood the chat and use ! commands only when it fits.\nNo crashing: Dont crash or lag others on purpose, report bugs instead.\nNo impersonating: Dont pretend to be staff or another player.\nNo ads: No advertising or scam links.\nPrivacy: Keep personal info private, yours and that of others.\nRespect the staff: Follow what they say and dont get around a ban or mute. |
+| `rush.te_online.rules_prompt.footer` | Report rule breakers with /report name message. Breaking the rules can get you muted, kicked or banned. |
 | `rush.te_online.rules_prompt.accept` | Accept |
 | `rush.te_online.rules_prompt.close` | Close |
 | `rush.te_online.rules_prompt.decline` | Decline |
@@ -2530,7 +2542,6 @@ Dumped keys for TE 4.0.7
 | `rush.te_online.race.already` | You are already in a race. |
 | `rush.te_online.race.busy` | No race right now. Get off your horse and finish what you are doing first. |
 | `rush.te_online.race.wolf` | The race only works in human form. |
-| `rush.te_online.dense_model` | Your model "%s" is too high poly and causes flickering. Others see the vanilla model instead. |
 | `rush.te_online.race.won` | You won the race against %s! Time: %s |
 | `rush.te_online.race.lost` | %s won the race. Their time: %s |
 | `rush.te_online.race.foe_left` | %s left the race. You win! |
@@ -2544,6 +2555,8 @@ Dumped keys for TE 4.0.7
 | `rush.te_online.cmd.usage_play_start` | /play start: starts the game in 5 seconds. /play leave quits, /play cancel ends it for everyone |
 | `rush.te_online.cmd.usage_map` | /map: switches the /play map, in the lobby right away, else from the next round |
 | `rush.te_online.cmd.map_not_play` | /map only works in /play. |
+| `rush.te_online.cmd.usage_instructions` | /instructions: explains the current /play game |
+| `rush.te_online.cmd.instructions_not_play` | /instructions only works in /play. |
 | `rush.te_online.cmd.usage_tags` | /tags: admin view in /play, shows every name tag (hidden and far players too) or turns it off |
 | `rush.te_online.cmd.tags_on` | Admin view on: you see every name tag in this game. |
 | `rush.te_online.cmd.tags_off` | Admin view off. |
@@ -2652,6 +2665,29 @@ Dumped keys for TE 4.0.7
 | `rush.te_online.hide.map_title` | Switch map |
 | `rush.te_online.hide.map_body` | In the lobby right away, else from the next round. |
 | `rush.te_online.hide.map_switch` | Switch |
+| `rush.te_online.instructions.back` | Back |
+| `rush.te_online.instructions.goal` | How it works |
+| `rush.te_online.instructions.seeker` | [orange]Seeker[/] |
+| `rush.te_online.instructions.hide.goal` | [orange]Seekers[/] look for the [green]hiders[/].<br/>Whoever gets caught seeks too. |
+| `rush.te_online.instructions.hide.hider` | [green]Hider[/] |
+| `rush.te_online.instructions.hide.hider_text` | • Hide before the [orange]seekers[/] start.<br/>• Stay hidden until the time is up. |
+| `rush.te_online.instructions.hide.seeker_text` | • Your eyes are closed at first.<br/>• Touch [green]hiders[/] to catch them. |
+| `rush.te_online.instructions.prop.goal` | [yellow]Props[/] look like objects and hide among real ones.<br/>[orange]Seekers[/] have to find them.<br/>Whoever gets caught seeks too. |
+| `rush.te_online.instructions.prop.prop` | [yellow]Prop[/] |
+| `rush.te_online.instructions.prop.prop_text` | • {btn:X} / {btn:B}: change your object.<br/>• {btn:Y}: place a copy of yourself.<br/>• {btn:Z}: whistle for points, but the [orange]seekers[/] hear it.<br/>• Stay hidden until the time is up. |
+| `rush.te_online.instructions.prop.seeker_text` | • Hit [yellow]props[/] with your sword to catch them.<br/>• Every swing costs hearts, a catch refills them.<br/>• Without hearts you can't hit anything until the next round. |
+| `rush.te_online.instructions.murder.goal` | One [red]Murderer[/], one [blue]Sheriff[/], everyone else is [green]Innocent[/].<br/>Nobody knows who is who. |
+| `rush.te_online.instructions.murder.innocent` | [green]Innocent[/] |
+| `rush.te_online.instructions.murder.innocent_text` | • Survive until the time is up.<br/>• Collect gold to get a bow.<br/>• If the [blue]Sheriff[/] is eliminated, you can pick up the bow. |
+| `rush.te_online.instructions.murder.sheriff` | [blue]Sheriff[/] |
+| `rush.te_online.instructions.murder.sheriff_text` | • Find the [red]Murderer[/] and shoot them with your bow.<br/>• If you shoot an [green]Innocent[/], you are out too. |
+| `rush.te_online.instructions.murder.murderer` | [red]Murderer[/] |
+| `rush.te_online.instructions.murder.murderer_text` | • Eliminate everyone with the Master Sword.<br/>• Don't get caught.<br/>• When only a few are left, you can briefly sense where they are. |
+| `rush.te_online.instructions.freeze.goal` | [orange]Taggers[/] freeze the [green]runners[/].<br/>The round ends when everyone is [ice]frozen[/] or the time is up. |
+| `rush.te_online.instructions.freeze.runner` | [green]Runner[/] |
+| `rush.te_online.instructions.freeze.runner_text` | • Don't let the [orange]taggers[/] touch you.<br/>• Touch [ice]frozen[/] players to free them. This works after a few seconds. |
+| `rush.te_online.instructions.freeze.tagger` | [orange]Tagger[/] |
+| `rush.te_online.instructions.freeze.tagger_text` | • Touch [green]runners[/] to freeze them.<br/>• {btn:SPRINT}: sprint. Every freeze gives stamina back.<br/>• Your stamina doesn't recover near [ice]frozen[/] players. |
 | `rush.te_online.ft.round_tag` | Round %s: you are a tagger! Eyes closed for %s seconds. |
 | `rush.te_online.ft.round_run` | Round %s: run! The taggers start in %s seconds. |
 | `rush.te_online.ft.go_tag` | Go! Touch the others to freeze them. {btn:SPRINT}: sprint. Every freeze gives stamina back. |
@@ -2921,6 +2957,7 @@ Dumped keys for TE 4.0.7
 | `rush.te_online.cmd.pm_off` | %s does not accept private messages. |
 | `rush.te_online.cmd.duel_off` | %s does not accept duel requests. |
 | `rush.te_online.cmd.usage_party` | /party invite\|accept\|decline\|leave\|kick\|disband\|create\|sync\|private\|warp\|resync\|list: manage your TE Online party |
+| `rush.te_online.cmd.usage_partyfinder` | /partyfinder: join open parties or open your own to everyone |
 | `rush.te_online.party.status_offline` | Connect to TE Online to create or join a party. |
 | `rush.te_online.party.status_none` | Not in a party. Use /party <name> in chat to invite someone or create one below. |
 | `rush.te_online.party.status_in` | Party (%s) - Leader: %s \| Sync: %s \| Visibility: %s |
@@ -2928,6 +2965,7 @@ Dumped keys for TE 4.0.7
 | `rush.te_online.party.state_off` | Off |
 | `rush.te_online.party.vis_private` | Private |
 | `rush.te_online.party.vis_public` | Public |
+| `rush.te_online.party.vis_invite` | Invite only |
 | `rush.te_online.party.settings` | Party Settings |
 | `rush.te_online.party.sync` | World Sync |
 | `rush.te_online.party.sync.help` | Transfers all party members into the leader's world and syncs world progress, switches, items and enemies. Each member's own world is backed up and restored when Sync turns off or they leave. Leader only. |
@@ -2935,6 +2973,13 @@ Dumped keys for TE 4.0.7
 | `rush.te_online.party.private.help` | Hides the party from everyone outside, including the server map, player list, chat, voice and teleport requests. Leader only. |
 | `rush.te_online.party.open_invite` | Members can invite |
 | `rush.te_online.party.open_invite.help` | Lets non-leader party members invite other players with /party invite. Leader only. |
+| `rush.te_online.party.open` | Public Party |
+| `rush.te_online.party.open.help` | Lists the party in the Party Finder, anyone can join without an invite. Leader only. |
+| `rush.te_online.party.title` | Party name |
+| `rush.te_online.party.title.help` | Name shown in the Party Finder. Empty shows the leader's name. |
+| `rush.te_online.party.desc` | Description |
+| `rush.te_online.party.desc.help` | What you are playing, for example: Full randomizer, everyone free to join. |
+| `rush.te_online.party.invite_btn` | Invite to party |
 | `rush.te_online.party.actions` | Party Actions |
 | `rush.te_online.party.create_btn` | Create Party |
 | `rush.te_online.party.create_btn.help` | Creates a new TE Online party with you as leader. |
@@ -2971,6 +3016,8 @@ Dumped keys for TE 4.0.7
 | `rush.te_online.party.sync_off` | World Sync disabled. |
 | `rush.te_online.party.priv_on` | Private Party enabled: hidden from outside. |
 | `rush.te_online.party.priv_off` | Private Party disabled: visible to everyone again. |
+| `rush.te_online.party.pub_on` | Your party is now public: anyone can join. |
+| `rush.te_online.party.pub_off` | Your party is no longer public. |
 | `rush.te_online.party.open_inv_on` | Members can now invite players. |
 | `rush.te_online.party.open_inv_off` | Only the leader can invite players. |
 | `rush.te_online.party.already` | You are already in a party. |
@@ -3009,6 +3056,11 @@ Dumped keys for TE 4.0.7
 | `rush.te_online.party.hud_area` | Party HUD area |
 | `rush.te_online.party.hud_area.help` | Show each party member's current area and distance on the party HUD. |
 | `rush.te_online.voice.party` | Party |
+| `rush.te_online.voice.mod` | Mod channel |
+| `rush.te_online.voice.mod_on` | Mod channel on, only staff can hear you. |
+| `rush.te_online.voice.mod_off` | Mod channel off. |
+| `rush.te_online.voice.mod_key` | Mod channel key |
+| `rush.te_online.voice.mod_key.help` | Staff always hear the mod channel, even with voice chat off. Press this key in the game to talk only in the mod channel, press it again to leave. All moderators, admins and the owner hear you, no matter where they are. |
 | `rush.te_online.cmd.usage_friend` | /friend add\|remove\|list <name>: manage your TE Online friends |
 | `rush.te_online.friends` | Friends |
 | `rush.te_online.friends_hint` | Friends are highlighted in mint green on the map, minimap and name tags. |
@@ -3041,6 +3093,35 @@ Dumped keys for TE 4.0.7
 | `rush.te_online.party.seed_write_failed` | Could not save the downloaded Randomizer seed. |
 | `rush.te_online.party.seed_activate_failed` | Could not activate the host's Randomizer seed. |
 | `rush.te_online.party.seed_timeout` | Timed out while downloading the Randomizer seed. |
+| `rush.te_online.finder.list` | Open Parties |
+| `rush.te_online.finder.hint` | Click a party for details and to join. |
+| `rush.te_online.finder.none` | No open parties right now. |
+| `rush.te_online.finder.default_name` | %s's party |
+| `rush.te_online.finder.own` | Your party |
+| `rush.te_online.finder.join` | Join |
+| `rush.te_online.finder.gone` | That party is no longer open. |
+| `rush.te_online.finder.rando` | Randomizer |
+| `rush.te_online.finder.small_keys` | Small keys |
+| `rush.te_online.finder.big_keys` | Big keys |
+| `rush.te_online.finder.poes` | Poe souls |
+| `rush.te_online.finder.bugs` | Golden bugs |
+| `rush.te_online.finder.skills` | Hidden skills |
+| `rush.te_online.finder.shop` | Shop items |
+| `rush.te_online.finder.goal` | Hyrule Castle barrier |
+| `rush.te_online.finder.scope_own` | Own dungeon |
+| `rush.te_online.finder.scope_dungeons` | Any dungeon |
+| `rush.te_online.finder.scope_overworld` | Overworld |
+| `rush.te_online.finder.scope_anywhere` | Anywhere |
+| `rush.te_online.finder.scope_keysy` | Keysy (doors open) |
+| `rush.te_online.finder.poes_dungeons` | Dungeons |
+| `rush.te_online.finder.poes_all` | All |
+| `rush.te_online.finder.vanilla` | Vanilla |
+| `rush.te_online.finder.goal_open` | Open |
+| `rush.te_online.finder.goal_shadows` | Fused Shadows: %s |
+| `rush.te_online.finder.goal_shards` | Mirror Shards: %s |
+| `rush.te_online.finder.goal_poes` | Poe souls: %s |
+| `rush.te_online.finder.goal_hearts` | Hearts: %s |
+| `rush.te_online.finder.goal_dungeons` | Dungeons: %s |
 | `rush.te_online.epona_ride` | Epona co-riding |
 | `rush.te_online.epona_ride.help` | Allow riding together on Epona with another player. |
 | `rush.te_online.outdated_prompt.title` | Update required |
@@ -3062,13 +3143,18 @@ Dumped keys for TE 4.0.7
 | `rush.te_online.cmd.usage_spectate` | /spectate [play\|race\|name\|leave]: watch a running /play game or /race with a free 3D camera |
 | `rush.te_online.cmd.spec_none` | No active /play game or /race to spectate right now. |
 | `rush.te_online.cmd.spec_busy` | You cannot spectate right now. |
-| `rush.te_online.cmd.usage_murderer` | /murderer: you are the Murderer next round, again to take it back |
-| `rush.te_online.cmd.usage_sheriff` | /sheriff: you are the Sheriff next round, again to take it back |
+| `rush.te_online.cmd.usage_murderer` | /murderer [name]: pick yourself or someone else as Murderer next round, again to take it back |
+| `rush.te_online.cmd.usage_sheriff` | /sheriff [name]: pick yourself or someone else as Sheriff next round, again to take it back |
 | `rush.te_online.cmd.mm_only` | Only in a Murder Mystery game. |
 | `rush.te_online.cmd.mm_wish_murderer` | You will be the Murderer next round. |
 | `rush.te_online.cmd.mm_wish_sheriff` | You will be the Sheriff next round. |
 | `rush.te_online.cmd.mm_wish_off_murderer` | You will no longer be the Murderer next round. |
 | `rush.te_online.cmd.mm_wish_off_sheriff` | You will no longer be the Sheriff next round. |
+| `rush.te_online.cmd.mm_wish_other_murderer` | %s will be the Murderer next round. |
+| `rush.te_online.cmd.mm_wish_other_sheriff` | %s will be the Sheriff next round. |
+| `rush.te_online.cmd.mm_wish_other_off_murderer` | %s will no longer be the Murderer next round. |
+| `rush.te_online.cmd.mm_wish_other_off_sheriff` | %s will no longer be the Sheriff next round. |
+| `rush.te_online.cmd.mm_wish_who` | Player is not in this Murder Mystery game. |
 | `rush.te_online.cmd.mm_wish_wait` | Not two rounds in a row. You can use it again next round. |
 | `rush.te_online.cmd.spec_not_in` | %s is not in a /play game or /race. |
 | `rush.te_online.spec.joined_play` | Spectating %s in %s. Type /spectate to leave. |
