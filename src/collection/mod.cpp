@@ -52,6 +52,9 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
     // sword.offset[0] = 0.0f;
     // sword.rotation[0] = 0.0f;
     // sword.scale = 1.0f;
+    // sword.sound_attack = "sounds/stick_swing.wav"; // .wav, .ogg or .ast
+    // sword.sound_hit = "sounds/stick_hit.wav";
+    // sword.sound_volume = 1.0f;
     svc_te_collection->add_slot(mod_ctx, &sword, &s_sword);
 
     // no icon = the one of base_item
@@ -73,6 +76,8 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
     // shield.offset[0] = 0.0f;
     // shield.rotation[0] = 0.0f;
     // shield.scale = 1.0f;
+    // shield.sound_attack = "sounds/shield_attack.wav";
+    // shield.sound_hit = "sounds/shield_hit.wav";
     svc_te_collection->add_slot(mod_ctx, &shield, &s_shield);
 
     // clothes need their own icon

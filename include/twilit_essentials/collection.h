@@ -4,7 +4,7 @@
 
 #define TWILIT_ESSENTIALS_COLLECTION_SERVICE_ID "com.dusklight.twilit_essentials.collection"
 #define TWILIT_ESSENTIALS_COLLECTION_SERVICE_MAJOR 1u
-#define TWILIT_ESSENTIALS_COLLECTION_SERVICE_MINOR 3u
+#define TWILIT_ESSENTIALS_COLLECTION_SERVICE_MINOR 4u
 
 enum TwilitEssentialsCollectionKind : uint32_t {
     TWILIT_ESSENTIALS_COLLECTION_SWORD = 0,
@@ -57,12 +57,22 @@ struct TwilitEssentialsCollectionSlotDesc {
     // only with model_bmd (v1.3)
     const char* sheath_model;
     const char* model_brk;
+
+    // swing or shield attack, nullptr = game sound (v1.4)
+    const char* sound_attack;
+
+    // when it hits something (v1.4)
+    const char* sound_hit;
+
+    // 0 to 2 (v1.4)
+    float sound_volume;
 };
 
 #define TWILIT_ESSENTIALS_COLLECTION_SLOT_DESC_INIT                                      \
     {sizeof(TwilitEssentialsCollectionSlotDesc), 0, 0, 0xFFu, nullptr, nullptr, nullptr, \
         0xFFFFu, nullptr, 0, 0xFFFFu, {0.0f, 0.0f, 0.0f}, {0.0f, 0.0f, 0.0f}, 1.0f,      \
-        0xFFFFFFFFu, 1, nullptr, nullptr, 0xFFFFu, nullptr, nullptr, nullptr}
+        0xFFFFFFFFu, 1, nullptr, nullptr, 0xFFFFu, nullptr, nullptr, nullptr,            \
+        nullptr, nullptr, 1.0f}
 
 struct TwilitEssentialsCollectionService {
     ServiceHeader header;
